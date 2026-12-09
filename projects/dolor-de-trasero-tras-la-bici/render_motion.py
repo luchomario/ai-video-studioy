@@ -552,10 +552,23 @@ def particles(c, gt):
         x = x0 + 30 * math.sin(gt * 0.7 + i)
         c.circle(x, y, r, alpha(hexrgb("#FFFFFF"), 0.07 + 0.05 * math.sin(gt * 1.3 + i)))
 
+CAMERA = False  # set by --camera
+
+def camera(img, sc, t):
+    """Slow documentary-style push-in/out with a gentle drift; direction alternates per scene."""
+    d = sc["duration_seconds"]; k = int(sc["scene_id"][1:])
+    x = ease_io(clamp(t / d)); pin = k % 2 == 0
+    z = 1.0 + 0.07 * (x if pin else 1 - x) + 0.015 * (1 - ease(clamp(t / 0.35)))  # small punch at the cut
+    dx = (0.012 if k % 3 else -0.012) * (x - 0.5); dy = 0.008 * math.sin(k + x * math.pi)
+    w, h = img.size; cw, ch = w / z, h / z
+    x0 = clamp((w - cw) / 2 + dx * w, 0, w - cw); y0 = clamp((h - ch) / 2 + dy * h, 0, h - ch)  # never show past the edge
+    return img.transform((w, h), Image.AFFINE, (cw / w, 0, x0, 0, ch / h, y0), Image.BICUBIC)
+
 def render_scene(bg, sc, t, with_guide, caps=None, gt=0.0):
     c = Canvas(bg); particles(c, sc["start_seconds"] + t); SCENES[sc["scene_id"]](c, t, sc["duration_seconds"])
+    if CAMERA: c.img = camera(c.img, sc, t); c.d = ImageDraw.Draw(c.img, "RGBA")
     if with_guide: guide(c, sc["voiceover"])
-    if caps: captions(c, caps, gt)  # same caption on both sides of a crossfade
+    if caps: captions(c, caps, gt)  # same caption on both sides of a crossfade; never moved by the camera
     return c
 
 def main():
@@ -563,7 +576,9 @@ def main():
     ap.add_argument("--out", required=True); ap.add_argument("--audio"); ap.add_argument("--guide", action="store_true")
     ap.add_argument("--stills", help="also save a PNG per scene into this folder")
     ap.add_argument("--captions", help="SRT to burn in (needs voiceover/narracion_palabras.json for word highlight)")
+    ap.add_argument("--camera", action="store_true", help="slow push-in/out camera moves per scene")
     args = ap.parse_args()
+    global CAMERA; CAMERA = args.camera
     manifest = json.loads((HERE / "scenes.json").read_text(encoding="utf-8"))
     scenes = manifest["scenes"]; total = sum(s["duration_seconds"] for s in scenes)
     out = (HERE / args.out); out.parent.mkdir(parents=True, exist_ok=True)
