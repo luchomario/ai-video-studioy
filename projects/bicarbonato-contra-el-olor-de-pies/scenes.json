@@ -1,0 +1,271 @@
+{
+  "project": "bicarbonato-contra-el-olor-de-pies",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 41.0,
+  "palette": {
+    "bg": "#0E2A33",
+    "water": "#1E6F85",
+    "base": "#4FC3F7",
+    "acid": "#FF6B5A",
+    "salt": "#7BE495",
+    "text": "#F5F7FA"
+  },
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_seconds": 0,
+      "duration_seconds": 2.5,
+      "voiceover": "¿Por qué el bicarbonato",
+      "visual_purpose": "Presentar el ingrediente con una imagen limpia",
+      "subject": "Cuchara de bicarbonato que cae en un recipiente de agua",
+      "shot": "primer plano, cenital ligero",
+      "camera_motion": "descenso lento de la cuchara",
+      "look": "motion graphics plano (mejora opcional: realismo cinematográfico)",
+      "action": "inicio: cuchara entra desde arriba; medio: el polvo cae; final: nube blanca se disuelve",
+      "on_screen_text": "BICARBONATO",
+      "sound": [
+        "plop suave + burbujeo"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S01.png",
+      "optional_external_shot": {
+        "asset_status": "needs_asset",
+        "asset_path": "assets/video/S01.mp4",
+        "generation_prompt": "Vertical 9:16, macro shot of a white ceramic spoon pouring baking soda powder into a clear glass bowl of warm water, white powder forming a soft cloud as it dissolves, clean bright bathroom counter, soft diffused window light from the left, shallow depth of field, 100mm macro lens, slow downward camera tilt, pastel teal and white palette, 3 seconds",
+        "negative_prompt": "unreadable text, letters, captions, logos, watermark, malformed toes, extra toes, extra limbs, deformed feet, warped geometry, flicker, inconsistent skin tone, dirty or injured skin, gore, unintended camera shake"
+      }
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 2.5,
+      "duration_seconds": 2.5,
+      "voiceover": "le quita el mal olor a tus pies?",
+      "visual_purpose": "Plantear la pregunta: el olor",
+      "subject": "Silueta de pie con ondas de olor",
+      "shot": "plano medio, lateral",
+      "camera_motion": "ondas que suben y vibran",
+      "look": "motion graphics",
+      "action": "inicio: pie aparece; medio: ondas verdosas suben; final: signo de pregunta",
+      "on_screen_text": "¿POR QUÉ FUNCIONA?",
+      "sound": [
+        "whoosh sutil"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S02.png",
+      "optional_external_shot": {
+        "asset_status": "needs_asset",
+        "asset_path": "assets/video/S02.mp4",
+        "generation_prompt": "Vertical 9:16, side view of a bare adult foot resting on a light wooden bath mat next to a pair of sneakers, faint stylized greenish haze rising from the sneakers, soft morning light, 50mm lens, slow push-in, same pastel teal palette and bathroom as previous shot, 3 seconds",
+        "negative_prompt": "unreadable text, letters, captions, logos, watermark, malformed toes, extra toes, extra limbs, deformed feet, warped geometry, flicker, inconsistent skin tone, dirty or injured skin, gore, unintended camera shake"
+      }
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 5.0,
+      "duration_seconds": 2.5,
+      "voiceover": "El sudor casi no huele.",
+      "visual_purpose": "Separar sudor y olor",
+      "subject": "Gota de sudor sobre la piel, sin ondas",
+      "shot": "macro, frontal",
+      "camera_motion": "la gota brilla y se estabiliza",
+      "look": "3D explicativo simplificado (motion graphics)",
+      "action": "inicio: gota aparece; medio: marca de 'sin olor'; final: leve zoom",
+      "on_screen_text": "SUDOR ≈ SIN OLOR",
+      "sound": [
+        "tintineo de gota"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S03.png"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 7.5,
+      "duration_seconds": 3.0,
+      "voiceover": "El problema son las bacterias de tu piel.",
+      "visual_purpose": "Revelar a las bacterias",
+      "subject": "Superficie de la piel con bacterias",
+      "shot": "zoom microscópico",
+      "camera_motion": "zoom de escala hacia la piel",
+      "look": "3D explicativo simplificado",
+      "action": "inicio: piel lisa; medio: aparecen bacterias redondas; final: se agrupan",
+      "on_screen_text": "BACTERIAS DE LA PIEL",
+      "sound": [
+        "pop suaves"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S04.png"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 10.5,
+      "duration_seconds": 3.0,
+      "voiceover": "Se alimentan del sudor",
+      "visual_purpose": "Mostrar el metabolismo",
+      "subject": "Bacterias absorbiendo gotitas de sudor",
+      "shot": "microscópico",
+      "camera_motion": "las gotitas son atraídas y absorbidas",
+      "look": "3D explicativo simplificado",
+      "action": "inicio: gotitas flotan; medio: son absorbidas; final: bacterias crecen ligeramente",
+      "on_screen_text": "SE ALIMENTAN DEL SUDOR",
+      "sound": [
+        "sonidos de absorción"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S05.png"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 13.5,
+      "duration_seconds": 3.0,
+      "voiceover": "y liberan ácido isovalérico, el culpable de ese olor.",
+      "visual_purpose": "Nombrar la molécula culpable",
+      "subject": "Moléculas ácidas que se desprenden y suben",
+      "shot": "microscópico",
+      "camera_motion": "moléculas suben y escapan por arriba",
+      "look": "3D explicativo simplificado + etiqueta",
+      "action": "inicio: bacterias emiten partículas rojas; medio: suben; final: etiqueta",
+      "on_screen_text": "ÁCIDO ISOVALÉRICO",
+      "sound": [
+        "burbujas ascendentes"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S06.png"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 16.5,
+      "duration_seconds": 3.0,
+      "voiceover": "El bicarbonato es una base suave:",
+      "visual_purpose": "Explicar qué es una base suave",
+      "subject": "Escala de pH con marcador en ~8",
+      "shot": "gráfico frontal",
+      "camera_motion": "el marcador se desliza a ~8",
+      "look": "motion graphics",
+      "action": "inicio: escala aparece; medio: marcador se mueve; final: etiqueta",
+      "on_screen_text": "BASE SUAVE · pH ≈ 8",
+      "sound": [
+        "tick de marcador"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S07.png"
+    },
+    {
+      "scene_id": "S08",
+      "start_seconds": 19.5,
+      "duration_seconds": 3.5,
+      "voiceover": "neutraliza ese ácido y lo convierte en una sal",
+      "visual_purpose": "Mostrar la reacción",
+      "subject": "Molécula ácida + bicarbonato → sal",
+      "shot": "diagrama frontal",
+      "camera_motion": "las dos moléculas se unen y cambian de color",
+      "look": "motion graphics + 3D simplificado",
+      "action": "inicio: ácido (rojo) y bicarbonato (azul) se acercan; medio: destello; final: sal (verde) + burbujas de CO₂",
+      "on_screen_text": "ÁCIDO + BICARBONATO → SAL",
+      "sound": [
+        "clic + burbujeo"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S08.png"
+    },
+    {
+      "scene_id": "S09",
+      "start_seconds": 23.0,
+      "duration_seconds": 2.5,
+      "voiceover": "que casi no se evapora.",
+      "visual_purpose": "Contrastar volatilidad",
+      "subject": "Sales que permanecen bajo la línea del agua",
+      "shot": "corte transversal",
+      "camera_motion": "las sales flotan dentro del agua, no suben",
+      "look": "motion graphics",
+      "action": "inicio: línea de agua; medio: sales se mecen bajo ella; final: flecha tachada hacia arriba",
+      "on_screen_text": "LA SAL SE QUEDA EN EL AGUA",
+      "sound": [
+        "ambiente de agua"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S09.png"
+    },
+    {
+      "scene_id": "S10",
+      "start_seconds": 25.5,
+      "duration_seconds": 4.0,
+      "voiceover": "Y lo que no se evapora, no llega a tu nariz.",
+      "visual_purpose": "Cerrar la explicación",
+      "subject": "Nariz estilizada y moléculas que no llegan",
+      "shot": "plano general gráfico",
+      "camera_motion": "moléculas intentan subir y caen",
+      "look": "motion graphics",
+      "action": "inicio: nariz arriba; medio: moléculas no alcanzan; final: check verde",
+      "on_screen_text": "SIN VAPOR, SIN OLOR",
+      "sound": [
+        "respiración suave + acorde positivo"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S10.png"
+    },
+    {
+      "scene_id": "S11",
+      "start_seconds": 29.5,
+      "duration_seconds": 5.0,
+      "voiceover": "Una cucharada por litro de agua tibia, quince minutos, y sécate bien.",
+      "visual_purpose": "Paso a paso accionable",
+      "subject": "Tarjetas: cucharada/litro, temporizador, toalla",
+      "shot": "tarjetas frontales",
+      "camera_motion": "cada paso aparece en secuencia",
+      "look": "motion graphics (mejora opcional: realismo cinematográfico)",
+      "action": "inicio: 1 cda · 1 L; medio: 15 min; final: secar entre los dedos",
+      "on_screen_text": "1 CDA · 1 L · 15 MIN / SÉCATE ENTRE LOS DEDOS",
+      "sound": [
+        "tic-tac breve"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S11.png",
+      "optional_external_shot": {
+        "asset_status": "needs_asset",
+        "asset_path": "assets/video/S11.mp4",
+        "generation_prompt": "Vertical 9:16, adult feet soaking in a light grey basin of clear warm water on a wooden bath mat, a small white spoon and an open box-free jar of white powder beside it, then a soft white towel drying between the toes, warm soft light, 35mm lens, gentle slow dolly, same pastel teal bathroom palette, 5 seconds",
+        "negative_prompt": "unreadable text, letters, captions, logos, watermark, malformed toes, extra toes, extra limbs, deformed feet, warped geometry, flicker, inconsistent skin tone, dirty or injured skin, gore, unintended camera shake"
+      }
+    },
+    {
+      "scene_id": "S12",
+      "start_seconds": 34.5,
+      "duration_seconds": 4.0,
+      "voiceover": "Si tienes heridas o diabetes, consulta antes a un médico.",
+      "visual_purpose": "Precaución de seguridad",
+      "subject": "Tarjeta de aviso con icono médico",
+      "shot": "tarjeta frontal",
+      "camera_motion": "la tarjeta entra y se mantiene legible",
+      "look": "motion graphics",
+      "action": "inicio: icono; medio: texto; final: pausa estable",
+      "on_screen_text": "¿HERIDAS O DIABETES? CONSULTA",
+      "sound": [
+        "tono neutro"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S12.png"
+    },
+    {
+      "scene_id": "S13",
+      "start_seconds": 38.5,
+      "duration_seconds": 2.5,
+      "voiceover": "Guárdalo para tu próxima rutina.",
+      "visual_purpose": "CTA",
+      "subject": "Icono de guardar",
+      "shot": "tarjeta frontal",
+      "camera_motion": "icono rebota una vez",
+      "look": "motion graphics",
+      "action": "inicio: icono aparece; medio: rebote; final: fundido",
+      "on_screen_text": "GUÁRDALO",
+      "sound": [
+        "pop final"
+      ],
+      "asset_status": "code_generated",
+      "asset_path": "renders/v02/stills/S13.png"
+    }
+  ]
+}
