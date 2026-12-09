@@ -95,12 +95,12 @@ python3 .claude/skills/ai-video-studio/scripts/generate_voice_elevenlabs.py \
   projects/prueba-de-video/voiceover/narracion.txt \
   projects/prueba-de-video/voiceover/narracion.mp3
 
-# 3. Validar un render (1080x1920, H.264, con audio, entre 20 y 60 s)
+# 3. Validar un render (1080x1920, H.264, 30 fps, AAC, entre 20 y 60 s)
 python3 .claude/skills/ai-video-studio/scripts/validate_video.py \
   projects/prueba-de-video/renders/v01.mp4
 ```
 
-`validate_video.py` admite `--min-seconds` y `--max-seconds` para cambiar los límites de duración.
+`validate_video.py` comprueba resolución 1080x1920, H.264, 30 fps, audio AAC y duración. Admite `--min-seconds`, `--max-seconds` y `--fps` (por ejemplo `--fps 29.97`) para ajustar los límites.
 
 ## Prueba rápida sin ElevenLabs
 
@@ -111,7 +111,6 @@ python3 .claude/skills/ai-video-studio/scripts/validate_video.py prueba.mp4
 # → QC: TECHNICAL CHECKS PASSED
 ```
 
-## Limitaciones conocidas
+## Notas
 
-- `create_project.py` elimina las letras con tilde o ñ del *slug*. Por ejemplo, "Cómo vuelan" se convierte en `c-mo-vuelan`. Funciona, pero conviene usar títulos sin tildes o renombrar la carpeta.
-- `validate_video.py` comprueba la resolución, el códec H.264, que haya audio y la duración. **No** comprueba los 30 fps ni que el audio sea AAC: revísalo con `ffprobe` o en el informe de QC.
+- `create_project.py` convierte el título en un nombre de carpeta sin tildes: "Cómo vuelan los aviones" → `projects/como-vuelan-los-aviones/`.

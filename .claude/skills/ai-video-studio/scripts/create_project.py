@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Create a clean AI Video Studio project skeleton."""
-import argparse, json, re
+import argparse, json, re, unicodedata
 from pathlib import Path
 
 FOLDERS = ["assets/video", "assets/image", "assets/audio", "assets/fonts", "voiceover", "subtitles", "renders", "reports"]
 
 def slugify(value: str) -> str:
+    # Quita tildes y diacríticos (á→a, ñ→n, ü→u) en lugar de borrar la letra.
+    value = unicodedata.normalize("NFKD", value)
+    value = "".join(ch for ch in value if not unicodedata.combining(ch))
     value = value.lower().strip()
     value = re.sub(r"[^a-z0-9]+", "-", value).strip("-")
     return value or "nuevo-video"
