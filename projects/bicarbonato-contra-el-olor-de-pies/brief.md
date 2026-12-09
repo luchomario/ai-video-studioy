@@ -3,7 +3,7 @@
 - **Pregunta central:** ¿por qué el bicarbonato disuelto en agua reduce el mal olor de los pies?
 - **Audiencia:** público general de habla hispana en redes; sin conocimientos de química.
 - **Objetivo de aprendizaje:** entender que el olor lo producen bacterias que generan un ácido volátil, que el bicarbonato (base suave) lo neutraliza y lo convierte en una sal que casi no se evapora, y cómo hacer el remojo con seguridad.
-- **Duración objetivo:** unos 41 s, estimados a 140 palabras por minuto (96 palabras). La duración real depende de la voz final.
+- **Duración objetivo:** unos 43 s, estimados a 140 palabras por minuto (99 palabras), con la presentación del canal "Ke salud hablé" al inicio. La duración real depende de la voz final.
 - **Formato:** vertical 9:16, 1080x1920, 30 fps, MP4 H.264/AAC.
 - **Plataformas:** TikTok, Instagram Reels y YouTube Shorts, a partir del mismo máster limpio.
 - **Tono:** divulgativo, cercano y creíble. Narrador masculino en español latinoamericano (ElevenLabs).

@@ -20,9 +20,10 @@ FALLBACK = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 def hexrgb(h, a=255):
     h = h.lstrip("#"); return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
 
-BG1, BG2 = hexrgb("#0E2A33"), hexrgb("#08171C")
-WATER, BASE, ACID, SALT = hexrgb("#1E6F85"), hexrgb("#4FC3F7"), hexrgb("#FF6B5A"), hexrgb("#7BE495")
-TEXT, SKIN, BACT, SWEAT = hexrgb("#F5F7FA"), hexrgb("#E8B796"), hexrgb("#B48CFF"), hexrgb("#BFE9FF")
+BG1, BG2 = hexrgb("#3A0CA3"), hexrgb("#7209B7")  # vivid indigo -> violet
+WATER, BASE, ACID, SALT = hexrgb("#00B4D8"), hexrgb("#4CC9F0"), hexrgb("#FF3D68"), hexrgb("#06F2A0")
+TEXT, SKIN, BACT, SWEAT = hexrgb("#FFFFFF"), hexrgb("#FFB997"), hexrgb("#9D4EDD"), hexrgb("#90E0FF")
+YELLOW, DARK = hexrgb("#FFD60A"), hexrgb("#1B0A3C")
 _fonts = {}
 
 def font(size, weight="Bold"):
@@ -90,7 +91,7 @@ def molecule(c, x, y, col, r=26, a=1.0, wob=0.0):
 def bacterium_cluster(c, x, y, r, a=1.0, pulse=0.0):
     for dx, dy in ((0, 0), (1.7, 0.3), (0.8, 1.5), (-0.9, 1.3), (-1.6, -0.2), (0.6, -1.4)):
         rr = r * (1 + 0.08 * math.sin(pulse + dx * 3))
-        c.circle(x + dx * r, y + dy * r, rr, alpha(BACT, a), outline=alpha(hexrgb("#7D55D9"), a), width=3)
+        c.circle(x + dx * r, y + dy * r, rr, alpha(BACT, a), outline=alpha(hexrgb("#5A189A"), a), width=3)
 
 def droplet(c, x, y, r, col=SWEAT, a=1.0):
     c.poly([(x, y - r * 1.9), (x - r * 0.86, y - r * 0.45), (x + r * 0.86, y - r * 0.45)], alpha(col, a))
@@ -102,7 +103,7 @@ def skin_band(c, y0, a=1.0, scale=1.0):
     for i in range(9):  # skin texture lines
         yy = y0 + 70 + i * 55 * scale
         if yy > H: break
-        c.arc([-200 + (i % 3) * 120, yy - 40, W + 200, yy + 40], 200, 340, alpha(hexrgb("#C98F6E"), 0.55 * a), 4)
+        c.arc([-200 + (i % 3) * 120, yy - 40, W + 200, yy + 40], 200, 340, alpha(hexrgb("#F08A5D"), 0.55 * a), 4)
 
 def foot(c, x, y, s, a=1.0):
     col = alpha(SKIN, a)
@@ -140,8 +141,8 @@ def s02(c, t, d):
     for i in range(3):  # odour waves
         p = (t * 0.6 + i / 3) % 1
         pts = [(400 + i * 140 + 22 * math.sin(k * 0.5 + t * 5 + i), lerp(820, 520, p) - k * 12) for k in range(14)]
-        c.line(pts, alpha(hexrgb("#A8D86E"), math.sin(p * math.pi) * 0.9), 10)
-    q = ease(seg(t, 1.0, 1.6)); c.text(830, 760, "?", int(60 + 90 * q), alpha(hexrgb("#FFD166"), q))
+        c.line(pts, alpha(hexrgb("#C6FF00"), math.sin(p * math.pi) * 0.9), 10)
+    q = ease(seg(t, 1.0, 1.6)); c.text(830, 760, "?", int(60 + 90 * q), alpha(YELLOW, q))
     title(c, "¿POR QUÉ FUNCIONA?", t)
 
 def s03(c, t, d):
@@ -192,7 +193,9 @@ def s07(c, t, d):
     x0, x1, y = 110, 970, 1020
     for i in range(86):  # pH gradient bar
         k = i / 85
-        col = (int(lerp(255, 80, k)), int(lerp(107, 195, min(1, k * 1.6)) if k < 0.6 else lerp(195, 160, (k - 0.6) / 0.4)), int(lerp(90, 247, k)), 255)
+        stops = [(0, (255, 61, 104)), (0.35, (255, 214, 10)), (0.55, (6, 242, 160)), (1, (76, 201, 240))]  # vivid pH scale
+        j = max(i for i, (pos, _) in enumerate(stops[:-1]) if k >= pos); (p0, c0), (p1, c1) = stops[j], stops[j + 1]
+        col = tuple(int(lerp(c0[n], c1[n], (k - p0) / (p1 - p0))) for n in range(3)) + (255,)
         c.rrect([x0 + i * 10, y - 30, x0 + i * 10 + 12, y + 30], 4, col)
     for v, lab in ((0, "0"), (7, "7"), (14, "14")):
         c.text(x0 + (x1 - x0) * v / 14, y + 80, lab, 40, TEXT, "SemiBold")
@@ -201,7 +204,7 @@ def s07(c, t, d):
     c.poly([(mx, y - 40), (mx - 26, y - 90), (mx + 26, y - 90)], TEXT)
     by = 760 + 14 * math.sin(t * 2.2); c.circle(540, by, 110 + 6 * math.sin(t * 3.1), alpha(BASE, ease(seg(t, 0, 0.5))))
     c.circle(mx, y - 112, 10 + 6 * (0.5 + 0.5 * math.sin(t * 6)), alpha(TEXT, 0.7 * ease(seg(t, 1.8, 2.1))))
-    c.text(540, by, "NaHCO₃", 46, alpha(hexrgb("#08171C"), ease(seg(t, 0, 0.5))))
+    c.text(540, by, "NaHCO₃", 46, alpha(DARK, ease(seg(t, 0, 0.5))))
     title(c, "BASE SUAVE · pH ≈ 8", t)
 
 def s08(c, t, d):
@@ -249,14 +252,14 @@ def s10(c, t, d):
         p = (t * 0.7 + i / 6) % 1; h = math.sin(p * math.pi) * 170
         molecule(c, 170 + i * 150, 1000 - h, SALT, 16, 0.9)
     a = ease(seg(t, 2.2, 2.7))
-    c.circle(800, 680, 70, alpha(SALT, a)); c.line([(765, 682), (792, 710), (840, 650)], alpha(hexrgb("#08171C"), a), 14)
+    c.circle(800, 680, 70, alpha(SALT, a)); c.line([(765, 682), (792, 710), (840, 650)], alpha(DARK, a), 14)
     title(c, "SIN VAPOR, SIN OLOR", t)
 
 def step_card(c, y, num, line1, line2, a, icon):
     if a <= 0: return
     dx = (1 - a) * 80
     c.rrect([110 + dx, y - 110, 970 + dx, y + 110], 40, alpha(hexrgb("#FFFFFF"), 0.10 * a), alpha(TEXT, 0.25 * a), 3)
-    c.circle(210 + dx, y, 62, alpha(BASE, a)); c.text(210 + dx, y, num, 56, alpha(hexrgb("#08171C"), a))
+    c.circle(210 + dx, y, 62, alpha(BASE, a)); c.text(210 + dx, y, num, 56, alpha(DARK, a))
     c.text(310 + dx, y - 28, line1, 52, alpha(TEXT, a), "Bold", "lm"); c.text(310 + dx, y + 34, line2, 38, alpha(TEXT, 0.8 * a), "Regular", "lm")
     icon(c, 880 + dx, y, a)
 
@@ -274,29 +277,44 @@ def icon_towel(c, x, y, a):
 def s11(c, t, d):
     step_card(c, 740, "1", "1 cda · 1 L", "agua tibia", ease(seg(t, 0.0, 0.4)), icon_spoon)
     step_card(c, 1000, "2", "15 min", "en remojo", ease(seg(t, 1.6, 2.0)), lambda c, x, y, a: icon_timer(c, x, y, a, seg(t, 2.0, 3.2)))
-    step_card(c, 1260, "3", "Sécate bien", "también entre los dedos", ease(seg(t, 3.2, 3.6)), icon_towel)
+    step_card(c, 1260, "3", "Sécate bien", "también entre los dedos", ease(seg(t, 3.2, 3.6)),
+              lambda c, x, y, a: icon_towel(c, x + 10 * math.sin(t * 7), y, a))
+    hl = seg(t, 3.6, d)  # highlight sweeps over the finished checklist
+    if hl > 0: c.rrect([110, 1150, 970, 1370], 40, None, alpha(SALT, 0.9 * math.sin(hl * math.pi)), 6)
     title(c, "REMOJO DE PIES", t)
 
 def s12(c, t, d):
     a = ease(seg(t, 0, 0.5)); pr = 85 + 8 * math.sin(t * 4)
-    c.circle(540, 790, pr + 30 + 25 * ((t * 0.8) % 1), None, alpha(hexrgb("#FFD166"), 0.5 * (1 - (t * 0.8) % 1) * a), 4)
-    c.rrect([110, 640, 970, 1260], 50, alpha(hexrgb("#FFFFFF"), 0.08 * a), alpha(hexrgb("#FFD166"), a), 5)
-    c.circle(540, 790, pr, alpha(hexrgb("#FFD166"), a))
-    c.rrect([522, 735, 558, 845], 8, alpha(hexrgb("#08171C"), a)); c.rrect([485, 772, 595, 808], 8, alpha(hexrgb("#08171C"), a))
+    c.circle(540, 790, pr + 30 + 25 * ((t * 0.8) % 1), None, alpha(YELLOW, 0.5 * (1 - (t * 0.8) % 1) * a), 4)
+    c.rrect([110, 640, 970, 1260], 50, alpha(hexrgb("#FFFFFF"), 0.08 * a), alpha(YELLOW, a), 5)
+    c.circle(540, 790, pr, alpha(YELLOW, a))
+    c.rrect([522, 735, 558, 845], 8, alpha(DARK, a)); c.rrect([485, 772, 595, 808], 8, alpha(DARK, a))
     c.text(540, 980, "¿Heridas o diabetes?", 58, alpha(TEXT, a))
     c.text(540, 1080, "Consulta antes", 46, alpha(TEXT, 0.9 * a), "Regular")
     c.text(540, 1145, "a un médico", 46, alpha(TEXT, 0.9 * a), "Regular")
     title(c, "PRECAUCIÓN", t)
 
+def s00(c, t, d):
+    """Channel intro card."""
+    a = ease(seg(t, 0, 0.35)); ring = ease(seg(t, 0, 0.9)); grow = 1 + 0.04 * seg(t, 0, d)
+    c.arc([540 - 230 * grow, 800 - 230 * grow, 540 + 230 * grow, 800 + 230 * grow], -90, -90 + 360 * ring, alpha(SALT, a), 14)
+    c.circle(540, 800, 150 * grow, alpha(BASE, a))
+    c.poly([(540, 690), (470, 830), (610, 830)], alpha(hexrgb("#FFFFFF"), a))       # simple drop/leaf mark
+    c.circle(540, 830, 70, alpha(hexrgb("#FFFFFF"), a))
+    c.text(540, 1130, "KE SALUD", 104, alpha(TEXT, a))
+    c.text(540, 1245, "HABLÉ", 104, alpha(SALT, a))
+
 def s13(c, t, d):
     b = ease(seg(t, 0, 0.5)); bounce = math.sin(seg(t, 0.4, 0.9) * math.pi) * 30
-    out = 1 - seg(t, d - 0.5, d)
-    x, y = 540, 960 - bounce
-    c.poly([(x - 110, y - 160), (x + 110, y - 160), (x + 110, y + 160), (x, y + 70), (x - 110, y + 160)], alpha(BASE, b * out))
-    c.text(540, 1210, "GUÁRDALO", 96, alpha(TEXT, b * out))
-    c.text(540, 1300, "para tu próxima rutina", 46, alpha(TEXT, 0.8 * b * out), "Regular")
+    out = 1 - seg(t, d - 0.5, d); k = b * out; x, y = 540, 900 - bounce - 14 * math.sin(t * 3)
+    c.circle(x - 30, y - 70, 70, alpha(BASE, k))                                     # follow icon: person + plus
+    c.ellipse([x - 150, y + 10, x + 90, y + 200], alpha(BASE, k))
+    c.circle(x + 130, y + 40, 62, alpha(SALT, k))
+    c.rrect([x + 122, y + 5, x + 138, y + 75], 6, alpha(DARK, k)); c.rrect([x + 95, y + 32, x + 165, y + 48], 6, alpha(DARK, k))
+    c.text(540, 1190, "SÍGUENOS", 96, alpha(TEXT, k))
+    c.text(540, 1285, "para más datos saludables", 46, alpha(TEXT, 0.85 * k), "Regular")
 
-SCENES = {"S01": s01, "S02": s02, "S03": s03, "S04": s04, "S05": s05, "S06": s06, "S07": s07,
+SCENES = {"S00": s00, "S01": s01, "S02": s02, "S03": s03, "S04": s04, "S05": s05, "S06": s06, "S07": s07,
           "S08": s08, "S09": s09, "S10": s10, "S11": s11, "S12": s12, "S13": s13}
 
 def wrap(c, text, size, maxw):
@@ -312,7 +330,7 @@ def guide(c, text, label=True):
     lines = wrap(c, text, 40, 860); y0 = 1430
     c.rrect([90, y0 - 40, 990, y0 + len(lines) * 54 + 10], 24, hexrgb("#000000", 150))
     for i, ln in enumerate(lines): c.text(540, y0 + i * 54, ln, 40, TEXT, "SemiBold")
-    if label: c.text(540, 220, "BORRADOR · SIN VOZ", 30, hexrgb("#FFD166"), "SemiBold")
+    if label: c.text(540, 220, "BORRADOR · SIN VOZ", 30, YELLOW, "SemiBold")
 
 def render_scene(bg, sc, t, with_guide):
     c = Canvas(bg); SCENES[sc["scene_id"]](c, t, sc["duration_seconds"])

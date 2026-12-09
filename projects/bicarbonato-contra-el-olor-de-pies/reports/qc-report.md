@@ -1,18 +1,22 @@
-# Informe de QC — review_v02_sin_voz.mp4
+# Informe de QC — review_v03_sin_voz.mp4
+
+## Cambios respecto a v02
+- Presentación del canal "Ke salud hablé" al inicio (S00, 1,8 s).
+- Nuevo cierre: "Síguenos para más datos saludables" (S13, 3 s).
+- Paleta de colores vivos: fondo índigo → violeta, cian, rojo frambuesa, verde neón y amarillo.
 
 **Estado: APROBADO PARA REVISIÓN (borrador sin voz). Todavía no es el máster final.**
 
 ## Técnico (`validate_video.py`)
-- Duración y resolución: 41,00 s, 1080x1920 ✅
+- Duración y resolución: 43,30 s, 1080x1920 ✅
 - FPS, códec y audio: 30 fps, H.264, AAC ✅. La pista de audio está en silencio porque la voz aún no está generada.
 - Fotogramas negros (`blackdetect`): ninguno ✅
-- Imagen congelada más de 1,5 s (`freezedetect`): ninguna ✅. En v02 se añadió movimiento sutil en S07, S08 y S12, que en la primera versión se quedaban quietas.
-- Tamaño: unos 2,4 MB.
+- Imagen congelada más de 1,5 s (`freezedetect`): ninguna ✅. Hay movimiento sutil en S07, S08, S11, S12 y S13 para evitar planos quietos.
 
 ## Revisión visual
-- Gancho: la pregunta y el ingrediente aparecen en los primeros 2,5 s ✅
+- Gancho: el rótulo del canal ocupa 1,8 s y después aparecen la pregunta y el ingrediente (hasta 4,3 s) ✅
 - Cambio visual significativo cada 2,5–5 s ✅. S11 dura 5 s, pero aparece una tarjeta nueva cada 1,6 s.
-- Los colores del código se mantienen en todo el vídeo: ácido = coral, bicarbonato = celeste, sal = verde ✅
+- Los colores del código se mantienen en todo el vídeo: ácido = rojo frambuesa, bicarbonato = cian, sal = verde neón ✅
 - Márgenes seguros: títulos entre y = 340 y 460 px; gráficos principales entre 520 y 1400 px ✅
 - La guía de narración (franja inferior, y ≈ 1390–1530) y la etiqueta "BORRADOR · SIN VOZ" **solo están en la copia de revisión**. El máster se renderiza sin ellas.
 
