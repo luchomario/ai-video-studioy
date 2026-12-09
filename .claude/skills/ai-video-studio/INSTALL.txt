@@ -1,0 +1,26 @@
+AI VIDEO STUDIO — instalación en Claude Code (Windows)
+
+1) Descomprime la carpeta ai-video-studio.
+2) Copia la carpeta completa dentro de:
+   C:\Users\TU_USUARIO\Desktop\AI_VIDEO_STUDIO\.claude\skills\
+   El resultado debe ser:
+   AI_VIDEO_STUDIO\.claude\skills\ai-video-studio\SKILL.md
+3) Abre Claude Code desde la carpeta AI_VIDEO_STUDIO. Si estaba abierto, reinicia la sesión.
+4) Comprueba que la Skill aparece y ejecuta:
+   /ai-video-studio
+   Luego escribe: Crea un vídeo de 40 segundos sobre [tema].
+
+Requisitos:
+- Python instalado.
+- FFmpeg y ffprobe disponibles en PATH.
+- Cuenta/API de ElevenLabs y variables ELEVENLABS_API_KEY y ELEVENLABS_VOICE_ID configuradas si quieres generar voz por API.
+- CapCut es opcional para retoques manuales.
+
+Comandos de prueba (PowerShell, desde AI_VIDEO_STUDIO):
+python .claude\skills\ai-video-studio\scripts\create_project.py "Prueba de video"
+python .claude\skills\ai-video-studio\scripts\validate_video.py "ruta\al\video.mp4"
+
+La Skill no publica videos automáticamente ni realiza llamadas pagadas sin aprobación.
+
+Generar voz (después de configurar ELEVENLABS_API_KEY y ELEVENLABS_VOICE_ID):
+python .claude\skills\ai-video-studio\scripts\generate_voice_elevenlabs.py projects\mi-video\script-voz.txt projects\mi-video\voiceover\narracion.mp3
