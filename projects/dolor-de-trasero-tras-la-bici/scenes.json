@@ -33,7 +33,7 @@
         "golpe de marca suave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S00.png"
+      "asset_path": "renders/v03/stills/S00.png"
     },
     {
       "scene_id": "S01",
@@ -51,7 +51,7 @@
         "rodar de ruedas + tic-tac"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S01.png",
+      "asset_path": "renders/v03/stills/S01.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S01.mp4",
@@ -75,7 +75,7 @@
         "golpe grave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S02.png"
+      "asset_path": "renders/v03/stills/S02.png"
     },
     {
       "scene_id": "S03",
@@ -93,7 +93,7 @@
         "pings en cada hueso"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S03.png"
+      "asset_path": "renders/v03/stills/S03.png"
     },
     {
       "scene_id": "S04",
@@ -111,7 +111,7 @@
         "presión sorda + latido lento"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S04.png"
+      "asset_path": "renders/v03/stills/S04.png"
     },
     {
       "scene_id": "S05",
@@ -129,7 +129,7 @@
         "pulso rítmico"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S05.png"
+      "asset_path": "renders/v03/stills/S05.png"
     },
     {
       "scene_id": "S06",
@@ -147,7 +147,7 @@
         "chisporroteo eléctrico suave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S06.png"
+      "asset_path": "renders/v03/stills/S06.png"
     },
     {
       "scene_id": "S07",
@@ -165,7 +165,7 @@
         "clics suaves"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S07.png",
+      "asset_path": "renders/v03/stills/S07.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S07.mp4",
@@ -189,7 +189,7 @@
         "tono neutro"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S08.png"
+      "asset_path": "renders/v03/stills/S08.png"
     },
     {
       "scene_id": "S09",
@@ -207,7 +207,7 @@
         "pop final"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v02/stills/S09.png"
+      "asset_path": "renders/v03/stills/S09.png"
     }
   ]
 }

@@ -11,6 +11,7 @@ Without --audio a silent AAC track is added so the file matches the delivery spe
 import argparse, json, math, random, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+import numpy as np
 
 HERE = Path(__file__).resolve().parent
 W, H, FPS, SS = 1080, 1920, 30, 2  # SS = supersampling factor for smooth edges
@@ -62,16 +63,50 @@ class Canvas:
         self.d.text((x * SS, y * SS), s, font=font(size, weight), fill=fill, anchor=anchor)
     def text_w(self, s, size, weight="Bold"):
         return self.d.textlength(s, font=font(size, weight)) / SS
+    def grad(self, kind, geom, c1, c2, a=1.0, angle=90, radial=None, r=0):
+        """Fill a shape with a linear (angle in degrees, 90 = top->bottom) or radial gradient.
+        kind: 'poly' (list of points), 'ellipse' (box) or 'rrect' (box, radius r). radial=(fx, fy) focus in 0..1."""
+        if a <= 0.01: return
+        if kind == "poly": xs = [p[0] for p in geom]; ys = [p[1] for p in geom]
+        else: xs = [geom[0], geom[2]]; ys = [geom[1], geom[3]]
+        x0, y0 = int(min(xs) * SS) - 2, int(min(ys) * SS) - 2; x1, y1 = int(max(xs) * SS) + 3, int(max(ys) * SS) + 3
+        w, h = x1 - x0, y1 - y0
+        if w <= 2 or h <= 2: return
+        mask = Image.new("L", (w, h), 0); md = ImageDraw.Draw(mask)
+        if kind == "poly": md.polygon([(x * SS - x0, y * SS - y0) for x, y in geom], fill=int(255 * clamp(a)))
+        elif kind == "ellipse": md.ellipse([geom[0] * SS - x0, geom[1] * SS - y0, geom[2] * SS - x0, geom[3] * SS - y0], fill=int(255 * clamp(a)))
+        else: md.rounded_rectangle([geom[0] * SS - x0, geom[1] * SS - y0, geom[2] * SS - x0, geom[3] * SS - y0], radius=r * SS, fill=int(255 * clamp(a)))
+        gx = np.linspace(0, 1, w, dtype=np.float32)[None, :]; gy = np.linspace(0, 1, h, dtype=np.float32)[:, None]
+        if radial: tt = np.clip(np.sqrt((gx - radial[0]) ** 2 + (gy - radial[1]) ** 2) / 0.85, 0, 1)
+        else:
+            ang = math.radians(angle); tt = gx * math.cos(ang) + gy * math.sin(ang)
+            tt = (tt - tt.min()) / max(1e-6, tt.max() - tt.min())
+        col = np.array(c1[:3], np.float32) * (1 - tt[..., None]) + np.array(c2[:3], np.float32) * tt[..., None]
+        self.img.paste(Image.fromarray(col.astype(np.uint8), "RGB"), (x0, y0), mask)
+    def shadow(self, cx, cy, rx, ry, a=0.35):
+        for i in range(8):
+            k = 1 - i / 8; self.ellipse([cx - rx * (0.5 + 0.6 * k), cy - ry * (0.5 + 0.6 * k), cx + rx * (0.5 + 0.6 * k), cy + ry * (0.5 + 0.6 * k)], (0, 0, 0, int(255 * a / 8)))
+    def glow(self, x, y, r, col, a=0.5):
+        """Smooth radial glow (no banding): solid colour pasted through a soft radial mask."""
+        R = int(r * 2.4 * SS); n = 2 * R + 1
+        g = np.linspace(-1, 1, n, dtype=np.float32); dd = np.sqrt(g[None, :] ** 2 + g[:, None] ** 2)
+        m = (np.clip(1 - dd, 0, 1) ** 2.2 * 255 * clamp(a)).astype(np.uint8)
+        self.img.paste(Image.new("RGB", (n, n), col[:3]), (int(x * SS) - R, int(y * SS) - R), Image.fromarray(m, "L"))
     def final(self):
         return self.img.reduce(SS)
 
 def make_background():
-    img = Image.new("RGB", (W * SS, H * SS))
-    d = ImageDraw.Draw(img)
-    for y in range(H * SS):
-        k = y / (H * SS - 1)
-        d.line([(0, y), (W * SS, y)], fill=tuple(int(lerp(BG1[i], BG2[i], k)) for i in range(3)))
-    return img
+    h, w = H * SS, W * SS
+    gy = np.linspace(0, 1, h, dtype=np.float32)[:, None, None]; gx = np.linspace(0, 1, w, dtype=np.float32)[None, :, None]
+    base = np.array(BG1[:3], np.float32) * (1 - gy) + np.array(BG2[:3], np.float32) * gy
+    dist = np.sqrt(((gx - 0.5) * 1.1) ** 2 + ((gy - 0.48) * 0.62) ** 2)
+    spot = np.clip(1 - dist / 0.55, 0, 1) ** 2                      # soft spotlight behind the subject
+    base = base + spot * np.array([70, 40, 95], np.float32)
+    vig = np.clip((dist - 0.35) / 0.5, 0, 1) ** 1.5                 # darker edges
+    base = base * (1 - 0.45 * vig)
+    rng = np.random.default_rng(7); grain = rng.normal(0, 4.0, (h // 2, w // 2, 1)).astype(np.float32)
+    grain = np.repeat(np.repeat(grain, 2, axis=0), 2, axis=1)
+    return Image.fromarray(np.clip(base + grain, 0, 255).astype(np.uint8), "RGB")
 
 # ---------- reusable shapes ----------
 def title(c, s, t, y=400):
@@ -79,7 +114,9 @@ def title(c, s, t, y=400):
     a = ease(seg(t, 0.05, 0.45)); size = 68
     while c.text_w(s, size) > 900 and size > 40: size -= 2
     w = c.text_w(s, size) + 80; dy = (1 - a) * 40
-    c.rrect([540 - w / 2, y - 62 + dy, 540 + w / 2, y + 62 + dy], 62, alpha(hexrgb("#000000"), 0.35 * a))
+    c.rrect([540 - w / 2 + 6, y - 54 + dy, 540 + w / 2 + 6, y + 70 + dy], 62, alpha(hexrgb("#000000"), 0.25 * a))
+    c.grad("rrect", [540 - w / 2, y - 62 + dy, 540 + w / 2, y + 62 + dy], hexrgb("#2A0E5C"), hexrgb("#13052E"), 0.85 * a, r=62)
+    c.rrect([540 - w / 2, y - 62 + dy, 540 + w / 2, y + 62 + dy], 62, None, alpha(hexrgb("#FFFFFF"), 0.18 * a), 2)
     c.text(540, y + dy, s, size, alpha(TEXT, a))
 
 def molecule(c, x, y, col, r=26, a=1.0, wob=0.0):
@@ -134,49 +171,113 @@ def label(c, x, y, s, a=1.0, col=TEXT, size=40):
     c.rrect([x - w / 2, y - 34, x + w / 2, y + 34], 34, alpha(hexrgb("#000000"), 0.4 * a))
     c.text(x, y, s, size, alpha(col, a), "SemiBold")
 
+BONE_HI, BONE_LO, BONE_EDGE = hexrgb("#FFFDF5"), hexrgb("#CDBB90"), hexrgb("#A8946A")
+
+def inside(px, py, poly):
+    n = len(poly); j = n - 1; res = False
+    for i in range(n):
+        xi, yi = poly[i]; xj, yj = poly[j]
+        if (yi > py) != (yj > py) and px < (xj - xi) * (py - yi) / (yj - yi + 1e-9) + xi: res = not res
+        j = i
+    return res
+
+def bone_poly(c, pts, a=1.0, seed=0, focus=(0.3, 0.25)):
+    """Bone with radial light, darker rim, outline and porous speckles."""
+    c.grad("poly", [(x + 5, y + 7) for x, y in pts], (0, 0, 0), (0, 0, 0), 0.25 * a)        # contact shadow
+    c.grad("poly", pts, BONE_HI, BONE_LO, a, radial=focus)
+    c.line(pts + [pts[0]], alpha(BONE_EDGE, 0.7 * a), 3)
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]; rnd = random.Random(seed)
+    for _ in range(int((max(xs) - min(xs)) * (max(ys) - min(ys)) / 1700)):
+        x, y = rnd.uniform(min(xs), max(xs)), rnd.uniform(min(ys), max(ys))
+        if inside(x, y, pts): c.circle(x, y, rnd.uniform(1.0, 2.4), alpha(BONE_EDGE, 0.28 * a))
+
+def bone_ellipse(c, box, a=1.0, seed=0):
+    x0, y0, x1, y1 = box; cx, cy, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2, (y1 - y0) / 2
+    pts = [(cx + rx * math.cos(k * math.pi / 18), cy + ry * math.sin(k * math.pi / 18)) for k in range(36)]
+    bone_poly(c, pts, a, seed)
+
 def pelvis(c, cx, cy, s=1.0, a=1.0, glow=0.0, t=0.0):
-    """Schematic pelvis, front/back view. Returns the two ischial tuberosity points."""
-    bone = alpha(BONE, a); shade = alpha(hexrgb("#E2D9BE"), a)
+    """Shaded pelvis, front/back view. Returns the two ischial tuberosity points."""
     for sd in (-1, 1):
-        wing = [(60, -40), (110, -165), (215, -215), (300, -180), (310, -95), (255, 0), (150, 60), (75, 40)]
-        c.poly([(cx + sd * x * s, cy + y * s) for x, y in wing], bone)                      # iliac wing
-        c.ellipse([cx + sd * 185 * s - 70 * s, cy - 150 * s, cx + sd * 185 * s + 70 * s, cy - 30 * s], shade)  # iliac fossa
-        ring = [(150, 40), (60, 70), (35, 200), (95, 275), (175, 275), (215, 150)]
-        c.poly([(cx + sd * x * s, cy + y * s) for x, y in ring], bone)                      # ischium + pubis
-        c.ellipse([cx + sd * 125 * s - 42 * s, cy + 125 * s, cx + sd * 125 * s + 42 * s, cy + 215 * s], alpha(BG2, a))  # obturator foramen
-    c.poly([(cx - 80 * s, cy - 150 * s), (cx + 80 * s, cy - 150 * s), (cx + 35 * s, cy + 70 * s), (cx, cy + 105 * s), (cx - 35 * s, cy + 70 * s)], shade)  # sacrum
-    c.rrect([cx - 34 * s, cy + 165 * s, cx + 34 * s, cy + 225 * s], 12 * s, bone)          # pubic symphysis
+        wing = [(42, -30), (92, -165), (215, -218), (300, -182), (312, -95), (258, 0), (165, 62), (70, 48)]
+        bone_poly(c, [(cx + sd * x * s, cy + y * s) for x, y in wing], a, 1 + sd, (0.5 - 0.2 * sd, 0.2))       # iliac wing
+        c.grad("ellipse", [cx + sd * 185 * s - 70 * s, cy - 150 * s, cx + sd * 185 * s + 70 * s, cy - 30 * s], BONE_LO, BONE_HI, 0.55 * a, radial=(0.5, 0.35))  # iliac fossa
+        ring = [(235, -5), (140, 25), (55, 70), (30, 200), (95, 278), (178, 278), (222, 150)]
+        bone_poly(c, [(cx + sd * x * s, cy + y * s) for x, y in ring], a, 5 + sd)                              # ischium + pubis
+        c.grad("ellipse", [cx + sd * 125 * s - 42 * s, cy + 125 * s, cx + sd * 125 * s + 42 * s, cy + 215 * s], hexrgb("#12042B"), hexrgb("#2C0D5E"), a, radial=(0.5, 0.3))  # obturator foramen
+    sac = [(cx - 80 * s, cy - 150 * s), (cx + 80 * s, cy - 150 * s), (cx + 35 * s, cy + 70 * s), (cx, cy + 105 * s), (cx - 35 * s, cy + 70 * s)]
+    bone_poly(c, sac, a, 9, (0.5, 0.2))
+    for k in range(4):                                                                               # sacral foramina
+        yy = cy + (-110 + k * 45) * s; ww = (55 - k * 10) * s
+        c.circle(cx - ww, yy, 7 * s, alpha(BONE_EDGE, 0.8 * a)); c.circle(cx + ww, yy, 7 * s, alpha(BONE_EDGE, 0.8 * a))
+    c.grad("rrect", [cx - 34 * s, cy + 165 * s, cx + 34 * s, cy + 225 * s], BONE_HI, BONE_LO, a, r=12 * s)  # pubic symphysis
     pts = [(cx - 140 * s, cy + 272 * s), (cx + 140 * s, cy + 272 * s)]
     for x, y in pts:
         if glow > 0:
-            c.circle(x, y, (44 + 10 * math.sin(t * 6)) * s, alpha(YELLOW, 0.35 * glow * a))
-        c.circle(x, y, 30 * s, alpha(YELLOW if glow > 0 else BONE, a))
+            c.glow(x, y, (40 + 8 * math.sin(t * 6)) * s, YELLOW, 0.9 * glow * a)
+            c.grad("ellipse", [x - 30 * s, y - 30 * s, x + 30 * s, y + 30 * s], hexrgb("#FFF6B0"), hexrgb("#F2B700"), a * glow, radial=(0.35, 0.3))
+        else:
+            c.grad("ellipse", [x - 30 * s, y - 30 * s, x + 30 * s, y + 30 * s], BONE_HI, BONE_LO, a, radial=(0.35, 0.3))
     return pts
 
 def saddle_back(c, cx, y, w=440, a=1.0):
-    c.rrect([cx - 22, y + 40, cx + 22, y + 330], 10, alpha(hexrgb("#2B124F"), a))      # seat post
-    c.rrect([cx - w / 2, y - 30, cx + w / 2, y + 60], 45, alpha(DARK, a))
-    c.rrect([cx - w / 2 + 20, y - 30, cx + w / 2 - 20, y - 8], 12, alpha(hexrgb("#3D1E6D"), a))
+    c.shadow(cx, y + 340, 150, 26, 0.35 * a)
+    c.grad("rrect", [cx - 22, y + 40, cx + 22, y + 330], hexrgb("#9AA3B5"), hexrgb("#3B4252"), a, angle=0, r=10)   # alloy seat post
+    c.line([(cx - 8, y + 50), (cx - 8, y + 320)], alpha(hexrgb("#FFFFFF"), 0.4 * a), 4)
+    c.grad("rrect", [cx - w / 2, y - 30, cx + w / 2, y + 60], hexrgb("#3A1E66"), hexrgb("#0C0320"), a, r=45)       # saddle shell
+    c.grad("rrect", [cx - w / 2 + 18, y - 30, cx + w / 2 - 18, y - 2], hexrgb("#6B4AA0"), hexrgb("#2A1250"), 0.9 * a, r=14)  # padded top
+    for k in range(int((w - 60) / 18)):                                                               # stitching
+        x = cx - w / 2 + 30 + k * 18; c.line([(x, y + 6), (x + 9, y + 6)], alpha(hexrgb("#C9B8FF"), 0.55 * a), 2)
+    c.line([(cx - w / 2 + 50, y - 24), (cx + w / 2 - 50, y - 24)], alpha(hexrgb("#FFFFFF"), 0.25 * a), 3)     # specular
+
+def tube(c, p, q, w, col, a=1.0):
+    c.line([p, q], alpha(hexrgb("#0A0320"), 0.6 * a), w + 6)
+    c.line([p, q], alpha(col, a), w)
+    dx, dy = q[0] - p[0], q[1] - p[1]; L = math.hypot(dx, dy) or 1; nx, ny = -dy / L * w * 0.22, dx / L * w * 0.22
+    c.line([(p[0] - nx, p[1] - ny), (q[0] - nx, q[1] - ny)], alpha(hexrgb("#FFFFFF"), 0.45 * a), max(2, int(w * 0.22)))
+
+def wheel(c, wx, wy, r, t, a=1.0):
+    c.circle(wx, wy, r, None, alpha(hexrgb("#111018"), a), 22)                                         # tyre
+    for k in range(40):                                                                               # tread
+        ang = k * math.pi / 20 + t * 6
+        c.circle(wx + (r + 1) * math.cos(ang), wy + (r + 1) * math.sin(ang), 3, alpha(hexrgb("#2C2A36"), a))
+    c.circle(wx, wy, r - 14, None, alpha(hexrgb("#C9D2DD"), a), 6)                                     # rim
+    c.circle(wx, wy, r - 20, None, alpha(hexrgb("#7D8796"), 0.8 * a), 2)
+    for k in range(18):                                                                               # spokes
+        ang = t * 6 + k * math.pi / 9
+        c.line([(wx + 12 * math.cos(ang + 0.3), wy + 12 * math.sin(ang + 0.3)), (wx + (r - 18) * math.cos(ang), wy + (r - 18) * math.sin(ang))], alpha(hexrgb("#D7DEE8"), 0.55 * a), 2)
+    c.grad("ellipse", [wx - 16, wy - 16, wx + 16, wy + 16], hexrgb("#F2F5F9"), hexrgb("#5B6575"), a, radial=(0.35, 0.3))
 
 def bike(c, x, y, s, t, a=1.0):
-    col = alpha(TEXT, a); fr = alpha(BASE, a)
-    for wx in (x - 240 * s, x + 240 * s):
-        c.circle(wx, y, 150 * s, None, col, 12)
-        for k in range(6):
-            ang = t * 6 + k * math.pi / 3
-            c.line([(wx, y), (wx + 140 * s * math.cos(ang), y + 140 * s * math.sin(ang))], alpha(TEXT, 0.5 * a), 4)
-    bb = (x - 20 * s, y)                                   # bottom bracket
-    c.line([(x - 240 * s, y), bb, (x - 60 * s, y - 230 * s), (x - 240 * s, y)], fr, 14)
-    c.line([bb, (x + 170 * s, y - 210 * s), (x - 60 * s, y - 230 * s)], fr, 14)
-    c.line([(x + 170 * s, y - 210 * s), (x + 240 * s, y)], fr, 12)
-    c.line([(x + 170 * s, y - 210 * s), (x + 190 * s, y - 280 * s), (x + 250 * s, y - 270 * s)], col, 10)
-    c.line([(x - 60 * s, y - 230 * s), (x - 75 * s, y - 280 * s)], col, 10)
-    c.poly([(x - 170 * s, y - 295 * s), (x - 10 * s, y - 290 * s), (x + 20 * s, y - 280 * s), (x - 160 * s, y - 270 * s)], alpha(DARK, a))
-    ca = t * 5                                              # cranks
+    fr = BASE
+    c.shadow(x, y + 160 * s, 430 * s, 30, 0.5 * a)                                                    # ground shadow
+    for k in range(7):                                                                                # road dashes moving
+        dx = ((k * 210 - t * 420) % 1470) - 200
+        c.rrect([dx, y + 165 * s, dx + 110, y + 175 * s], 5, alpha(hexrgb("#FFFFFF"), 0.25 * a))
+    rear, front = (x - 240 * s, y), (x + 240 * s, y)
+    wheel(c, *rear, 150 * s, t, a); wheel(c, *front, 150 * s, t, a)
+    bb = (x - 20 * s, y); st_top = (x - 60 * s, y - 230 * s); head = (x + 170 * s, y - 210 * s)
+    tube(c, rear, bb, 10, fr, a); tube(c, rear, st_top, 10, fr, a)                                    # stays
+    tube(c, bb, st_top, 16, fr, a); tube(c, bb, head, 18, fr, a); tube(c, st_top, head, 15, fr, a)    # main triangle
+    tube(c, head, front, 12, hexrgb("#E6EBF2"), a)                                                     # fork
+    tube(c, head, (x + 190 * s, y - 280 * s), 12, hexrgb("#2B2F3A"), a)                               # stem
+    c.line([(x + 190 * s, y - 280 * s), (x + 250 * s, y - 272 * s), (x + 262 * s, y - 235 * s), (x + 238 * s, y - 210 * s)], alpha(hexrgb("#1C1C24"), a), 13)  # drop bar with tape
+    tube(c, st_top, (x - 75 * s, y - 280 * s), 10, hexrgb("#BFC7D2"), a)                              # seat post
+    sad = [(x - 175 * s, y - 298 * s), (x - 10 * s, y - 292 * s), (x + 25 * s, y - 281 * s), (x - 160 * s, y - 268 * s)]
+    c.grad("poly", sad, hexrgb("#4A2A80"), hexrgb("#0C0320"), a)
+    c.line([sad[0], sad[1]], alpha(hexrgb("#FFFFFF"), 0.3 * a), 3)
+    ca = t * 5                                                                                        # drivetrain
+    c.circle(bb[0], bb[1], 58 * s, None, alpha(hexrgb("#C9D2DD"), a), 7)
+    for k in range(24):
+        ang = ca + k * math.pi / 12; c.circle(bb[0] + 62 * s * math.cos(ang), bb[1] + 62 * s * math.sin(ang), 3, alpha(hexrgb("#9AA3B5"), a))
+    c.line([(bb[0], bb[1] - 60 * s), (rear[0], rear[1] - 30 * s)], alpha(hexrgb("#8E96A3"), 0.8 * a), 4)   # chain
+    c.line([(bb[0], bb[1] + 60 * s), (rear[0], rear[1] + 30 * s)], alpha(hexrgb("#8E96A3"), 0.8 * a), 4)
     for sd in (0, math.pi):
-        px, py = bb[0] + 70 * s * math.cos(ca + sd), bb[1] + 70 * s * math.sin(ca + sd)
-        c.line([bb, (px, py)], col, 10); c.rrect([px - 28 * s, py - 8 * s, px + 28 * s, py + 8 * s], 4, col)
-    return (x - 80 * s, y - 295 * s)                        # saddle point
+        px, py = bb[0] + 85 * s * math.cos(ca + sd), bb[1] + 85 * s * math.sin(ca + sd)
+        tube(c, bb, (px, py), 11, hexrgb("#2B2F3A"), a)
+        c.grad("rrect", [px - 30 * s, py - 9 * s, px + 30 * s, py + 9 * s], hexrgb("#4B5260"), hexrgb("#15171C"), a, r=4)
+    c.grad("ellipse", [bb[0] - 18, bb[1] - 18, bb[0] + 18, bb[1] + 18], hexrgb("#F2F5F9"), hexrgb("#5B6575"), a, radial=(0.35, 0.3))
+    return (x - 80 * s, y - 295 * s)                                                                  # saddle point
 
 def s01(c, t, d):
     sp = bike(c, 540, 1180, 1.0, t)
@@ -195,11 +296,13 @@ def s02(c, t, d):
     for k in range(3):                                      # weight arrows keep falling
         p = (t * 0.9 + k / 3) % 1; y = lerp(560, 1040, ease_io(p)); x = 330 + k * 140
         a = math.sin(p * math.pi)
-        c.rrect([x - 14, y - 120, x + 14, y], 8, alpha(TEXT, a)); c.poly([(x - 40, y), (x + 40, y), (x, y + 55)], alpha(TEXT, a))
+        c.grad("rrect", [x - 14, y - 120, x + 14, y], hexrgb("#FFFFFF"), hexrgb("#B9A8FF"), a, angle=0, r=8)
+        c.grad("poly", [(x - 40, y), (x + 40, y), (x, y + 55)], hexrgb("#FFFFFF"), hexrgb("#B9A8FF"), a, angle=0)
     lvl = ease(seg(t, 0.2, d * 0.8))                        # pressure meter
     c.rrect([830, 640, 900, 1180], 35, alpha(hexrgb("#000000"), 0.3))
     h = 520 * lvl; col = tuple(int(lerp(SALT[i], MUSCLE[i], lvl)) for i in range(3)) + (255,)
-    c.rrect([840, 1170 - h, 890, 1170], 25, col)
+    c.grad("rrect", [840, 1170 - h, 890, 1170], tuple(min(255, v + 60) for v in col[:3]), col, 1, angle=0, r=25)
+    c.line([(852, 1170 - h + 20), (852, 1150)], alpha(hexrgb("#FFFFFF"), 0.35 if h > 40 else 0), 5)
     c.text(865, 1240, "presión", 36, TEXT, "SemiBold")
     title(c, "ES LA PRESIÓN", t)
 
@@ -219,21 +322,39 @@ def s03(c, t, d):
 def s04(c, t, d):
     k = ease(seg(t, 0.3, d * 0.45))                         # compression 0 -> 1
     sad_top = 1300; x0, x1 = 130, 950
-    layers = [("piel", hexrgb("#F08A5D"), 40, 0.8), ("grasa", FAT, 170, 0.5), ("músculo", MUSCLE, 230, 0.6)]
-    y = sad_top
-    c.rrect([x0 - 40, sad_top, x1 + 40, sad_top + 120], 40, DARK); c.text(540, sad_top + 60, "sillín", 40, TEXT, "SemiBold")
-    tops = {}
-    for name, col, h, squash in layers:
-        hh = h * (1 - squash * k * 0.7); bulge = 50 * k
-        c.rrect([x0 - bulge, y - hh, x1 + bulge, y + 4], 30, col); tops[name] = (y - hh, y); y -= hh
-    c.ellipse([290, y - 230, 790, y + 40], BONE); c.text(540, y - 100, "hueso (isquion)", 40, DARK, "SemiBold")
-    ft, fb = tops["grasa"]; vy = ft + (fb - ft) * 0.62
-    w = lerp(34, 10, k); c.rrect([x0 - 60, vy - w / 2, x1 + 60, vy + w / 2], w / 2, hexrgb("#B00030"))   # blood vessel
+    c.shadow(540, sad_top + 140, 470, 30, 0.4)
+    c.grad("rrect", [x0 - 40, sad_top, x1 + 40, sad_top + 120], hexrgb("#4A2A80"), hexrgb("#0C0320"), 1, r=40)
+    c.text(540, sad_top + 60, "sillín", 40, TEXT, "SemiBold")
+    layers = [("piel", hexrgb("#F4A27E"), hexrgb("#D9734F"), 40, 0.8), ("grasa", hexrgb("#FFE2A8"), hexrgb("#F4B860"), 170, 0.5),
+              ("músculo", hexrgb("#FF5C7C"), hexrgb("#A3102F"), 230, 0.6)]
+    y = sad_top; tops = {}
+    for name, ca, cb, h, squash in layers:
+        hh = h * (1 - squash * k * 0.7); bulge = 50 * k; box = [x0 - bulge, y - hh, x1 + bulge, y + 4]
+        c.grad("rrect", box, ca, cb, 1, r=30); tops[name] = (box, y - hh, y)
+        if name == "músculo":                                                                          # muscle fibres
+            for f in range(9):
+                yy = y - hh + (f + 0.5) * hh / 9
+                c.line([(box[0] + 30 + 8 * math.sin(f), yy), (box[2] - 30, yy + 4 * math.sin(f * 1.7))], alpha(hexrgb("#FFB3C2"), 0.35), 3)
+        elif name == "grasa":                                                                          # fat lobules
+            rnd = random.Random(3)
+            for _ in range(26):
+                lx = rnd.uniform(box[0] + 40, box[2] - 40); ly = rnd.uniform(y - hh + 18, y - 14); lr = min(rnd.uniform(14, 26), hh * 0.4)
+                c.circle(lx, ly, lr, alpha(hexrgb("#FFF3D6"), 0.5), alpha(hexrgb("#E0A04A"), 0.55), 2)
+        else:
+            c.line([(box[0] + 30, y - hh + 6), (box[2] - 30, y - hh + 6)], alpha(hexrgb("#FFD2BF"), 0.6), 3)
+        y -= hh
+    bone_ellipse(c, [290, y - 230, 790, y + 40], 1, 11)
+    c.text(540, y - 100, "hueso (isquion)", 40, DARK, "SemiBold")
+    box, ft, fb = tops["grasa"]; vy = ft + (fb - ft) * 0.62
+    w = lerp(34, 10, k)
+    c.grad("rrect", [x0 - 60, vy - w / 2, x1 + 60, vy + w / 2], hexrgb("#E0234E"), hexrgb("#7A0020"), 1, r=w / 2)   # blood vessel
+    c.line([(x0 - 50, vy - w * 0.25), (x1 + 50, vy - w * 0.25)], alpha(hexrgb("#FFFFFF"), 0.3), max(2, int(w * 0.15)))
     speed = lerp(280, 45, k)
-    for i in range(9):
-        px = x0 - 60 + ((t * speed + i * 110) % (x1 - x0 + 120)); c.circle(px, vy, w * 0.45 + 2, hexrgb("#FF8FA3"))
+    for i in range(9):                                                                                # red blood cells
+        px = x0 - 60 + ((t * speed + i * 110) % (x1 - x0 + 120)); rr = w * 0.42 + 2
+        c.ellipse([px - rr * 1.2, vy - rr, px + rr * 1.2, vy + rr], hexrgb("#FF6F8E")); c.ellipse([px - rr * 0.5, vy - rr * 0.4, px + rr * 0.5, vy + rr * 0.4], hexrgb("#D6315A"))
     for n in ("músculo", "grasa"):
-        tt, bb = tops[n]; c.text(x0 + 30, tt + (bb - tt) * (0.5 if n == "músculo" else 0.28), n, 36, DARK, "SemiBold", "lm")
+        _, tt, bb = tops[n]; c.text(x0 + 30, tt + (bb - tt) * (0.5 if n == "músculo" else 0.28), n, 36, DARK, "SemiBold", "lm")
     la = ease(seg(t, d * 0.55, d * 0.7))
     if la > 0:
         label(c, 540, 600, "− flujo de sangre", la, hexrgb("#FF8FA3"), 48)
@@ -243,17 +364,24 @@ def thigh_muscles(c, t, d, a_h, a_g, pts):
     cad = 1.33                                              # ~80 rpm pedalling rhythm
     for i, sd in enumerate((-1, 1)):
         ph = t * cad * 2 * math.pi + i * math.pi
-        tx, ty = pts[i]
-        c.ellipse([540 + sd * 190 - 125, ty - 20, 540 + sd * 190 + 125, 1560], alpha(FAT, 0.45))   # thigh outline
+        tx, ty = pts[i]; kx = 540 + sd * 190
+        c.grad("ellipse", [kx - 125, ty - 20, kx + 125, 1560], hexrgb("#FFD0B5"), hexrgb("#E08C6A"), 0.45, angle=0 if sd < 0 else 180)   # thigh
         if a_h > 0:                                         # hamstrings: from the tuberosity to the knee
             act = 0.55 + 0.45 * max(0, math.sin(ph))
-            kx = 540 + sd * 190
-            c.poly([(tx - 18, ty), (tx + 18, ty), (kx + sd * 0 + 70, ty + 270), (kx + 28, 1520), (kx - 28, 1520), (kx - 70, ty + 270)], alpha(MUSCLE, a_h * act))
-            c.line([(tx, ty + 10), (kx, ty + 270), (kx, 1500)], alpha(hexrgb("#FFFFFF"), 0.35 * a_h), 3)
+            poly = [(tx - 18, ty), (tx + 18, ty), (kx + 70, ty + 270), (kx + 28, 1520), (kx - 28, 1520), (kx - 70, ty + 270)]
+            c.grad("poly", poly, (int(lerp(200, 255, act)), int(lerp(40, 92, act)), int(lerp(70, 124, act))), hexrgb("#8C0B2A"), a_h, angle=0 if sd < 0 else 180)
+            for f in range(-3, 4):                                                                     # fibres
+                q = f / 3.6
+                c.line([(tx + q * 16, ty + 6), (kx + q * 62, ty + 270), (kx + q * 24, 1510)], alpha(hexrgb("#FFC2CF"), 0.35 * a_h), 2)
+            c.line([(tx, ty + 6), (tx + sd * 4, ty + 60)], alpha(hexrgb("#F4F1E6"), a_h), 10)               # tendon at the bone
         if a_g > 0:                                         # gluteus maximus over the back of the pelvis
             act = 0.55 + 0.45 * max(0, math.sin(ph + 1.2))
             box = [540 + sd * 165 - 160, 760, 540 + sd * 165 + 160, 1090]
-            c.ellipse(box, alpha(hexrgb("#FF6B8B"), a_g * 0.7 * act)); c.ellipse(box, None, alpha(TEXT, a_g * 0.7), 4)
+            c.grad("ellipse", box, (255, int(lerp(90, 130, act)), int(lerp(120, 150, act))), hexrgb("#9E1535"), a_g * 0.72, radial=(0.5 - 0.15 * sd, 0.3))
+            for f in range(7):                                                                         # diagonal fibres
+                yy = 790 + f * 42
+                c.arc([box[0] - 60 + (40 if sd > 0 else 0), yy - 80, box[2] + 60 - (40 if sd < 0 else 0), yy + 120], 200 if sd > 0 else 290, 250 if sd > 0 else 340, alpha(hexrgb("#FFC2CF"), 0.35 * a_g), 2)
+            c.ellipse(box, None, alpha(TEXT, a_g * 0.5), 3)
 
 def s05(c, t, d):
     a_h = ease(seg(t, 0.1, 0.6)); a_g = ease(seg(t, d * 0.5, d * 0.62))
@@ -266,25 +394,35 @@ def s05(c, t, d):
 
 def s06(c, t, d):
     tilt = math.radians(8) + ease_io(seg(t, 0.3, d * 0.45)) * math.radians(30)
-    c.poly([(250, 1150), (330, 1112), (620, 1125), (870, 1148), (860, 1176), (600, 1185), (290, 1205)], DARK)   # saddle (side)
-    c.rrect([400, 1190, 440, 1480], 10, hexrgb("#2B124F"))
+    c.shadow(560, 1490, 300, 24, 0.35)
+    sad = [(250, 1150), (330, 1112), (620, 1125), (870, 1148), (860, 1176), (600, 1185), (290, 1205)]
+    c.grad("rrect", [400, 1190, 440, 1480], hexrgb("#9AA3B5"), hexrgb("#3B4252"), 1, angle=0, r=10)
+    c.grad("poly", sad, hexrgb("#4A2A80"), hexrgb("#0C0320"), 1)                                       # saddle (side)
+    c.line([(330, 1114), (620, 1127), (860, 1150)], alpha(hexrgb("#FFFFFF"), 0.3), 3)
     piv = (470, 1050)
-    body = alpha(BASE, 0.28)
-    c.line([(470, 1040), (720, 1010), (690, 1380)], body, 95)                               # thigh + shin
-    c.poly(rot([(-120, 0), (90, 0), (70, -430), (-80, -430)], piv[0], piv[1], tilt), body)  # torso leaning forward
-    hx, hy = rot([(0, -520)], piv[0], piv[1], tilt)[0]; c.circle(hx, hy, 70, body)          # head
-    c.ellipse([piv[0] - 170, piv[1] - 110, piv[0] + 140, piv[1] + 75], body)                # buttock
+    skin_a, skin_b = hexrgb("#8FE3FF"), hexrgb("#2E7FB8")
+    c.line([(470, 1040), (720, 1010), (690, 1380)], alpha(skin_b, 0.45), 100)                         # thigh + shin
+    c.line([(470, 1030), (720, 1000), (685, 1370)], alpha(skin_a, 0.35), 60)
+    torso = rot([(-120, 0), (90, 0), (70, -430), (-80, -430)], piv[0], piv[1], tilt)
+    c.grad("poly", torso, skin_a, skin_b, 0.42, angle=0)                                               # torso leaning forward
+    hx, hy = rot([(0, -520)], piv[0], piv[1], tilt)[0]
+    c.grad("ellipse", [hx - 70, hy - 70, hx + 70, hy + 70], skin_a, skin_b, 0.45, radial=(0.35, 0.3))  # head
+    c.grad("ellipse", [piv[0] - 170, piv[1] - 110, piv[0] + 140, piv[1] + 75], skin_a, skin_b, 0.42, radial=(0.4, 0.3))  # buttock
     pel = [(-90, -150), (30, -170), (95, -75), (85, -10), (30, 30), (-45, 28), (-100, -50)]
-    c.poly(rot(pel, piv[0], piv[1], tilt * 0.6), BONE)                                       # pelvis rotates with the torso
-    ix, iy = rot([(-30, 25)], piv[0], piv[1], tilt * 0.6)[0]; c.circle(ix, iy, 26, YELLOW)  # ischial tuberosity
+    bone_poly(c, rot(pel, piv[0], piv[1], tilt * 0.6), 1, 21)                                          # pelvis rotates with the torso
+    ix, iy = rot([(-30, 25)], piv[0], piv[1], tilt * 0.6)[0]
+    c.glow(ix, iy, 26, YELLOW, 0.8); c.grad("ellipse", [ix - 26, iy - 26, ix + 26, iy + 26], hexrgb("#FFF6B0"), hexrgb("#F2B700"), 1, radial=(0.35, 0.3))
     squeeze = seg(tilt, math.radians(22), math.radians(38))
     nerve = [rot([(-150, -120)], piv[0], piv[1], tilt * 0.6)[0], (ix + 20, iy + 30), (600, lerp(1095, 1112, squeeze)), (760, 1110), (840, lerp(1060, 1100, squeeze))]
-    c.line(nerve, NERVE, int(lerp(16, 8, squeeze)))
+    wN = int(lerp(16, 8, squeeze))
+    c.line(nerve, alpha(NERVE, 0.25), wN + 18)                                                          # nerve glow
+    c.line(nerve, NERVE, wN); c.line(nerve, alpha(hexrgb("#FFFFFF"), 0.5), max(2, wN // 4))
     if squeeze > 0.2:
-        rnd = random.Random(int(t * 15))                                                    # tingling sparks
+        rnd = random.Random(int(t * 15))                                                                # tingling sparks
         for _ in range(8):
             bx, by = 690 + rnd.uniform(-90, 90), 1090 + rnd.uniform(-70, 20); L = 28
             c.line([(bx, by), (bx + 10, by - L / 2), (bx - 6, by - L), (bx + 6, by - 1.4 * L)], alpha(YELLOW, squeeze), 5)
+        c.glow(700, 1080, 70, YELLOW, 0.5 * squeeze)
         label(c, 780, 880, "hormigueo", ease(seg(t, d * 0.55, d * 0.7)), YELLOW, 46)
     c.text(300, 1290, "atrás", 34, alpha(TEXT, 0.7), "Regular"); c.text(830, 1290, "adelante", 34, alpha(TEXT, 0.7), "Regular")
     title(c, "NERVIO PUDENDO", t)
@@ -322,11 +460,13 @@ def s08(c, t, d):
 def step_card(c, y, num, line1, line2, a, icon):
     if a <= 0: return
     dx = (1 - a) * 80
-    c.rrect([110 + dx, y - 110, 970 + dx, y + 110], 40, alpha(hexrgb("#FFFFFF"), 0.10 * a), alpha(TEXT, 0.25 * a), 3)
-    c.circle(210 + dx, y, 62, alpha(BASE, a)); c.text(210 + dx, y, num, 56, alpha(DARK, a))
+    c.rrect([118 + dx, y - 98, 978 + dx, y + 122], 40, alpha(hexrgb("#000000"), 0.22 * a))            # card shadow
+    c.grad("rrect", [110 + dx, y - 110, 970 + dx, y + 110], hexrgb("#5B2BB0"), hexrgb("#2A0E66"), 0.75 * a, angle=60, r=40)
+    c.rrect([110 + dx, y - 110, 970 + dx, y + 110], 40, None, alpha(TEXT, 0.25 * a), 3)
+    c.grad("ellipse", [148 + dx, y - 62, 272 + dx, y + 62], hexrgb("#9BE7FF"), hexrgb("#1E8FC9"), a, radial=(0.35, 0.3))
+    c.text(210 + dx, y, num, 56, alpha(DARK, a))
     c.text(310 + dx, y - 28, line1, 52, alpha(TEXT, a), "Bold", "lm"); c.text(310 + dx, y + 34, line2, 38, alpha(TEXT, 0.8 * a), "Regular", "lm")
     icon(c, 880 + dx, y, a)
-
 
 def icon_timer(c, x, y, a, t=0):
     c.circle(x, y, 46, None, alpha(TEXT, a), 6)

@@ -1,8 +1,16 @@
-# Informe de QC — máster v02
+# Informe de QC — máster v03
 
 **Estado: APROBADO PARA REVISIÓN. Falta la aprobación final del usuario antes de publicar.**
 
-## Cambios respecto a v01
+## Cambios respecto a v02 (más detalle y realismo, sin gastar créditos)
+- Huesos con sombreado en gradiente, contorno, textura porosa y sombra de contacto. La pelvis tiene alas ilíacas, sacro con forámenes y agujeros obturadores con profundidad.
+- Bicicleta detallada: neumáticos con dibujo, llantas, 18 radios, buje, transmisión con cadena, sombra y carretera en movimiento.
+- Capas del tejido con textura: fibras musculares, lóbulos de grasa, vaso sanguíneo y glóbulos rojos.
+- Isquiotibiales y glúteos con fibras y tendón; nervio pudendo con brillo suave.
+- Fondo con foco de luz, viñeta, grano y partículas desenfocadas. Tarjetas y rótulos con sombra y degradado.
+- La voz, el texto y los tiempos no cambian respecto a v02.
+
+## Cambios de v02 respecto a v01
 - Nombre del canal sin tilde: "Ke salud hable" (voz, rótulo y documentos).
 - Voz más animada mediante tags de eleven_v4 ([excited], [curious], [surprised], [warmly]). Las indicaciones están en `voiceover/narracion_con_tags.txt`.
 - Exclamaciones en "¡es la presión!", "¡por eso el hormigueo!" y "¡Síguenos…!".
@@ -11,8 +19,8 @@
 ## Archivos
 | Archivo | Uso |
 |---|---|
-| `renders/v02/master_v02_subtitulado.mp4` | TikTok, Reels y Shorts: subtítulos quemados con la palabra activa resaltada |
-| `renders/v02/master_v02_limpio.mp4` | Máster sin subtítulos (para CapCut) |
+| `renders/v03/master_v03_subtitulado.mp4` | TikTok, Reels y Shorts: subtítulos quemados con la palabra activa resaltada |
+| `renders/v03/master_v03_limpio.mp4` | Máster sin subtítulos (para CapCut) |
 | `subtitles/narracion.srt` | Subtítulos con los tiempos reales de cada palabra |
 
 ## Técnico (las dos versiones)
@@ -20,7 +28,7 @@
 - Fotogramas negros: ninguno. Imagen congelada más de 1,5 s: ninguna ✅
 - Silencios: solo 1,45 s al final, después de "saludables"; es el cierre previsto ✅
 - Sonoridad: −15,4 LUFS y pico de −4,1 dBFS, sin saturación ✅
-- Tamaño: 5,0 MB (limpio) y 5,6 MB (subtitulado).
+- Tamaño: 13 MB (limpio) y 14 MB (subtitulado).
 
 ## Voz
 - Diego León (`JArSt77V5Tbp93A7a5fO`), eleven_v4, una toma de 754 créditos.
