@@ -3,7 +3,7 @@
 - **Pregunta central:** ¿por qué el bicarbonato disuelto en agua reduce el mal olor de los pies?
 - **Audiencia:** público general de habla hispana en redes; sin conocimientos de química.
 - **Objetivo de aprendizaje:** entender que el olor lo producen bacterias que generan un ácido volátil, que el bicarbonato (base suave) lo neutraliza y lo convierte en una sal que casi no se evapora, y cómo hacer el remojo con seguridad.
-- **Duración objetivo:** unos 43 s, estimados a 140 palabras por minuto (99 palabras), con la presentación del canal "Ke salud hablé" al inicio. La duración real depende de la voz final.
+- **Duración final:** 33,6 s (32,3 s de voz más un cierre de 1,3 s). Entra en el rango de 30–45 s.
 - **Formato:** vertical 9:16, 1080x1920, 30 fps, MP4 H.264/AAC.
 - **Plataformas:** TikTok, Instagram Reels y YouTube Shorts, a partir del mismo máster limpio.
 - **Tono:** divulgativo, cercano y creíble. Narrador masculino en español latinoamericano (ElevenLabs).
@@ -14,5 +14,5 @@
 - No hay generador de vídeo realista configurado. El render de revisión usa motion graphics creados con código, y los planos realistas opcionales tienen prompts listos.
 
 ## Dependencias
-- **Voz:** no hay variables `ELEVENLABS_API_KEY` ni `ELEVENLABS_VOICE_ID` en esta sesión. Hay un conector de ElevenLabs disponible, pero generar la voz consume créditos, así que queda pendiente de aprobación.
+- **Voz:** generada con el conector de ElevenLabs y la voz que eligió el usuario, "Diego León – Calm & Educational" (`JArSt77V5Tbp93A7a5fO`), modelo eleven_v4. Una sola toma de 529 créditos.
 - **Música:** ninguna. Solo se añadirá música con licencia.

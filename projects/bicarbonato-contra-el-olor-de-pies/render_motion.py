@@ -124,13 +124,13 @@ def basin(c, cx, cy, w, h, level=0.55, a=1.0, t=0.0):
 # ---------- scenes (t = local seconds, d = duration) ----------
 def s01(c, t, d):
     basin(c, 540, 1000, 640, 330, t=t)
-    sy = lerp(520, 820, ease(seg(t, 0, 1.0))); tilt = ease(seg(t, 0.9, 1.5))
+    sy = lerp(560, 820, ease(seg(t, 0, 0.45))); tilt = ease(seg(t, 0.35, 0.7))
     c.line([(860, sy - 230), (680, sy - 10)], hexrgb("#E7ECEF"), 30)
     c.ellipse([520, sy - 45 + tilt * 20, 700, sy + 45 - tilt * 15], hexrgb("#E7ECEF"))
     if tilt < 1: c.ellipse([540, sy - 30, 680, sy + 25], alpha(hexrgb("#FFFFFF"), 1 - tilt))  # heap of powder
     rnd = random.Random(1)
     for i in range(60):  # powder falling and dissolving
-        st = 1.0 + rnd.random() * 0.9; p = seg(t, st, st + 0.7)
+        st = 0.4 + rnd.random() * 0.5; p = seg(t, st, st + 0.6)
         if p <= 0: continue
         x = 600 + rnd.uniform(-40, 40) + p * rnd.uniform(-90, 90); y = lerp(sy + 40, 1100, ease(p))
         c.circle(x, y, 7 + 10 * p, alpha(hexrgb("#FFFFFF"), (1 - p) * 0.8 + 0.1))
@@ -168,10 +168,10 @@ def s05(c, t, d):
     rnd2 = random.Random(55)
     for cx, cy in centers:
         for k in range(3):
-            st = 0.3 + rnd2.random() * 1.2; p = ease(seg(t, st, st + 1.0))
+            st = 0.05 + rnd2.random() * 0.4; p = ease(seg(t, st, st + 0.7))
             sx, sy = cx + rnd2.uniform(-140, 140), cy - rnd2.uniform(150, 300)
             if p < 1: droplet(c, lerp(sx, cx, p), lerp(sy, cy, p), 18 * (1 - p) + 2, a=1 - p * 0.5)
-        bacterium_cluster(c, cx, cy, 24 * (1 + 0.15 * ease(seg(t, 1.2, 2.5))), 1, t * 4 + cx)
+        bacterium_cluster(c, cx, cy, 24 * (1 + 0.15 * ease(seg(t, 0.5, 1.2))), 1, t * 4 + cx)
     title(c, "SE ALIMENTAN DEL SUDOR", t)
 
 def s06(c, t, d):
@@ -251,7 +251,7 @@ def s10(c, t, d):
     for i in range(6):  # molecules try to rise but fall back
         p = (t * 0.7 + i / 6) % 1; h = math.sin(p * math.pi) * 170
         molecule(c, 170 + i * 150, 1000 - h, SALT, 16, 0.9)
-    a = ease(seg(t, 2.2, 2.7))
+    a = ease(seg(t, 1.4, 1.9))
     c.circle(800, 680, 70, alpha(SALT, a)); c.line([(765, 682), (792, 710), (840, 650)], alpha(DARK, a), 14)
     title(c, "SIN VAPOR, SIN OLOR", t)
 
@@ -332,15 +332,47 @@ def guide(c, text, label=True):
     for i, ln in enumerate(lines): c.text(540, y0 + i * 54, ln, 40, TEXT, "SemiBold")
     if label: c.text(540, 220, "BORRADOR · SIN VOZ", 30, YELLOW, "SemiBold")
 
-def render_scene(bg, sc, t, with_guide):
+def load_captions(srt_path, words_path):
+    """SRT chunks + word timings -> list of (start, end, [words])."""
+    words = json.loads(Path(words_path).read_text(encoding="utf-8"))["words"]
+    def sec(x):
+        h, m, rest = x.split(":"); s_, ms = rest.split(",")
+        return int(h) * 3600 + int(m) * 60 + int(s_) + int(ms) / 1000
+    caps, k = [], 0
+    for block in Path(srt_path).read_text(encoding="utf-8").strip().split("\n\n"):
+        lines = block.strip().splitlines(); a, b = (sec(v.strip()) for v in lines[1].split("-->"))
+        n = len(" ".join(lines[2:]).split()); caps.append((a, b, words[k:k + n])); k += n
+    return caps
+
+def captions(c, caps, gt, size=54):
+    """Burned-in caption, current word highlighted; sits in the safe zone (y ~1390-1500)."""
+    cur = next((cp for cp in caps if cp[0] <= gt < cp[1]), None)
+    if not cur: return
+    ws = cur[2]; space = c.text_w(" ", size); maxw = 880; lines, line, lw = [], [], 0
+    for w in ws:
+        wl = c.text_w(w["text"], size)
+        if line and lw + space + wl > maxw: lines.append((line, lw)); line, lw = [], 0
+        line.append((w, wl)); lw += (space if len(line) > 1 else 0) + wl
+    lines.append((line, lw))
+    y0 = 1440 - (len(lines) - 1) * 36
+    for li, (line, lw) in enumerate(lines):
+        y = y0 + li * 72; x = 540 - lw / 2
+        c.rrect([x - 22, y - 40, x + lw + 22, y + 40], 18, hexrgb("#000000", 165))
+        for w, wl in line:
+            col = YELLOW if w["start"] - 0.02 <= gt < w["end"] + 0.05 else TEXT
+            c.text(x, y, w["text"], size, col, "Bold", "lm"); x += wl + space
+
+def render_scene(bg, sc, t, with_guide, caps=None, gt=0.0):
     c = Canvas(bg); SCENES[sc["scene_id"]](c, t, sc["duration_seconds"])
     if with_guide: guide(c, sc["voiceover"])
+    if caps: captions(c, caps, gt)  # same caption on both sides of a crossfade
     return c
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True); ap.add_argument("--audio"); ap.add_argument("--guide", action="store_true")
     ap.add_argument("--stills", help="also save a PNG per scene into this folder")
+    ap.add_argument("--captions", help="SRT to burn in (needs voiceover/narracion_palabras.json for word highlight)")
     args = ap.parse_args()
     manifest = json.loads((HERE / "scenes.json").read_text(encoding="utf-8"))
     scenes = manifest["scenes"]; total = sum(s["duration_seconds"] for s in scenes)
@@ -353,6 +385,7 @@ def main():
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out)]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     bg = make_background(); XF = 0.2  # crossfade seconds
+    caps = load_captions(HERE / args.captions, HERE / "voiceover/narracion_palabras.json") if args.captions else None
     stills = Path(HERE / args.stills) if args.stills else None
     if stills: stills.mkdir(parents=True, exist_ok=True)
     frame_total = round(total * FPS); start = 0.0; idx = 0
@@ -361,10 +394,10 @@ def main():
         while idx < len(scenes) - 1 and gt >= start + scenes[idx]["duration_seconds"]:
             start += scenes[idx]["duration_seconds"]; idx += 1
         sc = scenes[idx]; t = gt - start
-        frame = render_scene(bg, sc, t, args.guide).final()
+        frame = render_scene(bg, sc, t, args.guide, caps, gt).final()
         if idx > 0 and t < XF:
             prev = scenes[idx - 1]
-            pf = render_scene(bg, prev, prev["duration_seconds"] + t, args.guide).final()
+            pf = render_scene(bg, prev, prev["duration_seconds"] + t, args.guide, caps, gt).final()
             frame = Image.blend(pf, frame, ease_io(t / XF))
         if stills and abs(t - sc["duration_seconds"] * 0.75) <= 0.5 / FPS + 1e-6:
             frame.save(stills / f"{sc['scene_id']}.png")

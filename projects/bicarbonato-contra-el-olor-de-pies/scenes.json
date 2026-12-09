@@ -5,7 +5,7 @@
     "height": 1920,
     "fps": 30
   },
-  "total_seconds": 43.3,
+  "total_seconds": 33.6,
   "palette": {
     "bg": "#3A0CA3→#7209B7",
     "water": "#00B4D8",
@@ -20,8 +20,8 @@
   "scenes": [
     {
       "scene_id": "S00",
-      "start_seconds": 0,
-      "duration_seconds": 1.8,
+      "start_seconds": 0.0,
+      "duration_seconds": 1.16,
       "voiceover": "Ke salud hablé.",
       "visual_purpose": "Presentación de marca del canal",
       "subject": "Rótulo del canal KE SALUD HABLÉ",
@@ -34,12 +34,12 @@
         "golpe de marca suave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S00.png"
+      "asset_path": "renders/v04/stills/S00.png"
     },
     {
       "scene_id": "S01",
-      "start_seconds": 1.8,
-      "duration_seconds": 2.5,
+      "start_seconds": 1.16,
+      "duration_seconds": 1.12,
       "voiceover": "¿Por qué el bicarbonato",
       "visual_purpose": "Presentar el ingrediente con una imagen limpia",
       "subject": "Cuchara de bicarbonato que cae en un recipiente de agua",
@@ -52,7 +52,7 @@
         "plop suave + burbujeo"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S01.png",
+      "asset_path": "renders/v04/stills/S01.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S01.mp4",
@@ -62,8 +62,8 @@
     },
     {
       "scene_id": "S02",
-      "start_seconds": 4.3,
-      "duration_seconds": 2.5,
+      "start_seconds": 2.28,
+      "duration_seconds": 2.0,
       "voiceover": "le quita el mal olor a tus pies?",
       "visual_purpose": "Plantear la pregunta: el olor",
       "subject": "Silueta de pie con ondas de olor",
@@ -76,7 +76,7 @@
         "whoosh sutil"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S02.png",
+      "asset_path": "renders/v04/stills/S02.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S02.mp4",
@@ -86,8 +86,8 @@
     },
     {
       "scene_id": "S03",
-      "start_seconds": 6.8,
-      "duration_seconds": 2.5,
+      "start_seconds": 4.28,
+      "duration_seconds": 1.84,
       "voiceover": "El sudor casi no huele.",
       "visual_purpose": "Separar sudor y olor",
       "subject": "Gota de sudor sobre la piel, sin ondas",
@@ -100,12 +100,12 @@
         "tintineo de gota"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S03.png"
+      "asset_path": "renders/v04/stills/S03.png"
     },
     {
       "scene_id": "S04",
-      "start_seconds": 9.3,
-      "duration_seconds": 3.0,
+      "start_seconds": 6.12,
+      "duration_seconds": 2.4,
       "voiceover": "El problema son las bacterias de tu piel.",
       "visual_purpose": "Revelar a las bacterias",
       "subject": "Superficie de la piel con bacterias",
@@ -118,12 +118,12 @@
         "pop suaves"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S04.png"
+      "asset_path": "renders/v04/stills/S04.png"
     },
     {
       "scene_id": "S05",
-      "start_seconds": 12.3,
-      "duration_seconds": 3.0,
+      "start_seconds": 8.52,
+      "duration_seconds": 1.24,
       "voiceover": "Se alimentan del sudor",
       "visual_purpose": "Mostrar el metabolismo",
       "subject": "Bacterias absorbiendo gotitas de sudor",
@@ -136,12 +136,12 @@
         "sonidos de absorción"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S05.png"
+      "asset_path": "renders/v04/stills/S05.png"
     },
     {
       "scene_id": "S06",
-      "start_seconds": 15.3,
-      "duration_seconds": 3.0,
+      "start_seconds": 9.76,
+      "duration_seconds": 3.56,
       "voiceover": "y liberan ácido isovalérico, el culpable de ese olor.",
       "visual_purpose": "Nombrar la molécula culpable",
       "subject": "Moléculas ácidas que se desprenden y suben",
@@ -154,12 +154,12 @@
         "burbujas ascendentes"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S06.png"
+      "asset_path": "renders/v04/stills/S06.png"
     },
     {
       "scene_id": "S07",
-      "start_seconds": 18.3,
-      "duration_seconds": 3.0,
+      "start_seconds": 13.32,
+      "duration_seconds": 2.28,
       "voiceover": "El bicarbonato es una base suave:",
       "visual_purpose": "Explicar qué es una base suave",
       "subject": "Escala de pH con marcador en ~8",
@@ -172,12 +172,12 @@
         "tick de marcador"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S07.png"
+      "asset_path": "renders/v04/stills/S07.png"
     },
     {
       "scene_id": "S08",
-      "start_seconds": 21.3,
-      "duration_seconds": 3.5,
+      "start_seconds": 15.6,
+      "duration_seconds": 2.56,
       "voiceover": "neutraliza ese ácido y lo convierte en una sal",
       "visual_purpose": "Mostrar la reacción",
       "subject": "Molécula ácida + bicarbonato → sal",
@@ -190,12 +190,12 @@
         "clic + burbujeo"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S08.png"
+      "asset_path": "renders/v04/stills/S08.png"
     },
     {
       "scene_id": "S09",
-      "start_seconds": 24.8,
-      "duration_seconds": 2.5,
+      "start_seconds": 18.16,
+      "duration_seconds": 1.6,
       "voiceover": "que casi no se evapora.",
       "visual_purpose": "Contrastar volatilidad",
       "subject": "Sales que permanecen bajo la línea del agua",
@@ -208,12 +208,12 @@
         "ambiente de agua"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S09.png"
+      "asset_path": "renders/v04/stills/S09.png"
     },
     {
       "scene_id": "S10",
-      "start_seconds": 27.3,
-      "duration_seconds": 4.0,
+      "start_seconds": 19.76,
+      "duration_seconds": 2.68,
       "voiceover": "Y lo que no se evapora, no llega a tu nariz.",
       "visual_purpose": "Cerrar la explicación",
       "subject": "Nariz estilizada y moléculas que no llegan",
@@ -226,12 +226,12 @@
         "respiración suave + acorde positivo"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S10.png"
+      "asset_path": "renders/v04/stills/S10.png"
     },
     {
       "scene_id": "S11",
-      "start_seconds": 31.3,
-      "duration_seconds": 5.0,
+      "start_seconds": 22.44,
+      "duration_seconds": 4.28,
       "voiceover": "Una cucharada por litro de agua tibia, quince minutos, y sécate bien.",
       "visual_purpose": "Paso a paso accionable",
       "subject": "Tarjetas: cucharada/litro, temporizador, toalla",
@@ -244,7 +244,7 @@
         "tic-tac breve"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S11.png",
+      "asset_path": "renders/v04/stills/S11.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S11.mp4",
@@ -254,8 +254,8 @@
     },
     {
       "scene_id": "S12",
-      "start_seconds": 36.3,
-      "duration_seconds": 4.0,
+      "start_seconds": 26.72,
+      "duration_seconds": 3.28,
       "voiceover": "Si tienes heridas o diabetes, consulta antes a un médico.",
       "visual_purpose": "Precaución de seguridad",
       "subject": "Tarjeta de aviso con icono médico",
@@ -268,12 +268,12 @@
         "tono neutro"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S12.png"
+      "asset_path": "renders/v04/stills/S12.png"
     },
     {
       "scene_id": "S13",
-      "start_seconds": 40.3,
-      "duration_seconds": 3.0,
+      "start_seconds": 30.0,
+      "duration_seconds": 3.6,
       "voiceover": "Síguenos para más datos saludables.",
       "visual_purpose": "CTA de seguimiento",
       "subject": "Icono de seguir (persona con +)",
@@ -286,7 +286,7 @@
         "pop final"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v03/stills/S13.png"
+      "asset_path": "renders/v04/stills/S13.png"
     }
   ]
 }

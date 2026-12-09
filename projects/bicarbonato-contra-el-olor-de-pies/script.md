@@ -1,7 +1,7 @@
 # Guion — ¿Por qué el bicarbonato le quita el mal olor a tus pies?
 - **Audiencia:** público general.
 - **Objetivo:** entender la neutralización ácido-base aplicada al olor de pies y cómo hacer el remojo con seguridad.
-- **Duración objetivo:** unos 43 s (99 palabras).
+- **Duración final:** 32,3 s de voz y 33,6 s de vídeo (99 palabras).
 - **Plataforma:** TikTok, Reels y Shorts (9:16).
 
 ## Narración
@@ -17,15 +17,15 @@ Una cucharada por litro de agua tibia, quince minutos, y sécate bien.
 Si tienes heridas o diabetes, consulta antes a un médico.
 Síguenos para más datos saludables.
 
-## Estructura
-| Bloque | Tiempo aprox. | Texto |
+## Estructura (tiempos reales de la voz)
+| Bloque | Tiempo | Texto |
 |---|---|---|
-| Presentación del canal | 0–1,8 s | Ke salud hablé. |
-| Gancho | 1,8–6,8 s | ¿Por qué el bicarbonato…? |
-| Contexto | 6,8–12,3 s | El sudor casi no huele… bacterias |
-| Explicación | 12,3–31,3 s | Ácido isovalérico → base suave → sal que no se evapora |
-| Conclusión práctica | 31,3–40,3 s | Receta y precaución |
-| CTA | 40,3–43,3 s | Síguenos para más datos saludables |
+| Presentación del canal | 0–1,2 s | Ke salud hablé. |
+| Gancho | 1,2–4,3 s | ¿Por qué el bicarbonato…? |
+| Contexto | 4,3–8,5 s | El sudor casi no huele… bacterias |
+| Explicación | 8,5–22,4 s | Ácido isovalérico → base suave → sal que no se evapora |
+| Conclusión práctica | 22,4–30,0 s | Receta y precaución |
+| CTA | 30,0–33,6 s | Síguenos para más datos saludables |
 
 ## Texto en pantalla
 - KE SALUD HABLÉ
