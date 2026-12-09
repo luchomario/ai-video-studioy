@@ -5,7 +5,7 @@
     "height": 1920,
     "fps": 30
   },
-  "total_seconds": 43.49,
+  "total_seconds": 39.7,
   "palette": {
     "bg": "#3A0CA3→#7209B7",
     "bone": "#F8F4E3",
@@ -19,26 +19,26 @@
   "scenes": [
     {
       "scene_id": "S00",
-      "start_seconds": 0,
-      "duration_seconds": 1.23,
-      "voiceover": "Ke salud hablé.",
+      "start_seconds": 0.0,
+      "duration_seconds": 1.43,
+      "voiceover": "Ke salud hable.",
       "visual_purpose": "Presentación del canal",
-      "subject": "Rótulo KE SALUD HABLÉ",
+      "subject": "Rótulo del canal KE SALUD HABLE",
       "shot": "tarjeta frontal",
       "camera_motion": "escala suave",
       "look": "motion graphics",
       "action": "anillo se dibuja; aparece el nombre",
-      "on_screen_text": "KE SALUD HABLÉ",
+      "on_screen_text": "KE SALUD HABLE",
       "sound": [
         "golpe de marca suave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S00.png"
+      "asset_path": "renders/v02/stills/S00.png"
     },
     {
       "scene_id": "S01",
-      "start_seconds": 1.23,
-      "duration_seconds": 3.84,
+      "start_seconds": 1.43,
+      "duration_seconds": 2.53,
       "voiceover": "¿Por qué te duele el trasero después de horas en bici?",
       "visual_purpose": "Gancho: situación reconocible",
       "subject": "Bicicleta de perfil con reloj que avanza y destello de dolor en el sillín",
@@ -51,7 +51,7 @@
         "rodar de ruedas + tic-tac"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S01.png",
+      "asset_path": "renders/v02/stills/S01.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S01.mp4",
@@ -61,9 +61,9 @@
     },
     {
       "scene_id": "S02",
-      "start_seconds": 5.07,
-      "duration_seconds": 2.86,
-      "voiceover": "No es solo el músculo: es la presión.",
+      "start_seconds": 3.96,
+      "duration_seconds": 2.68,
+      "voiceover": "No es solo el músculo: ¡es la presión!",
       "visual_purpose": "Giro: el problema es la presión",
       "subject": "Flechas de peso que bajan sobre el sillín y manómetro que sube",
       "shot": "plano medio frontal",
@@ -75,12 +75,12 @@
         "golpe grave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S02.png"
+      "asset_path": "renders/v02/stills/S02.png"
     },
     {
       "scene_id": "S03",
-      "start_seconds": 7.93,
-      "duration_seconds": 3.84,
+      "start_seconds": 6.64,
+      "duration_seconds": 4.36,
       "voiceover": "Te sientas sobre dos huesos de la pelvis: las tuberosidades isquiáticas.",
       "visual_purpose": "Identificar los huesos",
       "subject": "Pelvis esquemática con los dos isquiones resaltados sobre el sillín",
@@ -93,12 +93,12 @@
         "pings en cada hueso"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S03.png"
+      "asset_path": "renders/v02/stills/S03.png"
     },
     {
       "scene_id": "S04",
-      "start_seconds": 11.77,
-      "duration_seconds": 7.1,
+      "start_seconds": 11.0,
+      "duration_seconds": 6.12,
       "voiceover": "Todo tu peso cae ahí, y la piel y el músculo quedan aplastados contra el sillín, con menos flujo de sangre.",
       "visual_purpose": "Mostrar compresión de tejidos y flujo",
       "subject": "Corte transversal hueso–músculo–grasa–piel–sillín con un vaso sanguíneo",
@@ -111,12 +111,12 @@
         "presión sorda + latido lento"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S04.png"
+      "asset_path": "renders/v02/stills/S04.png"
     },
     {
       "scene_id": "S05",
-      "start_seconds": 18.87,
-      "duration_seconds": 5.79,
+      "start_seconds": 17.12,
+      "duration_seconds": 5.4,
       "voiceover": "Justo en esos huesos se anclan los isquiotibiales, que trabajan en cada pedalada junto al glúteo mayor.",
       "visual_purpose": "Músculos implicados",
       "subject": "Vista posterior: isquiotibiales desde el isquion y glúteo mayor, que se contraen al ritmo del pedaleo",
@@ -129,13 +129,13 @@
         "pulso rítmico"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S05.png"
+      "asset_path": "renders/v02/stills/S05.png"
     },
     {
       "scene_id": "S06",
-      "start_seconds": 24.66,
-      "duration_seconds": 5.47,
-      "voiceover": "Y si cargas el peso hacia adelante, se comprime el nervio pudendo: por eso el hormigueo.",
+      "start_seconds": 22.52,
+      "duration_seconds": 4.88,
+      "voiceover": "Y si cargas el peso hacia adelante, se comprime el nervio pudendo: ¡por eso el hormigueo!",
       "visual_purpose": "Nervio pudendo",
       "subject": "Vista lateral: pelvis que se inclina hacia la punta del sillín y nervio amarillo comprimido con chispas",
       "shot": "vista lateral esquemática",
@@ -147,12 +147,12 @@
         "chisporroteo eléctrico suave"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S06.png"
+      "asset_path": "renders/v02/stills/S06.png"
     },
     {
       "scene_id": "S07",
-      "start_seconds": 30.13,
-      "duration_seconds": 7.1,
+      "start_seconds": 27.4,
+      "duration_seconds": 6.07,
       "voiceover": "Usa un sillín del ancho de esos huesos, un short acolchado, y párate en los pedales cada diez a quince minutos.",
       "visual_purpose": "Consejos accionables",
       "subject": "Tres tarjetas: ancho del sillín, short acolchado, de pie cada 10–15 min",
@@ -165,7 +165,7 @@
         "clics suaves"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S07.png",
+      "asset_path": "renders/v02/stills/S07.png",
       "optional_external_shot": {
         "asset_status": "needs_asset",
         "asset_path": "assets/video/S07.mp4",
@@ -175,8 +175,8 @@
     },
     {
       "scene_id": "S08",
-      "start_seconds": 37.23,
-      "duration_seconds": 3.18,
+      "start_seconds": 33.47,
+      "duration_seconds": 2.64,
       "voiceover": "Si el dolor dura días, consulta a un profesional.",
       "visual_purpose": "Aviso de seguridad",
       "subject": "Tarjeta de aviso con icono médico",
@@ -189,13 +189,13 @@
         "tono neutro"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S08.png"
+      "asset_path": "renders/v02/stills/S08.png"
     },
     {
       "scene_id": "S09",
-      "start_seconds": 40.41,
-      "duration_seconds": 3.08,
-      "voiceover": "Síguenos para más datos saludables.",
+      "start_seconds": 36.11,
+      "duration_seconds": 3.59,
+      "voiceover": "¡Síguenos para más datos saludables!",
       "visual_purpose": "CTA",
       "subject": "Icono de seguir",
       "shot": "tarjeta frontal",
@@ -207,7 +207,7 @@
         "pop final"
       ],
       "asset_status": "code_generated",
-      "asset_path": "renders/v01/stills/S09.png"
+      "asset_path": "renders/v02/stills/S09.png"
     }
   ]
 }

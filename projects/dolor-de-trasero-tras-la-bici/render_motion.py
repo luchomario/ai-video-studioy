@@ -341,7 +341,7 @@ def s00(c, t, d):
     c.poly([(540, 690), (470, 830), (610, 830)], alpha(hexrgb("#FFFFFF"), a))       # simple drop/leaf mark
     c.circle(540, 830, 70, alpha(hexrgb("#FFFFFF"), a))
     c.text(540, 1130, "KE SALUD", 104, alpha(TEXT, a))
-    c.text(540, 1245, "HABLÉ", 104, alpha(SALT, a))
+    c.text(540, 1245, "HABLE", 104, alpha(SALT, a))
 
 
 def s09(c, t, d):
