@@ -14,10 +14,12 @@ El núcleo del proyecto es la Skill `ai-video-studio`. Le da a Claude un flujo d
 │           ├── SKILL.md                  # Instrucciones de la Skill (las carga Claude Code)
 │           ├── INSTALL.txt               # Notas de instalación originales (Windows)
 │           ├── references/
+│           │   ├── ai-generation.md      # Imágenes y vídeos con IA: modelos, costos y flujo
 │           │   ├── elevenlabs.md         # Reglas para usar la API de ElevenLabs
 │           │   ├── project-schema.md     # Esquema de scenes.json y plantillas
 │           │   └── visual-direction.md   # Guía de dirección visual
 │           ├── scripts/
+│           │   ├── ai_assets.py          # Guarda, pasa a vertical y registra tomas de IA o stock
 │           │   ├── create_project.py     # Crea el esqueleto de un vídeo nuevo
 │           │   ├── generate_voice_elevenlabs.py  # Genera la narración con ElevenLabs
 │           │   └── validate_video.py     # Control técnico del MP4 con ffprobe
@@ -101,6 +103,20 @@ python3 .claude/skills/ai-video-studio/scripts/validate_video.py \
 ```
 
 `validate_video.py` comprueba resolución 1080x1920, H.264, 30 fps, audio AAC y duración. Admite `--min-seconds`, `--max-seconds` y `--fps` (por ejemplo `--fps 29.97`) para ajustar los límites.
+
+## Tomas realistas con IA
+
+Con el conector de ElevenLabs activo, la Skill puede generar imágenes fotorrealistas y clips cortos (Seedream, Gemini, Kling, Veo, LTX). Gastan créditos, así que siempre muestra primero un presupuesto y espera tu aprobación. La guía completa, con costos medidos y reglas de prompts, está en `.claude/skills/ai-video-studio/references/ai-generation.md`.
+
+Pídele a Claude, por ejemplo: "Presupuesto de IA para el vídeo de la bici" o "Genera las tomas con IA".
+
+Cada toma generada o de stock se registra así:
+
+```bash
+python3 .claude/skills/ai-video-studio/scripts/ai_assets.py add --project projects/mi-video \
+  --scene S01 --kind video --url "URL_DEL_RESULTADO" --model kling-2.5-turbo --credits 2121 --prompt "..."
+python3 .claude/skills/ai-video-studio/scripts/ai_assets.py budget --project projects/mi-video
+```
 
 ## Prueba rápida sin ElevenLabs
 

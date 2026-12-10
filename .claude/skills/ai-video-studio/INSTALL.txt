@@ -24,3 +24,10 @@ La Skill no publica videos automáticamente ni realiza llamadas pagadas sin apro
 
 Generar voz (después de configurar ELEVENLABS_API_KEY y ELEVENLABS_VOICE_ID):
 python .claude\skills\ai-video-studio\scripts\generate_voice_elevenlabs.py projects\mi-video\script-voz.txt projects\mi-video\voiceover\narracion.mp3
+
+Tomas realistas con IA (opcional, gasta créditos de ElevenLabs):
+- Conecta ElevenLabs como conector en Claude (herramientas mcp__Elevenlabs__creative_*).
+- Lee references/ai-generation.md: modelos recomendados, costos y flujo (presupuesto -> aprobación -> generación).
+- Registra cada imagen o clip generado o de stock:
+  python .claude\skills\ai-video-studio\scripts\ai_assets.py add --project projects\mi-video --scene S01 --kind video --url "URL" --model kling-2.5-turbo --credits 2121
+  python .claude\skills\ai-video-studio\scripts\ai_assets.py budget --project projects\mi-video
