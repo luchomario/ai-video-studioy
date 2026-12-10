@@ -108,6 +108,35 @@ def make_background():
     grain = np.repeat(np.repeat(grain, 2, axis=0), 2, axis=1)
     return Image.fromarray(np.clip(base + grain, 0, 255).astype(np.uint8), "RGB")
 
+# ---------- real footage (Mixkit Stock Video Free License, fetched by get_footage.sh) ----------
+FOOTAGE_ON = False  # set by --footage
+# scene -> (clip, start second in the clip, horizontal crop centre 0..1, darkening 0..1)
+FOOTAGE = {"S00": ("41891.mp4", 2.0, 0.55, 0.55),
+           "S01": ("40864.mp4", 0.0, 0.30, 0.25),
+           "S09": ("40901.mp4", 5.5, 0.50, 0.45)}
+_footage_cache = {}
+
+def footage_frames(sid, dur):
+    """Decode the clip once: vertical 9:16 crop at 1080x1920, 30 fps, graded toward the brand purple."""
+    if sid in _footage_cache: return _footage_cache[sid]
+    clip, start, cx, dark = FOOTAGE[sid]; path = HERE / "assets/footage" / clip
+    if not path.exists(): sys.exit(f"Missing {path}; run ./get_footage.sh first")
+    vf = (f"fps={FPS},crop='min(iw,ih*9/16)':ih:'(iw-min(iw,ih*9/16))*{cx}':0,"
+          f"scale={W}:{H}:flags=lanczos,eq=saturation=1.15:contrast=1.05")
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(start), "-i", str(path), "-t", f"{dur + 0.6:.2f}",
+                          "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], check=True, capture_output=True).stdout
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3).astype(np.float32)
+    gy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    shade = 1 - dark * (0.55 + 0.45 * np.abs(gy - 0.45) * 2)          # darker top/bottom keeps text legible
+    tint = np.array(BG1[:3], np.float32) * 0.18
+    _footage_cache[sid] = [np.clip(f * shade * 0.9 + tint, 0, 255).astype(np.uint8) for f in fr]
+    return _footage_cache[sid]
+
+def footage_bg(sc, t):
+    frames = footage_frames(sc["scene_id"], sc["duration_seconds"])
+    f = frames[min(len(frames) - 1, max(0, int(t * FPS)))]
+    return Image.fromarray(f, "RGB").resize((W * SS, H * SS), Image.BICUBIC)
+
 # ---------- reusable shapes ----------
 def title(c, s, t, y=400):
     """Animated title pill, safe area (y 300-500)."""
@@ -280,6 +309,13 @@ def bike(c, x, y, s, t, a=1.0):
     return (x - 80 * s, y - 295 * s)                                                                  # saddle point
 
 def s01(c, t, d):
+    if FOOTAGE_ON:  # real rider on the saddle; keep the clock and title
+        cx, cy = 830, 690; c.circle(cx, cy, 80, alpha(hexrgb("#000000"), 0.35), TEXT, 6)
+        c.line([(cx, cy), (cx + 55 * math.cos(t * 9 - 1.57), cy + 55 * math.sin(t * 9 - 1.57))], TEXT, 8)
+        c.line([(cx, cy), (cx + 35 * math.cos(t * 0.8 - 1.57), cy + 35 * math.sin(t * 0.8 - 1.57))], YELLOW, 10)
+        p = ease(seg(t, d * 0.35, d * 0.6)); pulse = 0.75 + 0.25 * math.sin(t * 9)
+        if p > 0: c.glow(600, 660, 190, MUSCLE, 0.55 * p * pulse)   # pain where the body meets the saddle
+        title(c, "¿DOLOR TRAS LA BICI?", t); return
     sp = bike(c, 540, 1180, 1.0, t)
     cx, cy = 830, 690; c.circle(cx, cy, 80, alpha(hexrgb("#FFFFFF"), 0.12), TEXT, 6)   # clock: hours fly by
     c.line([(cx, cy), (cx + 55 * math.cos(t * 9 - 1.57), cy + 55 * math.sin(t * 9 - 1.57))], TEXT, 8)
@@ -565,7 +601,10 @@ def camera(img, sc, t):
     return img.transform((w, h), Image.AFFINE, (cw / w, 0, x0, 0, ch / h, y0), Image.BICUBIC)
 
 def render_scene(bg, sc, t, with_guide, caps=None, gt=0.0):
-    c = Canvas(bg); particles(c, sc["start_seconds"] + t); SCENES[sc["scene_id"]](c, t, sc["duration_seconds"])
+    real = FOOTAGE_ON and sc["scene_id"] in FOOTAGE
+    c = Canvas(footage_bg(sc, t) if real else bg)
+    if not real: particles(c, sc["start_seconds"] + t)
+    SCENES[sc["scene_id"]](c, t, sc["duration_seconds"])
     if CAMERA: c.img = camera(c.img, sc, t); c.d = ImageDraw.Draw(c.img, "RGBA")
     if with_guide: guide(c, sc["voiceover"])
     if caps: captions(c, caps, gt)  # same caption on both sides of a crossfade; never moved by the camera
@@ -577,8 +616,9 @@ def main():
     ap.add_argument("--stills", help="also save a PNG per scene into this folder")
     ap.add_argument("--captions", help="SRT to burn in (needs voiceover/narracion_palabras.json for word highlight)")
     ap.add_argument("--camera", action="store_true", help="slow push-in/out camera moves per scene")
+    ap.add_argument("--footage", action="store_true", help="use real Mixkit clips for intro, S01 and outro")
     args = ap.parse_args()
-    global CAMERA; CAMERA = args.camera
+    global CAMERA, FOOTAGE_ON; CAMERA = args.camera; FOOTAGE_ON = args.footage
     manifest = json.loads((HERE / "scenes.json").read_text(encoding="utf-8"))
     scenes = manifest["scenes"]; total = sum(s["duration_seconds"] for s in scenes)
     out = (HERE / args.out); out.parent.mkdir(parents=True, exist_ok=True)

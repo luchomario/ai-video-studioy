@@ -78,6 +78,8 @@ def write_wav(path, x):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--voice", required=True); ap.add_argument("--out", required=True)
+    ap.add_argument("--music", help="real music file to use instead of the synthesised bed (e.g. a Mixkit track)")
+    ap.add_argument("--music-start", type=float, default=0.0, help="second of the track where the bed starts")
     args = ap.parse_args()
     out = HERE / args.out
     if out.exists(): sys.exit(f"Refusing to overwrite {out}")
@@ -88,7 +90,14 @@ def main():
         w = whoosh(seed=i); p0 = max(0, int((s["start_seconds"] - 0.25) * SR)); p1 = min(len(sfx), p0 + len(w))
         sfx[p0:p1] += w[: p1 - p0]
     tmp = Path(tempfile.mkdtemp())
-    write_wav(tmp / "music.wav", mus); write_wav(tmp / "sfx.wav", sfx)
+    write_wav(tmp / "sfx.wav", sfx)
+    if args.music:  # trim, level to a quiet bed and fade out with the video
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(args.music_start), "-i", str(HERE / args.music),
+                        "-t", f"{total:.3f}", "-af", f"loudnorm=I=-26:TP=-6,afade=t=in:d=0.3,"
+                        f"afade=t=out:st={total - 1.5:.3f}:d=1.5", "-ar", "48000", "-ac", "2", str(tmp / "music.wav")],
+                       check=True)
+    else:
+        write_wav(tmp / "music.wav", mus)
     fc = ("[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[v][sc];"
           "[1:a][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[mduck];"
           "[mduck]volume=0.55[m];[2:a]volume=0.5[s];"

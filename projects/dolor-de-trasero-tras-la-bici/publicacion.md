@@ -1,6 +1,6 @@
 # Textos para publicar
 
-Vídeo: `renders/v04/master_v04_subtitulado.mp4` (39,7 s, 9:16).
+Vídeo: `renders/v05/master_v05_subtitulado.mp4` (39,7 s, 9:16).
 
 ---
 
