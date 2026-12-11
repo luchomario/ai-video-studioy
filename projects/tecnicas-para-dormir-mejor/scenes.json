@@ -1,0 +1,151 @@
+{
+  "project": "tecnicas-para-dormir-mejor",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 49.22,
+  "palette": {
+    "bg": "#3A0CA3→#7209B7",
+    "warm": "#FF5D73",
+    "cool": "#4CC9F0",
+    "moon": "#FFE29A",
+    "good": "#06F2A0",
+    "text": "#FFFFFF"
+  },
+  "scenes": [
+    {
+      "scene_id": "S00",
+      "start_seconds": 0.0,
+      "duration_seconds": 1.22,
+      "voiceover": "Ke salud hable.",
+      "visual": "Intro del canal sobre un dormitorio real de noche",
+      "on_screen_text": "KE SALUD HABLE",
+      "asset_status": "stock",
+      "source": "Mixkit 3111",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S01",
+      "start_seconds": 1.22,
+      "duration_seconds": 4.74,
+      "voiceover": "¿No puedes dormir? Tres técnicas que la ciencia respalda… ¡y cuál es la mejor!",
+      "visual": "Mujer despierta en la cama (real) + 3 números y 'la mejor'",
+      "on_screen_text": "¿NO PUEDES DORMIR?",
+      "asset_status": "stock",
+      "source": "Mixkit 51385",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 5.96,
+      "duration_seconds": 3.63,
+      "voiceover": "Uno: ducha tibia, una o dos horas antes de acostarte.",
+      "visual": "Ducha real + reloj y chip '1–2 h antes'",
+      "on_screen_text": "1 · DUCHA TIBIA",
+      "asset_status": "stock",
+      "source": "Mixkit 42914",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 9.59,
+      "duration_seconds": 7.81,
+      "voiceover": "¿Por qué funciona? El calor lleva la sangre a manos y pies, tu cuerpo se enfría por dentro, y esa bajada le avisa al cerebro que es hora de dormir.",
+      "visual": "Silueta: manos y pies se encienden, la temperatura interna baja en el termómetro, luna y Zzz en la cabeza",
+      "on_screen_text": "¿POR QUÉ FUNCIONA?",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 17.4,
+      "duration_seconds": 3.56,
+      "voiceover": "Dos: escribe cinco minutos tu lista de pendientes de mañana.",
+      "visual": "Mano escribiendo en libreta (real) + reloj de 5 min",
+      "on_screen_text": "2 · LISTA DE PENDIENTES",
+      "asset_status": "stock",
+      "source": "Mixkit 42655",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 20.96,
+      "duration_seconds": 5.15,
+      "voiceover": "Sacas las preocupaciones de la cabeza: ¡en un estudio, se durmieron unos nueve minutos antes!",
+      "visual": "Preocupaciones salen de la cabeza a la libreta, casillas marcadas, insignia −9 min",
+      "on_screen_text": "SACAS LO QUE TE PREOCUPA",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 26.11,
+      "duration_seconds": 7.43,
+      "voiceover": "Tres: respira lento. Inhala en cuatro, exhala en seis. Baja el ritmo del corazón y activa el modo descanso.",
+      "visual": "Círculo que se expande (inhala 4) y se contrae (exhala 6); corazón que late más lento",
+      "on_screen_text": "3 · RESPIRACIÓN LENTA",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 33.54,
+      "duration_seconds": 2.86,
+      "voiceover": "¿Y la mejor? Si en unos veinte minutos no te duermes,",
+      "visual": "Mujer inquieta en la cama (real) + reloj de 20 min",
+      "on_screen_text": "★ LA MEJOR",
+      "asset_status": "stock",
+      "source": "Mixkit 51399",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S08",
+      "start_seconds": 36.4,
+      "duration_seconds": 3.24,
+      "voiceover": "levántate, haz algo tranquilo y vuelve solo con sueño.",
+      "visual": "Mujer que camina por su departamento de noche (real) + 3 pasos",
+      "on_screen_text": "CONTROL DE ESTÍMULOS",
+      "asset_status": "stock",
+      "source": "Mixkit 51403",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S09",
+      "start_seconds": 39.64,
+      "duration_seconds": 6.14,
+      "voiceover": "Así tu cerebro vuelve a unir cama con dormir. Es parte de la terapia que los médicos recomiendan primero contra el insomnio.",
+      "visual": "Cama y cerebro unidos por un enlace que pasa de rojo a verde; tarjeta 'Terapia de primera línea (TCC-I)'; aviso de consultar",
+      "on_screen_text": "¿POR QUÉ ES LA MEJOR?",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave en el corte + música de fondo"
+    },
+    {
+      "scene_id": "S10",
+      "start_seconds": 45.78,
+      "duration_seconds": 3.44,
+      "voiceover": "¡Síguenos para más datos saludables!",
+      "visual": "Mujer quedándose dormida (real) + ícono seguir",
+      "on_screen_text": "SÍGUENOS",
+      "asset_status": "stock",
+      "source": "Mixkit 51383",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave en el corte + música de fondo"
+    }
+  ]
+}
