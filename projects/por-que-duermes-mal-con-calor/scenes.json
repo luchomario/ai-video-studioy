@@ -1,0 +1,107 @@
+{
+  "project": "por-que-duermes-mal-con-calor",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 40.66,
+  "scenes": [
+    {
+      "scene_id": "S00",
+      "start_seconds": 0.0,
+      "duration_seconds": 1.32,
+      "voiceover": "Ke salud hable.",
+      "visual": "Intro sobre dormitorio real",
+      "on_screen_text": "KE SALUD HABLE",
+      "asset_status": "stock",
+      "source": "Mixkit 3111",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S01",
+      "start_seconds": 1.32,
+      "duration_seconds": 2.32,
+      "voiceover": "¿Por qué duermes tan mal cuando hace calor?",
+      "visual": "Mujer inquieta en la cama (real), tinte cálido, termómetro que sube",
+      "on_screen_text": "¿DUERMES MAL CON CALOR?",
+      "asset_status": "stock",
+      "source": "Mixkit 51399",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 3.64,
+      "duration_seconds": 5.88,
+      "voiceover": "Para dormirte, tu cuerpo tiene que bajar su temperatura interna, y suelta ese calor por las manos y los pies.",
+      "visual": "Silueta: núcleo caliente se enfría, ondas de calor salen por manos y pies",
+      "on_screen_text": "TU CUERPO NECESITA ENFRIARSE",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 9.52,
+      "duration_seconds": 6.04,
+      "voiceover": "Pero si la habitación está caliente, ese calor no tiene adónde ir: tardas más en dormirte y despiertas más.",
+      "visual": "Silueta dentro de una habitación roja: el calor rebota en las paredes; reloj que se alarga y alertas de despertar",
+      "on_screen_text": "HABITACIÓN CALIENTE",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 15.56,
+      "duration_seconds": 10.19,
+      "voiceover": "Un estudio con más de cuarenta y siete mil personas lo midió: en noches de más de treinta grados, durmieron unos catorce minutos menos. Y en los adultos mayores, el efecto es el doble.",
+      "visual": "Grilla de personas, termómetro 30 °C, insignia −14 min, ×2 en adultos mayores",
+      "on_screen_text": "LO QUE DICE LA CIENCIA",
+      "asset_status": "code_generated",
+      "source": "render_motion.py",
+      "licence": null,
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 25.75,
+      "duration_seconds": 4.09,
+      "voiceover": "¿Qué hacer? Lo ideal es una habitación cerca de los dieciocho grados.",
+      "visual": "Habitación real con ventilador de techo + termómetro 18 °C",
+      "on_screen_text": "¿QUÉ HACER?",
+      "asset_status": "stock",
+      "source": "Mixkit 4046",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 29.84,
+      "duration_seconds": 7.22,
+      "voiceover": "Cierra las cortinas de día, usa ropa de algodón, prende un ventilador y date una ducha tibia una o dos horas antes de acostarte.",
+      "visual": "Lista de 4 consejos que se marcan, sobre la ducha real",
+      "on_screen_text": "4 TRUCOS",
+      "asset_status": "stock",
+      "source": "Mixkit 42914",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave + música de fondo"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 37.06,
+      "duration_seconds": 3.6,
+      "voiceover": "¡Síguenos para más datos saludables!",
+      "visual": "Mujer quedándose dormida (real) + ícono seguir",
+      "on_screen_text": "SÍGUENOS",
+      "asset_status": "stock",
+      "source": "Mixkit 51383",
+      "licence": "Mixkit Stock Video Free License",
+      "sound": "whoosh suave + música de fondo"
+    }
+  ]
+}

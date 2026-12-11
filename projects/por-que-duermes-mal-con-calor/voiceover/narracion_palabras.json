@@ -1,0 +1,632 @@
+{
+ "source": "ElevenLabs eleven_v4, voz Diego León - Calm & Educational (JArSt77V5Tbp93A7a5fO), tono animado con tags, 1 toma (375 créditos); tiempos por palabra devueltos por la generación",
+ "audio": "narracion_diego_leon_v4.mp3",
+ "duration_seconds": 39.31,
+ "words": [
+  {
+   "text": "Ke",
+   "start": 0.137,
+   "end": 0.16
+  },
+  {
+   "text": "salud",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "text": "hable.",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "text": "¿Por",
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "text": "qué",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "duermes",
+   "start": 1.76,
+   "end": 2.08
+  },
+  {
+   "text": "tan",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "text": "mal",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "cuando",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "hace",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "calor?",
+   "start": 3.08,
+   "end": 3.52
+  },
+  {
+   "text": "Para",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "text": "dormirte,",
+   "start": 3.92,
+   "end": 4.56
+  },
+  {
+   "text": "tu",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "text": "cuerpo",
+   "start": 4.773,
+   "end": 5.04
+  },
+  {
+   "text": "tiene",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "text": "que",
+   "start": 5.28,
+   "end": 5.36
+  },
+  {
+   "text": "bajar",
+   "start": 5.467,
+   "end": 5.68
+  },
+  {
+   "text": "su",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "text": "temperatura",
+   "start": 5.92,
+   "end": 6.32
+  },
+  {
+   "text": "interna,",
+   "start": 6.4,
+   "end": 7.04
+  },
+  {
+   "text": "y",
+   "start": 7.08,
+   "end": 7.12
+  },
+  {
+   "text": "suelta",
+   "start": 7.2,
+   "end": 7.44
+  },
+  {
+   "text": "ese",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "text": "calor",
+   "start": 7.76,
+   "end": 7.92
+  },
+  {
+   "text": "por",
+   "start": 8,
+   "end": 8.16
+  },
+  {
+   "text": "las",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "text": "manos",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "text": "y",
+   "start": 8.68,
+   "end": 8.72
+  },
+  {
+   "text": "los",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "text": "pies.",
+   "start": 8.96,
+   "end": 9.28
+  },
+  {
+   "text": "Pero",
+   "start": 9.64,
+   "end": 9.68
+  },
+  {
+   "text": "si",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "text": "la",
+   "start": 9.88,
+   "end": 9.92
+  },
+  {
+   "text": "habitación",
+   "start": 10.04,
+   "end": 10.4
+  },
+  {
+   "text": "está",
+   "start": 10.48,
+   "end": 10.6
+  },
+  {
+   "text": "caliente,",
+   "start": 10.64,
+   "end": 11.28
+  },
+  {
+   "text": "ese",
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "text": "calor",
+   "start": 11.6,
+   "end": 11.76
+  },
+  {
+   "text": "no",
+   "start": 11.84,
+   "end": 11.92
+  },
+  {
+   "text": "tiene",
+   "start": 12,
+   "end": 12.16
+  },
+  {
+   "text": "adónde",
+   "start": 12.2,
+   "end": 12.48
+  },
+  {
+   "text": "ir:",
+   "start": 12.56,
+   "end": 13.04
+  },
+  {
+   "text": "tardas",
+   "start": 13.08,
+   "end": 13.36
+  },
+  {
+   "text": "más",
+   "start": 13.44,
+   "end": 13.52
+  },
+  {
+   "text": "en",
+   "start": 13.6,
+   "end": 13.68
+  },
+  {
+   "text": "dormirte",
+   "start": 13.72,
+   "end": 14.16
+  },
+  {
+   "text": "y",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "text": "despiertas",
+   "start": 14.52,
+   "end": 14.96
+  },
+  {
+   "text": "más.",
+   "start": 15.04,
+   "end": 15.48
+  },
+  {
+   "text": "Un",
+   "start": 15.68,
+   "end": 15.76
+  },
+  {
+   "text": "estudio",
+   "start": 15.84,
+   "end": 16.16
+  },
+  {
+   "text": "con",
+   "start": 16.24,
+   "end": 16.32
+  },
+  {
+   "text": "más",
+   "start": 16.36,
+   "end": 16.48
+  },
+  {
+   "text": "de",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "text": "cuarenta",
+   "start": 16.68,
+   "end": 17
+  },
+  {
+   "text": "y",
+   "start": 17.04,
+   "end": 17.12
+  },
+  {
+   "text": "siete",
+   "start": 17.173,
+   "end": 17.28
+  },
+  {
+   "text": "mil",
+   "start": 17.44,
+   "end": 17.52
+  },
+  {
+   "text": "personas",
+   "start": 17.6,
+   "end": 18.08
+  },
+  {
+   "text": "lo",
+   "start": 18.12,
+   "end": 18.16
+  },
+  {
+   "text": "midió:",
+   "start": 18.28,
+   "end": 18.88
+  },
+  {
+   "text": "en",
+   "start": 18.96,
+   "end": 19.04
+  },
+  {
+   "text": "noches",
+   "start": 19.12,
+   "end": 19.36
+  },
+  {
+   "text": "de",
+   "start": 19.44,
+   "end": 19.52
+  },
+  {
+   "text": "más",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "text": "de",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "text": "treinta",
+   "start": 19.84,
+   "end": 20.16
+  },
+  {
+   "text": "grados,",
+   "start": 20.24,
+   "end": 20.72
+  },
+  {
+   "text": "durmieron",
+   "start": 20.773,
+   "end": 21.12
+  },
+  {
+   "text": "unos",
+   "start": 21.24,
+   "end": 21.36
+  },
+  {
+   "text": "catorce",
+   "start": 21.44,
+   "end": 21.84
+  },
+  {
+   "text": "minutos",
+   "start": 21.92,
+   "end": 22.24
+  },
+  {
+   "text": "menos.",
+   "start": 22.32,
+   "end": 22.96
+  },
+  {
+   "text": "Y",
+   "start": 23,
+   "end": 23.04
+  },
+  {
+   "text": "en",
+   "start": 23.08,
+   "end": 23.12
+  },
+  {
+   "text": "los",
+   "start": 23.16,
+   "end": 23.2
+  },
+  {
+   "text": "adultos",
+   "start": 23.28,
+   "end": 23.6
+  },
+  {
+   "text": "mayores,",
+   "start": 23.68,
+   "end": 24.16
+  },
+  {
+   "text": "el",
+   "start": 24.2,
+   "end": 24.24
+  },
+  {
+   "text": "efecto",
+   "start": 24.32,
+   "end": 24.64
+  },
+  {
+   "text": "es",
+   "start": 24.72,
+   "end": 24.8
+  },
+  {
+   "text": "el",
+   "start": 24.88,
+   "end": 24.96
+  },
+  {
+   "text": "doble.",
+   "start": 25.04,
+   "end": 25.6
+  },
+  {
+   "text": "¿Qué",
+   "start": 25.874,
+   "end": 25.92
+  },
+  {
+   "text": "hacer?",
+   "start": 26.053,
+   "end": 26.52
+  },
+  {
+   "text": "Lo",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "text": "ideal",
+   "start": 27,
+   "end": 27.2
+  },
+  {
+   "text": "es",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "text": "una",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "text": "habitación",
+   "start": 27.64,
+   "end": 28
+  },
+  {
+   "text": "cerca",
+   "start": 28.08,
+   "end": 28.4
+  },
+  {
+   "text": "de",
+   "start": 28.44,
+   "end": 28.48
+  },
+  {
+   "text": "los",
+   "start": 28.56,
+   "end": 28.64
+  },
+  {
+   "text": "dieciocho",
+   "start": 28.72,
+   "end": 29.12
+  },
+  {
+   "text": "grados.",
+   "start": 29.2,
+   "end": 29.92
+  },
+  {
+   "text": "Cierra",
+   "start": 29.96,
+   "end": 30.16
+  },
+  {
+   "text": "las",
+   "start": 30.24,
+   "end": 30.32
+  },
+  {
+   "text": "cortinas",
+   "start": 30.4,
+   "end": 30.72
+  },
+  {
+   "text": "de",
+   "start": 30.8,
+   "end": 30.84
+  },
+  {
+   "text": "día,",
+   "start": 30.88,
+   "end": 31.36
+  },
+  {
+   "text": "usa",
+   "start": 31.48,
+   "end": 31.6
+  },
+  {
+   "text": "ropa",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "text": "de",
+   "start": 31.92,
+   "end": 31.96
+  },
+  {
+   "text": "algodón,",
+   "start": 32,
+   "end": 32.72
+  },
+  {
+   "text": "prende",
+   "start": 32.76,
+   "end": 32.96
+  },
+  {
+   "text": "un",
+   "start": 33,
+   "end": 33.04
+  },
+  {
+   "text": "ventilador",
+   "start": 33.16,
+   "end": 33.76
+  },
+  {
+   "text": "y",
+   "start": 33.8,
+   "end": 33.84
+  },
+  {
+   "text": "date",
+   "start": 33.96,
+   "end": 34.08
+  },
+  {
+   "text": "una",
+   "start": 34.16,
+   "end": 34.24
+  },
+  {
+   "text": "ducha",
+   "start": 34.28,
+   "end": 34.48
+  },
+  {
+   "text": "tibia",
+   "start": 34.56,
+   "end": 34.96
+  },
+  {
+   "text": "una",
+   "start": 35.04,
+   "end": 35.28
+  },
+  {
+   "text": "o",
+   "start": 35.36,
+   "end": 35.44
+  },
+  {
+   "text": "dos",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "text": "horas",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "text": "antes",
+   "start": 36.04,
+   "end": 36.16
+  },
+  {
+   "text": "de",
+   "start": 36.187,
+   "end": 36.213
+  },
+  {
+   "text": "acostarte.",
+   "start": 36.24,
+   "end": 37.04
+  },
+  {
+   "text": "¡Síguenos",
+   "start": 37.177,
+   "end": 37.6
+  },
+  {
+   "text": "para",
+   "start": 37.68,
+   "end": 37.92
+  },
+  {
+   "text": "más",
+   "start": 37.96,
+   "end": 38.08
+  },
+  {
+   "text": "datos",
+   "start": 38.16,
+   "end": 38.4
+  },
+  {
+   "text": "saludables!",
+   "start": 38.48,
+   "end": 39.36
+  }
+ ]
+}
