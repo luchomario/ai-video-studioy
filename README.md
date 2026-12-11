@@ -24,10 +24,12 @@ El núcleo del proyecto es la Skill `ai-video-studio`. Le da a Claude un flujo d
 │           │   ├── generate_voice_elevenlabs.py  # Genera la narración con ElevenLabs
 │           │   └── validate_video.py     # Control técnico del MP4 con ffprobe
 │           └── templates/
+│               ├── publicacion-template.md   # Descripciones TikTok/Instagram para copiar y pegar
 │               └── scene-prompt-template.md
 ├── projects/                             # Se crea al generar el primer vídeo
 │   └── <slug>/ brief.md, research.md, script.md, storyboard.md, scenes.json,
-│               assets/, voiceover/, subtitles/, renders/, reports/
+│               assets/, voiceover/, subtitles/, renders/, reports/,
+│               publicacion.md
 └── README.md
 ```
 

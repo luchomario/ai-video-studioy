@@ -114,6 +114,16 @@ Run `scripts/validate_video.py` on every render. Also review visually and aurall
 
 Do not publish or upload automatically. Stop at a review-ready deliverable and request the user's approval. If a check fails, report the issue and fix it before presenting the final render.
 
+### 9. Publication copy (always, at the end)
+Every finished video ends with ready-to-paste descriptions for TikTok and Instagram. Follow `templates/publicacion-template.md`:
+- Save them in `projects/<slug>/publicacion.md`.
+- **Also paste them in the final chat message**, each one inside its own fenced code block (```` ```text ````), so the user can copy it with one tap. Put the TikTok text in one block and the Instagram text in another, with the hashtags inside the same block.
+- Write plain text only: no Markdown (`**`, `#` headings, links in brackets) inside the blocks, because TikTok and Instagram show it literally. Emojis and line breaks are fine.
+- TikTok: short hook + 3–5 key points + a question to drive comments + 8–10 hashtags. Keep it under 2,200 characters (aim for about 400–600).
+- Instagram: hook + what/why/how explanation + caveat if the topic needs one + call to save/share + short source line + 8–10 hashtags. Under 2,200 characters.
+- Use only facts that appear in `research.md`. Include the health caveat (e.g. "consulta a un profesional") when relevant.
+- Credits for music and stock go in a separate "Notas" section of `publicacion.md`, outside the copy-paste blocks.
+
 ## Project conventions
 Use this project structure unless an existing repository already has a sensible structure:
 
@@ -146,6 +156,7 @@ For each video, produce:
 - `subtitles/` — reviewed SRT;
 - `renders/` — review MP4 and clean master;
 - `reports/qc-report.md` — technical and editorial checks.
+- `publicacion.md` — copy-paste TikTok and Instagram descriptions (also shown in the final chat message as code blocks).
 
 ## Interaction contract
 At the start, state the chosen defaults and any missing asset/API dependency. Then proceed without asking about preferences already defined here. Ask before paid API calls (show the credit estimate for AI images/videos first), purchases, publishing, uploading, deleting, or overwriting. If an external visual generator is not configured, still complete the script, storyboard, prompts, code-generated motion graphics where practical, voiceover (if configured), and a clear asset checklist.
@@ -161,5 +172,6 @@ At the start, state the chosen defaults and any missing asset/API dependency. Th
 - “Monta el vídeo” — assemble available assets and audio.
 - “Revisa este vídeo” — technical and editorial quality review.
 - “Adapta este vídeo a Shorts/Reels/TikTok” — prepare platform-specific versions.
+- “Dame la descripción” — TikTok and Instagram copy, ready to paste, in code blocks.
 
 For detailed schemas and API notes, read the relevant files in `references/` before acting.
