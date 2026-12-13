@@ -74,6 +74,8 @@ For every generated-visual prompt specify: subject, action, environment, composi
 Do not use a photorealistic style to imply that a staged or synthetic scene is documentary evidence. Label illustrative reconstructions when necessary.
 
 #### Realistic shots: code, stock or AI
+For body/health explainers in the photoreal "continuous 3D anatomy zoom" style (one camera move from skin down to cells, labelled), follow `references/anatomy-zoom-style.md`.
+
 For each shot choose the cheapest source that is good enough (details and costs in `references/ai-generation.md`):
 1. Code-generated motion graphics for diagrams, labels, steps and invisible processes.
 2. Free stock (e.g. Mixkit) for generic real-world shots. Check and record the licence; do not commit raw stock files when the licence forbids redistribution (ignore them in git and keep a download script).
