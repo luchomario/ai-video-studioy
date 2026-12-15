@@ -1,0 +1,792 @@
+{
+ "source": "ElevenLabs eleven_v4, voz Daniel Virgen - Social media (HtuGURxNnKjZKK6Reqa8), 1 toma (414 créditos); tiempos por palabra de eleven_scribe_v1 (0 créditos)",
+ "audio": "narracion_daniel_virgen_v4.mp3",
+ "duration_seconds": 51.8,
+ "words": [
+  {
+   "text": "¿Qué",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "le",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": "hace",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "text": "una",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "bebida",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "text": "energética",
+   "start": 1.24,
+   "end": 1.76
+  },
+  {
+   "text": "a",
+   "start": 1.8,
+   "end": 1.84
+  },
+  {
+   "text": "tu",
+   "start": 1.92,
+   "end": 2.0
+  },
+  {
+   "text": "cuerpo?",
+   "start": 2.04,
+   "end": 2.68
+  },
+  {
+   "text": "Una",
+   "start": 2.96,
+   "end": 3.12
+  },
+  {
+   "text": "lata",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "text": "típica",
+   "start": 3.44,
+   "end": 3.84
+  },
+  {
+   "text": "trae",
+   "start": 3.92,
+   "end": 4.16
+  },
+  {
+   "text": "unos",
+   "start": 4.28,
+   "end": 4.4
+  },
+  {
+   "text": "80",
+   "start": 4.48,
+   "end": 4.8
+  },
+  {
+   "text": "miligramos",
+   "start": 4.88,
+   "end": 5.36
+  },
+  {
+   "text": "de",
+   "start": 5.4,
+   "end": 5.44
+  },
+  {
+   "text": "cafeína",
+   "start": 5.52,
+   "end": 6.08
+  },
+  {
+   "text": "y",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "text": "27",
+   "start": 6.32,
+   "end": 6.88
+  },
+  {
+   "text": "gramos",
+   "start": 7.04,
+   "end": 7.28
+  },
+  {
+   "text": "de",
+   "start": 7.36,
+   "end": 7.4
+  },
+  {
+   "text": "azúcar:",
+   "start": 7.44,
+   "end": 8.24
+  },
+  {
+   "text": "más",
+   "start": 8.32,
+   "end": 8.56
+  },
+  {
+   "text": "que",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "text": "el",
+   "start": 8.72,
+   "end": 8.8
+  },
+  {
+   "text": "límite",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "text": "ideal",
+   "start": 9.2,
+   "end": 9.52
+  },
+  {
+   "text": "de",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "text": "la",
+   "start": 9.68,
+   "end": 9.8
+  },
+  {
+   "text": "OMS",
+   "start": 9.92,
+   "end": 10.56
+  },
+  {
+   "text": "para",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "text": "todo",
+   "start": 10.96,
+   "end": 11.2
+  },
+  {
+   "text": "un",
+   "start": 11.24,
+   "end": 11.28
+  },
+  {
+   "text": "día.",
+   "start": 11.36,
+   "end": 11.84
+  },
+  {
+   "text": "Al",
+   "start": 12.08,
+   "end": 12.16
+  },
+  {
+   "text": "beberla,",
+   "start": 12.24,
+   "end": 12.8
+  },
+  {
+   "text": "la",
+   "start": 12.84,
+   "end": 12.88
+  },
+  {
+   "text": "cafeína",
+   "start": 12.96,
+   "end": 13.36
+  },
+  {
+   "text": "pasa",
+   "start": 13.44,
+   "end": 13.68
+  },
+  {
+   "text": "rápido",
+   "start": 13.76,
+   "end": 14.08
+  },
+  {
+   "text": "a",
+   "start": 14.12,
+   "end": 14.16
+  },
+  {
+   "text": "la",
+   "start": 14.2,
+   "end": 14.24
+  },
+  {
+   "text": "sangre",
+   "start": 14.32,
+   "end": 14.64
+  },
+  {
+   "text": "y",
+   "start": 14.72,
+   "end": 14.8
+  },
+  {
+   "text": "llega",
+   "start": 14.88,
+   "end": 15.08
+  },
+  {
+   "text": "a",
+   "start": 15.12,
+   "end": 15.16
+  },
+  {
+   "text": "su",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "text": "máximo",
+   "start": 15.413,
+   "end": 15.76
+  },
+  {
+   "text": "entre",
+   "start": 15.88,
+   "end": 16.0
+  },
+  {
+   "text": "los",
+   "start": 16.08,
+   "end": 16.16
+  },
+  {
+   "text": "15",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "text": "minutos",
+   "start": 16.56,
+   "end": 17.04
+  },
+  {
+   "text": "y",
+   "start": 17.12,
+   "end": 17.16
+  },
+  {
+   "text": "las",
+   "start": 17.2,
+   "end": 17.36
+  },
+  {
+   "text": "2",
+   "start": 17.44,
+   "end": 17.6
+  },
+  {
+   "text": "horas.",
+   "start": 17.68,
+   "end": 18.16
+  },
+  {
+   "text": "Ahí",
+   "start": 18.32,
+   "end": 18.64
+  },
+  {
+   "text": "bloquea",
+   "start": 18.72,
+   "end": 19.12
+  },
+  {
+   "text": "la",
+   "start": 19.2,
+   "end": 19.28
+  },
+  {
+   "text": "adenosina,",
+   "start": 19.4,
+   "end": 20.16
+  },
+  {
+   "text": "la",
+   "start": 20.2,
+   "end": 20.24
+  },
+  {
+   "text": "señal",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "text": "de",
+   "start": 20.6,
+   "end": 20.64
+  },
+  {
+   "text": "cansancio",
+   "start": 20.72,
+   "end": 21.2
+  },
+  {
+   "text": "de",
+   "start": 21.28,
+   "end": 21.32
+  },
+  {
+   "text": "tu",
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "text": "cerebro.",
+   "start": 21.52,
+   "end": 22.08
+  },
+  {
+   "text": "Por",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "text": "eso",
+   "start": 22.4,
+   "end": 22.64
+  },
+  {
+   "text": "te",
+   "start": 22.72,
+   "end": 22.8
+  },
+  {
+   "text": "sientes",
+   "start": 22.88,
+   "end": 23.2
+  },
+  {
+   "text": "alerta.",
+   "start": 23.36,
+   "end": 23.84
+  },
+  {
+   "text": "¿Y",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "text": "el",
+   "start": 24.24,
+   "end": 24.32
+  },
+  {
+   "text": "azúcar?",
+   "start": 24.4,
+   "end": 24.8
+  },
+  {
+   "text": "En",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "text": "estudios,",
+   "start": 25.36,
+   "end": 26.0
+  },
+  {
+   "text": "durante",
+   "start": 26.04,
+   "end": 26.24
+  },
+  {
+   "text": "la",
+   "start": 26.32,
+   "end": 26.4
+  },
+  {
+   "text": "primera",
+   "start": 26.52,
+   "end": 26.72
+  },
+  {
+   "text": "hora,",
+   "start": 26.8,
+   "end": 27.2
+  },
+  {
+   "text": "la",
+   "start": 27.24,
+   "end": 27.28
+  },
+  {
+   "text": "gente",
+   "start": 27.36,
+   "end": 27.6
+  },
+  {
+   "text": "se",
+   "start": 27.68,
+   "end": 27.76
+  },
+  {
+   "text": "sintió",
+   "start": 27.84,
+   "end": 28.24
+  },
+  {
+   "text": "más",
+   "start": 28.28,
+   "end": 28.48
+  },
+  {
+   "text": "cansada,",
+   "start": 28.52,
+   "end": 29.2
+  },
+  {
+   "text": "no",
+   "start": 29.28,
+   "end": 29.44
+  },
+  {
+   "text": "menos.",
+   "start": 29.52,
+   "end": 30.04
+  },
+  {
+   "text": "Cinco",
+   "start": 30.24,
+   "end": 30.48
+  },
+  {
+   "text": "horas",
+   "start": 30.56,
+   "end": 30.72
+  },
+  {
+   "text": "después,",
+   "start": 30.84,
+   "end": 31.36
+  },
+  {
+   "text": "aún",
+   "start": 31.4,
+   "end": 31.6
+  },
+  {
+   "text": "tienes",
+   "start": 31.707,
+   "end": 31.92
+  },
+  {
+   "text": "cerca",
+   "start": 32.0,
+   "end": 32.16
+  },
+  {
+   "text": "de",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "text": "la",
+   "start": 32.36,
+   "end": 32.4
+  },
+  {
+   "text": "mitad",
+   "start": 32.48,
+   "end": 32.8
+  },
+  {
+   "text": "de",
+   "start": 32.84,
+   "end": 32.88
+  },
+  {
+   "text": "la",
+   "start": 32.96,
+   "end": 33.0
+  },
+  {
+   "text": "cafeína",
+   "start": 33.04,
+   "end": 33.44
+  },
+  {
+   "text": "en",
+   "start": 33.52,
+   "end": 33.6
+  },
+  {
+   "text": "la",
+   "start": 33.64,
+   "end": 33.68
+  },
+  {
+   "text": "sangre.",
+   "start": 33.76,
+   "end": 34.24
+  },
+  {
+   "text": "Por",
+   "start": 34.4,
+   "end": 34.56
+  },
+  {
+   "text": "eso,",
+   "start": 34.68,
+   "end": 34.88
+  },
+  {
+   "text": "si",
+   "start": 34.96,
+   "end": 35.04
+  },
+  {
+   "text": "la",
+   "start": 35.08,
+   "end": 35.12
+  },
+  {
+   "text": "tomas",
+   "start": 35.2,
+   "end": 35.44
+  },
+  {
+   "text": "por",
+   "start": 35.48,
+   "end": 35.52
+  },
+  {
+   "text": "la",
+   "start": 35.6,
+   "end": 35.64
+  },
+  {
+   "text": "tarde,",
+   "start": 35.68,
+   "end": 36.16
+  },
+  {
+   "text": "puede",
+   "start": 36.2,
+   "end": 36.4
+  },
+  {
+   "text": "quitarte",
+   "start": 36.48,
+   "end": 36.88
+  },
+  {
+   "text": "el",
+   "start": 36.92,
+   "end": 36.96
+  },
+  {
+   "text": "sueño.",
+   "start": 37.04,
+   "end": 37.56
+  },
+  {
+   "text": "Y",
+   "start": 37.76,
+   "end": 37.84
+  },
+  {
+   "text": "en",
+   "start": 37.88,
+   "end": 37.92
+  },
+  {
+   "text": "exceso:",
+   "start": 38.0,
+   "end": 38.6
+  },
+  {
+   "text": "casi",
+   "start": 38.8,
+   "end": 39.04
+  },
+  {
+   "text": "un",
+   "start": 39.12,
+   "end": 39.2
+  },
+  {
+   "text": "litro",
+   "start": 39.28,
+   "end": 39.6
+  },
+  {
+   "text": "subió",
+   "start": 39.68,
+   "end": 39.92
+  },
+  {
+   "text": "la",
+   "start": 39.96,
+   "end": 40.0
+  },
+  {
+   "text": "presión",
+   "start": 40.08,
+   "end": 40.32
+  },
+  {
+   "text": "arterial",
+   "start": 40.48,
+   "end": 40.88
+  },
+  {
+   "text": "y",
+   "start": 40.96,
+   "end": 41.0
+  },
+  {
+   "text": "alteró",
+   "start": 41.04,
+   "end": 41.36
+  },
+  {
+   "text": "la",
+   "start": 41.4,
+   "end": 41.44
+  },
+  {
+   "text": "actividad",
+   "start": 41.56,
+   "end": 41.92
+  },
+  {
+   "text": "eléctrica",
+   "start": 42.0,
+   "end": 42.4
+  },
+  {
+   "text": "del",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "text": "corazón",
+   "start": 42.64,
+   "end": 42.96
+  },
+  {
+   "text": "en",
+   "start": 43.04,
+   "end": 43.12
+  },
+  {
+   "text": "voluntarios",
+   "start": 43.2,
+   "end": 43.68
+  },
+  {
+   "text": "sanos.",
+   "start": 43.8,
+   "end": 44.28
+  },
+  {
+   "text": "Si",
+   "start": 44.48,
+   "end": 44.56
+  },
+  {
+   "text": "la",
+   "start": 44.6,
+   "end": 44.64
+  },
+  {
+   "text": "tomas,",
+   "start": 44.72,
+   "end": 45.36
+  },
+  {
+   "text": "con",
+   "start": 45.44,
+   "end": 45.52
+  },
+  {
+   "text": "moderación",
+   "start": 45.6,
+   "end": 46.24
+  },
+  {
+   "text": "y",
+   "start": 46.32,
+   "end": 46.4
+  },
+  {
+   "text": "lejos",
+   "start": 46.48,
+   "end": 46.88
+  },
+  {
+   "text": "de",
+   "start": 46.92,
+   "end": 46.96
+  },
+  {
+   "text": "la",
+   "start": 47.0,
+   "end": 47.04
+  },
+  {
+   "text": "noche.",
+   "start": 47.12,
+   "end": 47.44
+  },
+  {
+   "text": "Esto",
+   "start": 47.92,
+   "end": 48.16
+  },
+  {
+   "text": "fue",
+   "start": 48.24,
+   "end": 48.4
+  },
+  {
+   "text": "Ke",
+   "start": 48.48,
+   "end": 48.64
+  },
+  {
+   "text": "salud",
+   "start": 48.72,
+   "end": 49.04
+  },
+  {
+   "text": "hable.",
+   "start": 49.12,
+   "end": 49.6
+  },
+  {
+   "text": "¡Síguenos",
+   "start": 49.627,
+   "end": 50.08
+  },
+  {
+   "text": "para",
+   "start": 50.2,
+   "end": 50.32
+  },
+  {
+   "text": "más",
+   "start": 50.4,
+   "end": 50.56
+  },
+  {
+   "text": "datos",
+   "start": 50.64,
+   "end": 50.88
+  },
+  {
+   "text": "saludables!",
+   "start": 50.96,
+   "end": 51.84
+  }
+ ]
+}

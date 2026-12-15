@@ -1,0 +1,121 @@
+{
+  "project": "que-hacen-las-bebidas-energeticas",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 52.4,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_seconds": 0.0,
+      "duration_seconds": 2.84,
+      "voiceover": "¿Qué le hace una bebida energética a tu cuerpo?",
+      "visual": "Lata negra con rayo eléctrico verde neón (código)",
+      "on_screen_text": "¿QUÉ LE HACE A TU CUERPO?",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 2.84,
+      "duration_seconds": 9.12,
+      "voiceover": "Una lata típica trae unos 80 miligramos de cafeína y 27 gramos de azúcar: más que el límite ideal de la OMS para todo un día.",
+      "visual": "Lata + contadores 80 mg / 27 g + barra ideal OMS 25 g",
+      "on_screen_text": "1 LATA (250 ml)",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 11.96,
+      "duration_seconds": 6.24,
+      "voiceover": "Al beberla, la cafeína pasa rápido a la sangre y llega a su máximo entre los 15 minutos y las 2 horas.",
+      "visual": "Curva de cafeína en sangre con franja de pico 15 min–2 h",
+      "on_screen_text": "EN TU SANGRE",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 18.2,
+      "duration_seconds": 5.76,
+      "voiceover": "Ahí bloquea la adenosina, la señal de cansancio de tu cerebro. Por eso te sientes alerta.",
+      "visual": "Cerebro: la cafeína ocupa los receptores de adenosina",
+      "on_screen_text": "EN TU CEREBRO",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 23.96,
+      "duration_seconds": 6.16,
+      "voiceover": "¿Y el azúcar? En estudios, durante la primera hora, la gente se sintió más cansada, no menos.",
+      "visual": "Mujer cansada frente a pantalla (real)",
+      "on_screen_text": "¿Y EL AZÚCAR?",
+      "asset_status": "stock",
+      "source": "Mixkit 23288",
+      "licence": "Mixkit Stock Video Free License"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 30.12,
+      "duration_seconds": 4.16,
+      "voiceover": "Cinco horas después, aún tienes cerca de la mitad de la cafeína en la sangre.",
+      "visual": "Reloj 0→5 h, barra de cafeína 100→50 %",
+      "on_screen_text": "5 HORAS DESPUÉS",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 34.28,
+      "duration_seconds": 3.36,
+      "voiceover": "Por eso, si la tomas por la tarde, puede quitarte el sueño.",
+      "visual": "Persona inquieta en la cama (real) + luna",
+      "on_screen_text": "",
+      "asset_status": "stock",
+      "source": "Mixkit 51399",
+      "licence": "Mixkit Stock Video Free License"
+    },
+    {
+      "scene_id": "S08",
+      "start_seconds": 37.64,
+      "duration_seconds": 6.72,
+      "voiceover": "Y en exceso: casi un litro subió la presión arterial y alteró la actividad eléctrica del corazón en voluntarios sanos.",
+      "visual": "Corazón, ECG y manómetro de presión",
+      "on_screen_text": "EN EXCESO",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S09",
+      "start_seconds": 44.36,
+      "duration_seconds": 3.44,
+      "voiceover": "Si la tomas, con moderación y lejos de la noche.",
+      "visual": "Lista con check",
+      "on_screen_text": "SI LA TOMAS",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S10",
+      "start_seconds": 47.8,
+      "duration_seconds": 4.6,
+      "voiceover": "Esto fue Ke salud hable. ¡Síguenos para más datos saludables!",
+      "visual": "Logo Ke salud hable + Síguenos",
+      "on_screen_text": "KE SALUD HABLE",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    }
+  ]
+}

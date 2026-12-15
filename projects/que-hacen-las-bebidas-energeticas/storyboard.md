@@ -47,3 +47,7 @@ Nota: la lata lleva un rayo verde neón como símbolo propio. Evoca la estética
 - Clips y música: 0 (Mixkit)
 - Gráficos y montaje: 0 (código)
 - Voz Diego León, eleven_v4, unos 830 caracteres: **≈ 400 créditos** de ElevenLabs (medido: unos 0,49 por carácter). Solo se gasta cuando lo apruebes.
+
+## v01 (sin imágenes de Gemini) — lo que se renderizó
+La lata se dibuja por código (negra con rayo eléctrico verde neón) en lugar de IMG1–IMG4. Escenas y tiempos reales en `scenes.json` (52,4 s): S01 gancho · S02 lata 80 mg / 27 g vs OMS · S03 curva en sangre · S04 cerebro y adenosina · S05 azúcar (Mixkit 23288) · S06 5 horas · S07 insomnio (Mixkit 51399) · S08 corazón · S09 consejos · S10 Ke salud hable + síguenos.
+La v02 sustituirá la lata dibujada y añadirá planos con IMG1–IMG4 cuando el usuario las suba.

@@ -6,5 +6,5 @@
 - Estructura: qué pasa → cómo → por qué → qué hacer
 - Duración objetivo: unos 45 s
 - Formato técnico: 9:16, 1080x1920, 30 fps
-- Voz: Diego León (JArSt77V5Tbp93A7a5fO), eleven_v4, como en los vídeos anteriores
-- Estado: guion pendiente de aprobación. No se generan imágenes ni voz hasta el OK
+- Voz: Daniel Virgen (HtuGURxNnKjZKK6Reqa8), eleven_v4, 414 créditos
+- Estado: v01 renderizada (gráficos + Mixkit); v02 con imágenes de Gemini pendiente
