@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "scene": "L4",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "Photorealistic 3D medical illustration, cutaway fingertip with shallow paper-cut notch, epidermis, dermis, fat, glowing nerve endings; no blood, no text",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L4_01.png",
+      "vertical": "assets/ai/L4_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    }
+  ]
+}

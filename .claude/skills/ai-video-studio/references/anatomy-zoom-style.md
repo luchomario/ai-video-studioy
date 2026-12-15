@@ -21,6 +21,11 @@ microscopic structure (cells, nerve), with white labels and thin leader lines na
    glossy wet tissue, subsurface scattering, soft studio light, dark grey background, shallow depth of field,
    anatomical atlas style, no text, no labels, no blood, vertical 9:16`.
    Never ask the model to write labels: models misspell them. Labels are added in post.
+   **Vertical format:** `creative_generate_image` has no aspect parameter and writing "9:16" in the prompt is
+   ignored (seedream-5-pro defaults to 16:9, 2048x1152). Generate with `estimate_only`, then set
+   `aspect_ratio: "9:16"` on the node with `creative_update_node` (check `creative_get_model_schema` first)
+   and run that node, so the keyframe is born vertical. Cropping a 16:9 image to 9:16 loses detail.
+   Measured: seedream-5-pro, 1 image 2K ≈ 409 credits (the estimate said ~818).
 3. **Animate** each keyframe with image→video (`kling-2.5-turbo` value, `kling-3-pro` quality), prompt:
    `slow continuous dolly push-in toward <target>, the outer layer gently peels away revealing <next layer>,
    smooth, no cuts, no camera shake`.
