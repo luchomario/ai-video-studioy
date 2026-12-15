@@ -17,6 +17,132 @@
         "duration": 0.0
       },
       "created": "2026-12-15"
+    },
+    {
+      "scene": "L1",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L1 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L1_01.png",
+      "vertical": "assets/ai/L1_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L2",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L2 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L2_01.png",
+      "vertical": "assets/ai/L2_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L3",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L3 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L3_01.png",
+      "vertical": "assets/ai/L3_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L4",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L4 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L4_02.png",
+      "vertical": "assets/ai/L4_02_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L5",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L5 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L5_01.png",
+      "vertical": "assets/ai/L5_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L6",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L6 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L6_01.png",
+      "vertical": "assets/ai/L6_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "L7",
+      "kind": "image",
+      "source": "elevenlabs-creative",
+      "model": "bytedance-seedream-5-pro",
+      "prompt": "keyframe L7 (see storyboard.md)",
+      "credits": 409.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/L7_01.png",
+      "vertical": "assets/ai/L7_01_9x16.png",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 0.0
+      },
+      "created": "2026-12-15"
     }
   ]
 }
