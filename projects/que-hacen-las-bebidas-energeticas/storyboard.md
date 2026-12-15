@@ -1,6 +1,6 @@
 # Storyboard v1 — Qué le hace una bebida energética a tu cuerpo
 
-Formato anterior, con paleta cambiada a **negro + verde fosforescente (#39FF14)**: gráficos animados hechos por código (`render_motion.py`) sobre clips reales con grade morado. Los tiempos son estimados (unos 45 s) y se ajustan a la voz real cuando exista.
+Formato anterior, con paleta cambiada a **negro + verde fosforescente (#39FF14)**: gráficos animados hechos por código (`render_motion.py`) sobre clips reales con grade verde y oscuro. Los tiempos son estimados (unos 45 s) y se ajustan a la voz real cuando exista.
 
 Fuentes de imagen:
 - **Código:** gratis, lo hago yo.
