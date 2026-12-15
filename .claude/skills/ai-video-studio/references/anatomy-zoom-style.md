@@ -48,3 +48,19 @@ Value version ≈ 21,500 credits per 40 s video (~6 videos/month on Creator, 131
 reference needs 3 clips ≈ 9,300 credits. Cheaper fallback: keyframes only (~4,100) + code camera push-ins
 and cross-zoom transitions; it looks like a slideshow-zoom, not true continuous motion. Always show the
 estimate and get approval before generating (see `ai-generation.md`).
+
+## Lessons from the first production (projects/por-que-duele-tanto-cortarse-con-papel)
+- **Chain with start + end frames.** kling-2.5-turbo takes `start_frame` and `end_frame` ports: wire keyframe L(n)
+  to start and L(n+1) to end (`creative_connect_flow_nodes`, `target_port: "end_frame"`). Every clip then ends
+  exactly where the next begins, so the zoom is seamless with no last-frame extraction.
+- **Set the clip node params** with `creative_update_node`: `{"duration_secs": 5, "aspect_ratio": "9:16",
+  "cfg_scale": 0.5, "negative_prompt": "blood, gore, text, labels, extra fingers, extra limbs, ..."}`.
+- **Moderation:** words like "tears", "ripping", "torn" next to "skin" got a clip blocked
+  (`internal_moderation`; not charged). Use "presses into", "the thin outer layers separate",
+  "educational scientific 3D animation".
+- **Real cost measured:** keyframe seedream-5-pro 2K = 409 credits; kling-2.5-turbo 5 s = 1,060 (one clip billed
+  2,121); voice 33 s = 309. A 35 s, 7-level video cost ≈ 13,000 credits (estimates showed ~18,000).
+- **Compositor:** copy `render_zoom.py` + `label_positions.json` from that project. Labels are
+  `[t_in, t_out, text, box_xy, anchor_start, anchor_end]` in global seconds; find coordinates by extracting frames
+  with a 108 px grid. Captions use the word timings returned by the speech poll.
+- Known AI defects to check: angle jumps mid-clip, extra limbs in the background (crop in post).

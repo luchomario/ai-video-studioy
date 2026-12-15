@@ -1,0 +1,557 @@
+[
+ {
+  "text": "Ke",
+  "start": 0.137,
+  "end": 0.16
+ },
+ {
+  "text": "salud",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "text": "hable.",
+  "start": 0.72,
+  "end": 1.12
+ },
+ {
+  "text": "¿Por",
+  "start": 1.6,
+  "end": 1.68
+ },
+ {
+  "text": "qué",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "text": "un",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "text": "corte",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "text": "de",
+  "start": 2.32,
+  "end": 2.36
+ },
+ {
+  "text": "papel",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "text": "duele",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "text": "tanto,",
+  "start": 3.04,
+  "end": 3.52
+ },
+ {
+  "text": "si",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "text": "casi",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "text": "ni",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "text": "sangra?",
+  "start": 4.2,
+  "end": 4.64
+ },
+ {
+  "text": "Al",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "text": "microscopio,",
+  "start": 5.2,
+  "end": 6.0
+ },
+ {
+  "text": "el",
+  "start": 6.04,
+  "end": 6.08
+ },
+ {
+  "text": "borde",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "text": "del",
+  "start": 6.44,
+  "end": 6.48
+ },
+ {
+  "text": "papel",
+  "start": 6.56,
+  "end": 6.88
+ },
+ {
+  "text": "no",
+  "start": 6.96,
+  "end": 7.04
+ },
+ {
+  "text": "es",
+  "start": 7.12,
+  "end": 7.2
+ },
+ {
+  "text": "liso:",
+  "start": 7.28,
+  "end": 7.92
+ },
+ {
+  "text": "es",
+  "start": 8.0,
+  "end": 8.08
+ },
+ {
+  "text": "una",
+  "start": 8.16,
+  "end": 8.24
+ },
+ {
+  "text": "sierra",
+  "start": 8.32,
+  "end": 8.72
+ },
+ {
+  "text": "de",
+  "start": 8.76,
+  "end": 8.8
+ },
+ {
+  "text": "fibras",
+  "start": 8.88,
+  "end": 9.2
+ },
+ {
+  "text": "de",
+  "start": 9.24,
+  "end": 9.28
+ },
+ {
+  "text": "madera.",
+  "start": 9.32,
+  "end": 9.84
+ },
+ {
+  "text": "Por",
+  "start": 10.064,
+  "end": 10.08
+ },
+ {
+  "text": "eso",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "text": "no",
+  "start": 10.48,
+  "end": 10.56
+ },
+ {
+  "text": "te",
+  "start": 10.6,
+  "end": 10.64
+ },
+ {
+  "text": "corta",
+  "start": 10.72,
+  "end": 10.96
+ },
+ {
+  "text": "limpio:",
+  "start": 11.04,
+  "end": 11.6
+ },
+ {
+  "text": "te",
+  "start": 11.64,
+  "end": 11.68
+ },
+ {
+  "text": "desgarra",
+  "start": 11.76,
+  "end": 12.16
+ },
+ {
+  "text": "la",
+  "start": 12.24,
+  "end": 12.32
+ },
+ {
+  "text": "piel.",
+  "start": 12.4,
+  "end": 12.84
+ },
+ {
+  "text": "Y",
+  "start": 13.04,
+  "end": 13.12
+ },
+ {
+  "text": "casi",
+  "start": 13.2,
+  "end": 13.36
+ },
+ {
+  "text": "siempre",
+  "start": 13.44,
+  "end": 13.76
+ },
+ {
+  "text": "en",
+  "start": 13.8,
+  "end": 13.84
+ },
+ {
+  "text": "la",
+  "start": 13.92,
+  "end": 14.0
+ },
+ {
+  "text": "yema",
+  "start": 14.04,
+  "end": 14.24
+ },
+ {
+  "text": "del",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "text": "dedo,",
+  "start": 14.52,
+  "end": 14.88
+ },
+ {
+  "text": "que",
+  "start": 14.92,
+  "end": 14.96
+ },
+ {
+  "text": "tiene",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "text": "cuatro",
+  "start": 15.36,
+  "end": 15.6
+ },
+ {
+  "text": "veces",
+  "start": 15.68,
+  "end": 15.92
+ },
+ {
+  "text": "más",
+  "start": 16.08,
+  "end": 16.16
+ },
+ {
+  "text": "receptores",
+  "start": 16.24,
+  "end": 16.8
+ },
+ {
+  "text": "que",
+  "start": 16.84,
+  "end": 16.88
+ },
+ {
+  "text": "la",
+  "start": 16.96,
+  "end": 17.04
+ },
+ {
+  "text": "palma",
+  "start": 17.12,
+  "end": 17.28
+ },
+ {
+  "text": "de",
+  "start": 17.36,
+  "end": 17.4
+ },
+ {
+  "text": "la",
+  "start": 17.44,
+  "end": 17.48
+ },
+ {
+  "text": "mano.",
+  "start": 17.52,
+  "end": 17.84
+ },
+ {
+  "text": "Como",
+  "start": 18.16,
+  "end": 18.32
+ },
+ {
+  "text": "es",
+  "start": 18.36,
+  "end": 18.4
+ },
+ {
+  "text": "superficial,",
+  "start": 18.56,
+  "end": 19.28
+ },
+ {
+  "text": "sangra",
+  "start": 19.32,
+  "end": 19.6
+ },
+ {
+  "text": "poco",
+  "start": 19.68,
+  "end": 20.0
+ },
+ {
+  "text": "y",
+  "start": 20.08,
+  "end": 20.16
+ },
+ {
+  "text": "los",
+  "start": 20.24,
+  "end": 20.32
+ },
+ {
+  "text": "nervios",
+  "start": 20.4,
+  "end": 20.8
+ },
+ {
+  "text": "quedan",
+  "start": 20.84,
+  "end": 21.04
+ },
+ {
+  "text": "al",
+  "start": 21.12,
+  "end": 21.2
+ },
+ {
+  "text": "aire.",
+  "start": 21.36,
+  "end": 21.68
+ },
+ {
+  "text": "Cada",
+  "start": 22.034,
+  "end": 22.08
+ },
+ {
+  "text": "vez",
+  "start": 22.16,
+  "end": 22.24
+ },
+ {
+  "text": "que",
+  "start": 22.32,
+  "end": 22.4
+ },
+ {
+  "text": "mueves",
+  "start": 22.48,
+  "end": 22.72
+ },
+ {
+  "text": "el",
+  "start": 22.76,
+  "end": 22.8
+ },
+ {
+  "text": "dedo,",
+  "start": 22.88,
+  "end": 23.28
+ },
+ {
+  "text": "la",
+  "start": 23.32,
+  "end": 23.36
+ },
+ {
+  "text": "herida",
+  "start": 23.44,
+  "end": 23.68
+ },
+ {
+  "text": "se",
+  "start": 23.76,
+  "end": 23.84
+ },
+ {
+  "text": "vuelve",
+  "start": 23.92,
+  "end": 24.16
+ },
+ {
+  "text": "a",
+  "start": 24.2,
+  "end": 24.24
+ },
+ {
+  "text": "abrir,",
+  "start": 24.28,
+  "end": 24.8
+ },
+ {
+  "text": "y",
+  "start": 24.84,
+  "end": 24.88
+ },
+ {
+  "text": "la",
+  "start": 24.92,
+  "end": 24.96
+ },
+ {
+  "text": "señal",
+  "start": 25.04,
+  "end": 25.28
+ },
+ {
+  "text": "de",
+  "start": 25.36,
+  "end": 25.44
+ },
+ {
+  "text": "dolor",
+  "start": 25.48,
+  "end": 25.76
+ },
+ {
+  "text": "vuelve",
+  "start": 25.84,
+  "end": 26.16
+ },
+ {
+  "text": "a",
+  "start": 26.187,
+  "end": 26.213
+ },
+ {
+  "text": "subir",
+  "start": 26.24,
+  "end": 26.48
+ },
+ {
+  "text": "al",
+  "start": 26.56,
+  "end": 26.64
+ },
+ {
+  "text": "cerebro.",
+  "start": 26.72,
+  "end": 27.44
+ },
+ {
+  "text": "Lávala,",
+  "start": 27.493,
+  "end": 28.08
+ },
+ {
+  "text": "tápala",
+  "start": 28.133,
+  "end": 28.4
+ },
+ {
+  "text": "con",
+  "start": 28.48,
+  "end": 28.56
+ },
+ {
+  "text": "una",
+  "start": 28.64,
+  "end": 28.72
+ },
+ {
+  "text": "curita,",
+  "start": 28.8,
+  "end": 29.36
+ },
+ {
+  "text": "y",
+  "start": 29.4,
+  "end": 29.44
+ },
+ {
+  "text": "en",
+  "start": 29.52,
+  "end": 29.6
+ },
+ {
+  "text": "dos",
+  "start": 29.68,
+  "end": 29.76
+ },
+ {
+  "text": "o",
+  "start": 29.8,
+  "end": 29.84
+ },
+ {
+  "text": "tres",
+  "start": 29.92,
+  "end": 30.0
+ },
+ {
+  "text": "días",
+  "start": 30.08,
+  "end": 30.32
+ },
+ {
+  "text": "sana.",
+  "start": 30.36,
+  "end": 30.96
+ },
+ {
+  "text": "¡Síguenos",
+  "start": 31.029,
+  "end": 31.52
+ },
+ {
+  "text": "para",
+  "start": 31.64,
+  "end": 31.76
+ },
+ {
+  "text": "más",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "text": "datos",
+  "start": 32.16,
+  "end": 32.32
+ },
+ {
+  "text": "saludables!",
+  "start": 32.4,
+  "end": 33.2
+ }
+]

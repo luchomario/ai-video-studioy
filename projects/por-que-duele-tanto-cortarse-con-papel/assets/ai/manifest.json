@@ -143,6 +143,133 @@
         "duration": 0.0
       },
       "created": "2026-12-15"
+    },
+    {
+      "scene": "C1",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C1: start L1 end L2 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C1_01.mp4",
+      "vertical": "assets/ai/C1_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "C2",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C2: start L2 end L3 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C2_01.mp4",
+      "vertical": "assets/ai/C2_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15",
+      "note": "first attempt blocked by moderation (not charged); second prompt softened"
+    },
+    {
+      "scene": "C3",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C3: start L3 end L4 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C3_01.mp4",
+      "vertical": "assets/ai/C3_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "C4",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C4: start L4 end L5 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C4_01.mp4",
+      "vertical": "assets/ai/C4_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "C5",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C5: start L5 end L6 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C5_01.mp4",
+      "vertical": "assets/ai/C5_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "C6",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C6: start L6 end L7 (see storyboard.md)",
+      "credits": 2121,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C6_01.mp4",
+      "vertical": "assets/ai/C6_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.1
+      },
+      "created": "2026-12-15"
+    },
+    {
+      "scene": "C7",
+      "kind": "video",
+      "source": "elevenlabs-creative",
+      "model": "kling-2.5-turbo",
+      "prompt": "clip C7: start L7 (see storyboard.md)",
+      "credits": 1060.0,
+      "flow_url": "https://elevenlabs.io/app/flows/X9POHVfxwha7KE4cOB2W",
+      "licence": null,
+      "original": "assets/ai/C7_01.mp4",
+      "vertical": "assets/ai/C7_01_9x16.mp4",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 5.03
+      },
+      "created": "2026-12-15"
     }
   ]
 }

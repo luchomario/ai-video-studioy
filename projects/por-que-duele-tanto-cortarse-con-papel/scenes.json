@@ -5,5 +5,70 @@
     "height": 1920,
     "fps": 30
   },
-  "scenes": []
+  "total_seconds": 35.542,
+  "scenes": [
+    {
+      "scene_id": "C1",
+      "start_seconds": 0.0,
+      "duration_seconds": 5.083333,
+      "visual": "El papel roza la yema del dedo → borde al microscopio",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L1→L2 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C2",
+      "start_seconds": 5.083,
+      "duration_seconds": 5.083333,
+      "visual": "Borde de fibras entra en la piel",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L2→L3 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C3",
+      "start_seconds": 10.167,
+      "duration_seconds": 5.083333,
+      "visual": "Piel desgarrada → corte por capas con nervios",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L3→L4 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C4",
+      "start_seconds": 15.25,
+      "duration_seconds": 5.083333,
+      "visual": "Corte por capas → nervios expuestos encendidos",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L4→L5 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C5",
+      "start_seconds": 20.333,
+      "duration_seconds": 5.083333,
+      "visual": "Nervios expuestos → el dedo se dobla y la herida se abre",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L5→L6 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C6",
+      "start_seconds": 25.417,
+      "duration_seconds": 5.083333,
+      "visual": "Dedo → mano translúcida, señal por el nervio",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L6→L7 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    },
+    {
+      "scene_id": "C7",
+      "start_seconds": 30.5,
+      "duration_seconds": 5.041667,
+      "visual": "La señal sube por el brazo",
+      "asset_status": "ai",
+      "source": "kling-2.5-turbo, keyframes L7 (seedream-5-pro)",
+      "sound": "whoosh suave en el corte + música"
+    }
+  ]
 }
