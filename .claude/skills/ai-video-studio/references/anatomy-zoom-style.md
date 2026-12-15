@@ -39,7 +39,7 @@ microscopic structure (cells, nerve), with white labels and thin leader lines na
 | 5 s clip (premium) | kling-3-pro | ~5,090 | 8 → ~40,700 |
 | Narration ~40 s | eleven_v4 | ~375 | ~375 |
 
-Value version ≈ 21,500 credits per 40 s video (~5 videos/month on Creator 121k). A 15 s version like the
+Value version ≈ 21,500 credits per 40 s video (~6 videos/month on Creator, 131k credits). A 15 s version like the
 reference needs 3 clips ≈ 9,300 credits. Cheaper fallback: keyframes only (~4,100) + code camera push-ins
 and cross-zoom transitions; it looks like a slideshow-zoom, not true continuous motion. Always show the
 estimate and get approval before generating (see `ai-generation.md`).
