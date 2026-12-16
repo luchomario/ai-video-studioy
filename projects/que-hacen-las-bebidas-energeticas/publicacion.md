@@ -1,6 +1,6 @@
 # Publicación — ¿Qué le hace una bebida energética a tu cuerpo?
 
-Vídeo: `renders/v01/master_v01_subtitulado.mp4` (52,4 s, 9:16).
+Vídeo: `renders/v02/master_v02_subtitulado.mp4` (52,4 s, 9:16, con imágenes de Gemini). Versión anterior: `renders/v01/master_v01_subtitulado.mp4`.
 
 ## TikTok
 ```text
@@ -33,6 +33,6 @@ Fuentes: Shah et al. 2019 (JAHA), Mantantzis et al. 2019 (Neurosci Biobehav Rev)
 ```
 
 ## Notas
-- Imágenes: gráficos propios hechos por código; clips de Mixkit 23288 y 51399 (licencia gratuita de video); música "Relax Beat" de Mixkit 588 (licencia gratuita de música).
+- Imágenes: v02 con imágenes generadas por el usuario en Gemini (IMG1–IMG11) y gráficos propios; v01 con gráficos propios; clips de Mixkit 23288 y 51399 (licencia gratuita de video); música "Relax Beat" de Mixkit 588 (licencia gratuita de música).
 - La lata del vídeo es un diseño propio (negro con rayo verde), sin marcas reales.
 - Revisa los textos antes de publicar. Nada se publica automáticamente.
