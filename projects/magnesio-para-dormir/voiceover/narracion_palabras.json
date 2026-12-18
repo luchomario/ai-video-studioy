@@ -1,0 +1,727 @@
+{
+ "source": "ElevenLabs eleven_scribe_v1 (0 créditos)",
+ "audio": "voiceover/narracion_daniel_virgen_v4.mp3",
+ "duration_seconds": 54.36,
+ "words": [
+  {
+   "text": "¿El",
+   "start": 0.0,
+   "end": 0.133
+  },
+  {
+   "text": "magnesio",
+   "start": 0.16,
+   "end": 0.64
+  },
+  {
+   "text": "de",
+   "start": 0.72,
+   "end": 0.84
+  },
+  {
+   "text": "verdad",
+   "start": 0.88,
+   "end": 1.44
+  },
+  {
+   "text": "te",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "text": "ayuda",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "text": "a",
+   "start": 1.88,
+   "end": 1.92
+  },
+  {
+   "text": "dormir?",
+   "start": 1.96,
+   "end": 2.68
+  },
+  {
+   "text": "Es",
+   "start": 2.96,
+   "end": 3.12
+  },
+  {
+   "text": "uno",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "text": "de",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "text": "los",
+   "start": 3.4,
+   "end": 3.44
+  },
+  {
+   "text": "suplementos",
+   "start": 3.52,
+   "end": 4.08
+  },
+  {
+   "text": "más",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "text": "buscados",
+   "start": 4.48,
+   "end": 4.96
+  },
+  {
+   "text": "en",
+   "start": 5.0,
+   "end": 5.04
+  },
+  {
+   "text": "internet,",
+   "start": 5.12,
+   "end": 5.84
+  },
+  {
+   "text": "y",
+   "start": 5.88,
+   "end": 5.92
+  },
+  {
+   "text": "tiene",
+   "start": 6.0,
+   "end": 6.24
+  },
+  {
+   "text": "lógica:",
+   "start": 6.44,
+   "end": 6.96
+  },
+  {
+   "text": "el",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "text": "magnesio",
+   "start": 7.16,
+   "end": 7.68
+  },
+  {
+   "text": "participa",
+   "start": 7.8,
+   "end": 8.2
+  },
+  {
+   "text": "en",
+   "start": 8.24,
+   "end": 8.4
+  },
+  {
+   "text": "cientos",
+   "start": 8.56,
+   "end": 8.8
+  },
+  {
+   "text": "de",
+   "start": 8.88,
+   "end": 8.92
+  },
+  {
+   "text": "procesos",
+   "start": 8.96,
+   "end": 9.36
+  },
+  {
+   "text": "del",
+   "start": 9.44,
+   "end": 9.52
+  },
+  {
+   "text": "cuerpo,",
+   "start": 9.6,
+   "end": 10.16
+  },
+  {
+   "text": "entre",
+   "start": 10.32,
+   "end": 10.48
+  },
+  {
+   "text": "ellos",
+   "start": 10.56,
+   "end": 10.8
+  },
+  {
+   "text": "los",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "text": "que",
+   "start": 11.04,
+   "end": 11.2
+  },
+  {
+   "text": "calman",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "text": "el",
+   "start": 11.56,
+   "end": 11.6
+  },
+  {
+   "text": "sistema",
+   "start": 11.68,
+   "end": 12.0
+  },
+  {
+   "text": "nervioso.",
+   "start": 12.08,
+   "end": 12.8
+  },
+  {
+   "text": "¿Y",
+   "start": 13.04,
+   "end": 13.2
+  },
+  {
+   "text": "qué",
+   "start": 13.36,
+   "end": 13.44
+  },
+  {
+   "text": "dice",
+   "start": 13.52,
+   "end": 13.76
+  },
+  {
+   "text": "la",
+   "start": 13.8,
+   "end": 13.84
+  },
+  {
+   "text": "ciencia?",
+   "start": 13.92,
+   "end": 14.4
+  },
+  {
+   "text": "Un",
+   "start": 14.88,
+   "end": 14.96
+  },
+  {
+   "text": "metaanálisis",
+   "start": 15.04,
+   "end": 15.76
+  },
+  {
+   "text": "en",
+   "start": 15.8,
+   "end": 15.84
+  },
+  {
+   "text": "adultos",
+   "start": 16.0,
+   "end": 16.24
+  },
+  {
+   "text": "mayores",
+   "start": 16.32,
+   "end": 16.72
+  },
+  {
+   "text": "encontró",
+   "start": 16.8,
+   "end": 17.24
+  },
+  {
+   "text": "que",
+   "start": 17.28,
+   "end": 17.36
+  },
+  {
+   "text": "se",
+   "start": 17.44,
+   "end": 17.52
+  },
+  {
+   "text": "dormían",
+   "start": 17.6,
+   "end": 18.0
+  },
+  {
+   "text": "unos",
+   "start": 18.12,
+   "end": 18.24
+  },
+  {
+   "text": "17",
+   "start": 18.32,
+   "end": 18.96
+  },
+  {
+   "text": "minutos",
+   "start": 19.04,
+   "end": 19.44
+  },
+  {
+   "text": "antes.",
+   "start": 19.52,
+   "end": 19.92
+  },
+  {
+   "text": "Pero",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "text": "los",
+   "start": 20.64,
+   "end": 20.8
+  },
+  {
+   "text": "estudios",
+   "start": 20.88,
+   "end": 21.36
+  },
+  {
+   "text": "eran",
+   "start": 21.4,
+   "end": 21.6
+  },
+  {
+   "text": "de",
+   "start": 21.64,
+   "end": 21.68
+  },
+  {
+   "text": "baja",
+   "start": 21.76,
+   "end": 22.0
+  },
+  {
+   "text": "calidad.",
+   "start": 22.08,
+   "end": 22.56
+  },
+  {
+   "text": "En",
+   "start": 22.96,
+   "end": 23.04
+  },
+  {
+   "text": "2025,",
+   "start": 23.12,
+   "end": 24.16
+  },
+  {
+   "text": "un",
+   "start": 24.2,
+   "end": 24.24
+  },
+  {
+   "text": "ensayo",
+   "start": 24.32,
+   "end": 24.72
+  },
+  {
+   "text": "con",
+   "start": 24.84,
+   "end": 24.96
+  },
+  {
+   "text": "155",
+   "start": 25.0,
+   "end": 25.2
+  },
+  {
+   "text": "adultos",
+   "start": 25.28,
+   "end": 26.4
+  },
+  {
+   "text": "que",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "text": "dormían",
+   "start": 26.6,
+   "end": 26.96
+  },
+  {
+   "text": "mal",
+   "start": 27.04,
+   "end": 27.2
+  },
+  {
+   "text": "encontró",
+   "start": 27.52,
+   "end": 27.92
+  },
+  {
+   "text": "una",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "text": "mejora",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "text": "real,",
+   "start": 28.64,
+   "end": 29.2
+  },
+  {
+   "text": "pero",
+   "start": 29.28,
+   "end": 29.44
+  },
+  {
+   "text": "pequeña.",
+   "start": 29.52,
+   "end": 30.2
+  },
+  {
+   "text": "O",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "text": "sea:",
+   "start": 30.56,
+   "end": 30.96
+  },
+  {
+   "text": "ayuda",
+   "start": 31.12,
+   "end": 31.44
+  },
+  {
+   "text": "un",
+   "start": 31.52,
+   "end": 31.6
+  },
+  {
+   "text": "poco,",
+   "start": 31.64,
+   "end": 32.16
+  },
+  {
+   "text": "y",
+   "start": 32.2,
+   "end": 32.24
+  },
+  {
+   "text": "quizá",
+   "start": 32.32,
+   "end": 32.56
+  },
+  {
+   "text": "más",
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "text": "a",
+   "start": 32.92,
+   "end": 32.96
+  },
+  {
+   "text": "quien",
+   "start": 33.0,
+   "end": 33.12
+  },
+  {
+   "text": "come",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "text": "poco",
+   "start": 33.52,
+   "end": 33.76
+  },
+  {
+   "text": "magnesio.",
+   "start": 33.84,
+   "end": 34.52
+  },
+  {
+   "text": "No",
+   "start": 34.72,
+   "end": 34.88
+  },
+  {
+   "text": "es",
+   "start": 34.96,
+   "end": 35.12
+  },
+  {
+   "text": "una",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "text": "pastilla",
+   "start": 35.36,
+   "end": 35.76
+  },
+  {
+   "text": "para",
+   "start": 35.84,
+   "end": 35.92
+  },
+  {
+   "text": "dormir.",
+   "start": 36.0,
+   "end": 36.56
+  },
+  {
+   "text": "La",
+   "start": 36.72,
+   "end": 36.8
+  },
+  {
+   "text": "mejor",
+   "start": 36.84,
+   "end": 37.04
+  },
+  {
+   "text": "fuente",
+   "start": 37.12,
+   "end": 37.44
+  },
+  {
+   "text": "es",
+   "start": 37.52,
+   "end": 37.6
+  },
+  {
+   "text": "la",
+   "start": 37.64,
+   "end": 37.68
+  },
+  {
+   "text": "comida:",
+   "start": 37.76,
+   "end": 38.4
+  },
+  {
+   "text": "semillas",
+   "start": 38.48,
+   "end": 38.8
+  },
+  {
+   "text": "de",
+   "start": 38.84,
+   "end": 38.88
+  },
+  {
+   "text": "calabaza,",
+   "start": 38.96,
+   "end": 39.68
+  },
+  {
+   "text": "almendras,",
+   "start": 39.8,
+   "end": 40.48
+  },
+  {
+   "text": "espinacas",
+   "start": 40.56,
+   "end": 41.2
+  },
+  {
+   "text": "y",
+   "start": 41.28,
+   "end": 41.32
+  },
+  {
+   "text": "frijoles",
+   "start": 41.36,
+   "end": 41.76
+  },
+  {
+   "text": "negros.",
+   "start": 41.84,
+   "end": 42.56
+  },
+  {
+   "text": "Y",
+   "start": 42.6,
+   "end": 42.64
+  },
+  {
+   "text": "si",
+   "start": 42.72,
+   "end": 42.8
+  },
+  {
+   "text": "tomas",
+   "start": 42.84,
+   "end": 43.04
+  },
+  {
+   "text": "suplemento,",
+   "start": 43.12,
+   "end": 43.84
+  },
+  {
+   "text": "no",
+   "start": 43.88,
+   "end": 43.92
+  },
+  {
+   "text": "pases",
+   "start": 44.08,
+   "end": 44.32
+  },
+  {
+   "text": "de",
+   "start": 44.4,
+   "end": 44.48
+  },
+  {
+   "text": "350",
+   "start": 44.56,
+   "end": 45.44
+  },
+  {
+   "text": "miligramos",
+   "start": 45.52,
+   "end": 46.0
+  },
+  {
+   "text": "al",
+   "start": 46.08,
+   "end": 46.16
+  },
+  {
+   "text": "día",
+   "start": 46.28,
+   "end": 46.4
+  },
+  {
+   "text": "sin",
+   "start": 46.56,
+   "end": 46.72
+  },
+  {
+   "text": "consultar",
+   "start": 46.8,
+   "end": 47.2
+  },
+  {
+   "text": "a",
+   "start": 47.28,
+   "end": 47.32
+  },
+  {
+   "text": "un",
+   "start": 47.36,
+   "end": 47.4
+  },
+  {
+   "text": "médico,",
+   "start": 47.44,
+   "end": 48.08
+  },
+  {
+   "text": "sobre",
+   "start": 48.16,
+   "end": 48.32
+  },
+  {
+   "text": "todo",
+   "start": 48.4,
+   "end": 48.64
+  },
+  {
+   "text": "si",
+   "start": 48.72,
+   "end": 48.8
+  },
+  {
+   "text": "tienes",
+   "start": 48.88,
+   "end": 49.04
+  },
+  {
+   "text": "problemas",
+   "start": 49.12,
+   "end": 49.52
+  },
+  {
+   "text": "de",
+   "start": 49.56,
+   "end": 49.6
+  },
+  {
+   "text": "riñón.",
+   "start": 49.68,
+   "end": 50.28
+  },
+  {
+   "text": "Esto",
+   "start": 50.56,
+   "end": 50.8
+  },
+  {
+   "text": "fue",
+   "start": 50.88,
+   "end": 50.96
+  },
+  {
+   "text": "Ke",
+   "start": 51.12,
+   "end": 51.2
+  },
+  {
+   "text": "salud",
+   "start": 51.28,
+   "end": 51.6
+  },
+  {
+   "text": "hable.",
+   "start": 51.64,
+   "end": 52.16
+  },
+  {
+   "text": "¡Síguenos",
+   "start": 52.187,
+   "end": 52.64
+  },
+  {
+   "text": "para",
+   "start": 52.72,
+   "end": 52.88
+  },
+  {
+   "text": "más",
+   "start": 52.96,
+   "end": 53.12
+  },
+  {
+   "text": "datos",
+   "start": 53.2,
+   "end": 53.44
+  },
+  {
+   "text": "saludables!",
+   "start": 53.52,
+   "end": 54.4
+  }
+ ]
+}
