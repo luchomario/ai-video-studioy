@@ -1,0 +1,110 @@
+{
+  "project": "creatina-sirve-o-no",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 59.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_seconds": 0.0,
+      "duration_seconds": 6.52,
+      "voiceover": "¿La creatina sirve o no sirve? Según los estudios: sí sirve… pero no para todo.",
+      "visual": "Bote genérico de creatina; ✓/✗ alternando y sello SÍ SIRVE",
+      "on_screen_text": "¿SIRVE O NO SIRVE?",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 6.52,
+      "duration_seconds": 7.52,
+      "voiceover": "Tus músculos la usan como una batería rápida para esfuerzos cortos e intensos, como levantar pesas o correr un sprint.",
+      "visual": "Músculo + batería que se carga y se gasta; mancuerna y cronómetro",
+      "on_screen_text": "LA BATERÍA DEL MÚSCULO",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 14.04,
+      "duration_seconds": 8.16,
+      "voiceover": "Varios metaanálisis lo confirman: si entrenas con pesas, la creatina te ayuda a ganar más fuerza y más músculo que entrenar sin ella.",
+      "visual": "Barras pesas+placebo vs pesas+creatina",
+      "on_screen_text": "+ FUERZA · + MÚSCULO",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 22.2,
+      "duration_seconds": 3.68,
+      "voiceover": "Ojo: sin entrenar, por sí sola no hace magia.",
+      "visual": "Sofá con el bote; estrella tachada",
+      "on_screen_text": "NO HACE MAGIA",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 25.88,
+      "duration_seconds": 6.88,
+      "voiceover": "¿Y el cerebro? Un metaanálisis de 2024 encontró mejoras en la memoria, pero con estudios pequeños.",
+      "visual": "Cerebro dibujado; chips memoria / estudios pequeños",
+      "on_screen_text": "¿Y EL CEREBRO?",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 32.76,
+      "duration_seconds": 8.88,
+      "voiceover": "¿Y los mitos? En un ensayo de 2025, no aumentó la hormona ligada a la caída del pelo. Y en personas sanas, no ha dañado los riñones.",
+      "visual": "Tarjetas de mitos: pelo (DHT) y riñones",
+      "on_screen_text": "LOS MITOS",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 41.64,
+      "duration_seconds": 5.6,
+      "voiceover": "Lo que sí puede pasar: subir uno o dos kilos, sobre todo de agua dentro del músculo.",
+      "visual": "Báscula +1–2 kg; gotas de agua entrando al músculo",
+      "on_screen_text": "+1–2 KG (AGUA)",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S08",
+      "start_seconds": 47.24,
+      "duration_seconds": 7.26,
+      "voiceover": "La dosis más estudiada: de 3 a 5 gramos al día. Si tienes problemas de riñón, consulta antes a un médico.",
+      "visual": "Cuchara dosificadora 3–5 g; riñones; médico",
+      "on_screen_text": "3–5 G AL DÍA",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S09",
+      "start_seconds": 54.5,
+      "duration_seconds": 4.5,
+      "voiceover": "Esto fue Ke salud hable. ¡Síguenos para más datos saludables!",
+      "visual": "Tarjeta de cierre del canal (imagen del usuario)",
+      "on_screen_text": "Síguenos, comparte y comenta",
+      "asset_status": "user-image",
+      "source": "assets/brand/ke_salud_hable_cierre.jpg",
+      "licence": "propio"
+    }
+  ]
+}
