@@ -1,0 +1,121 @@
+{
+  "project": "mapocho-contaminacion-salud",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "total_seconds": 56.8,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_seconds": 0.0,
+      "duration_seconds": 4.04,
+      "voiceover": "¿Qué le puede hacer a tu salud el agua contaminada del río Mapocho?",
+      "visual": "Río dibujado que pasa de azul a turbio, con partículas",
+      "on_screen_text": "¿EL MAPOCHO TE PUEDE ENFERMAR?",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S02",
+      "start_seconds": 4.04,
+      "duration_seconds": 7.28,
+      "voiceover": "Desde fines de noviembre, descargas de la minera Los Bronces llevaron metales al río San Francisco, y de ahí al Mapocho.",
+      "visual": "Mapa: cordillera, mina, río San Francisco, Mapocho, Santiago",
+      "on_screen_text": "¿QUÉ PASÓ?",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S03",
+      "start_seconds": 11.32,
+      "duration_seconds": 7.28,
+      "voiceover": "Un estudio encontró siete metales sobre la norma de riego, y el manganeso llegó hasta 94 veces el límite.",
+      "visual": "7 fichas de metales + barra manganeso ×94",
+      "on_screen_text": "7 METALES SOBRE LA NORMA",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S04",
+      "start_seconds": 18.6,
+      "duration_seconds": 7.44,
+      "voiceover": "Primero, lo importante: según las autoridades, el agua potable de tu casa es segura. El riesgo está en el río.",
+      "visual": "Llave con ✓; río con ⚠",
+      "on_screen_text": "AGUA POTABLE: SEGURA",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S05",
+      "start_seconds": 26.04,
+      "duration_seconds": 3.6,
+      "voiceover": "Si tocas el agua o te bañas en ella, puede irritarte la piel.",
+      "visual": "Mano sobre el agua; puntos rojos",
+      "on_screen_text": "IRRITACIÓN DE LA PIEL",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S06",
+      "start_seconds": 29.64,
+      "duration_seconds": 4.16,
+      "voiceover": "Si la tragas, el cobre puede darte náuseas, vómitos y diarrea.",
+      "visual": "Estómago + ficha Cu + síntomas",
+      "on_screen_text": "COBRE",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S07",
+      "start_seconds": 33.8,
+      "duration_seconds": 7.6,
+      "voiceover": "Y si se toma o se usa para cocinar por mucho tiempo, el manganeso puede afectar el sistema nervioso, y el cadmio, los riñones.",
+      "visual": "Cerebro + Mn; riñones + Cd",
+      "on_screen_text": "A LARGO PLAZO",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S08",
+      "start_seconds": 41.4,
+      "duration_seconds": 7.04,
+      "voiceover": "Así que: no te bañes en el río, no dejes que tus mascotas beban de él, y no lo uses para regar ni para cocinar.",
+      "visual": "Tres iconos tachados",
+      "on_screen_text": "QUÉ HACER",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S09",
+      "start_seconds": 48.44,
+      "duration_seconds": 3.74,
+      "voiceover": "Y ojo: hervir el agua no elimina los metales.",
+      "visual": "Olla hirviendo",
+      "on_screen_text": "HERVIR NO ELIMINA LOS METALES",
+      "asset_status": "code",
+      "source": "render_motion.py",
+      "licence": "propio"
+    },
+    {
+      "scene_id": "S10",
+      "start_seconds": 52.18,
+      "duration_seconds": 4.62,
+      "voiceover": "Esto fue Ke salud hable. ¡Síguenos para más datos saludables!",
+      "visual": "Tarjeta de cierre del canal (imagen del usuario)",
+      "on_screen_text": "Síguenos, comparte y comenta",
+      "asset_status": "user-image",
+      "source": "assets/brand/ke_salud_hable_cierre.jpg",
+      "licence": "propio"
+    }
+  ]
+}

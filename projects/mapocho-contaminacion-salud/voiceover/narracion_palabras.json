@@ -1,0 +1,832 @@
+{
+ "source": "ElevenLabs eleven_scribe_v1 (0 créditos)",
+ "audio": "voiceover/narracion_daniel_virgen_v4.mp3",
+ "duration_seconds": 56.03,
+ "words": [
+  {
+   "text": "¿Qué",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "le",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": "puede",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "text": "hacer",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "text": "a",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "text": "tu",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": "salud",
+   "start": 0.96,
+   "end": 1.36
+  },
+  {
+   "text": "el",
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "text": "agua",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "text": "contaminada",
+   "start": 1.96,
+   "end": 2.48
+  },
+  {
+   "text": "del",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "río",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "Mapocho?",
+   "start": 3.08,
+   "end": 3.84
+  },
+  {
+   "text": "Desde",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "text": "fines",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "text": "de",
+   "start": 4.72,
+   "end": 4.76
+  },
+  {
+   "text": "noviembre,",
+   "start": 4.8,
+   "end": 5.52
+  },
+  {
+   "text": "descargas",
+   "start": 5.64,
+   "end": 6.0
+  },
+  {
+   "text": "de",
+   "start": 6.08,
+   "end": 6.12
+  },
+  {
+   "text": "la",
+   "start": 6.16,
+   "end": 6.2
+  },
+  {
+   "text": "minera",
+   "start": 6.24,
+   "end": 6.56
+  },
+  {
+   "text": "Los",
+   "start": 6.64,
+   "end": 6.72
+  },
+  {
+   "text": "Bronces",
+   "start": 6.8,
+   "end": 7.28
+  },
+  {
+   "text": "llevaron",
+   "start": 7.36,
+   "end": 7.76
+  },
+  {
+   "text": "metales",
+   "start": 7.92,
+   "end": 8.24
+  },
+  {
+   "text": "al",
+   "start": 8.32,
+   "end": 8.4
+  },
+  {
+   "text": "río",
+   "start": 8.48,
+   "end": 8.64
+  },
+  {
+   "text": "San",
+   "start": 8.72,
+   "end": 8.8
+  },
+  {
+   "text": "Francisco,",
+   "start": 8.88,
+   "end": 9.6
+  },
+  {
+   "text": "y",
+   "start": 9.64,
+   "end": 9.68
+  },
+  {
+   "text": "de",
+   "start": 9.72,
+   "end": 9.76
+  },
+  {
+   "text": "ahí",
+   "start": 9.84,
+   "end": 10.08
+  },
+  {
+   "text": "al",
+   "start": 10.24,
+   "end": 10.32
+  },
+  {
+   "text": "Mapocho.",
+   "start": 10.4,
+   "end": 10.96
+  },
+  {
+   "text": "Un",
+   "start": 11.44,
+   "end": 11.52
+  },
+  {
+   "text": "estudio",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "text": "encontró",
+   "start": 12.0,
+   "end": 12.48
+  },
+  {
+   "text": "siete",
+   "start": 12.52,
+   "end": 12.8
+  },
+  {
+   "text": "metales",
+   "start": 12.88,
+   "end": 13.28
+  },
+  {
+   "text": "sobre",
+   "start": 13.32,
+   "end": 13.52
+  },
+  {
+   "text": "la",
+   "start": 13.56,
+   "end": 13.6
+  },
+  {
+   "text": "norma",
+   "start": 13.68,
+   "end": 13.92
+  },
+  {
+   "text": "de",
+   "start": 13.96,
+   "end": 14.0
+  },
+  {
+   "text": "riego,",
+   "start": 14.08,
+   "end": 14.64
+  },
+  {
+   "text": "y",
+   "start": 14.68,
+   "end": 14.72
+  },
+  {
+   "text": "el",
+   "start": 14.76,
+   "end": 14.8
+  },
+  {
+   "text": "manganeso",
+   "start": 14.88,
+   "end": 15.36
+  },
+  {
+   "text": "llegó",
+   "start": 15.52,
+   "end": 15.76
+  },
+  {
+   "text": "hasta",
+   "start": 15.8,
+   "end": 16.0
+  },
+  {
+   "text": "94",
+   "start": 16.08,
+   "end": 17.04
+  },
+  {
+   "text": "veces",
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "text": "el",
+   "start": 17.52,
+   "end": 17.6
+  },
+  {
+   "text": "límite.",
+   "start": 17.68,
+   "end": 18.4
+  },
+  {
+   "text": "Primero,",
+   "start": 18.72,
+   "end": 19.2
+  },
+  {
+   "text": "lo",
+   "start": 19.24,
+   "end": 19.28
+  },
+  {
+   "text": "importante:",
+   "start": 19.36,
+   "end": 20.32
+  },
+  {
+   "text": "según",
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "text": "las",
+   "start": 20.64,
+   "end": 20.72
+  },
+  {
+   "text": "autoridades,",
+   "start": 20.8,
+   "end": 21.6
+  },
+  {
+   "text": "el",
+   "start": 21.64,
+   "end": 21.68
+  },
+  {
+   "text": "agua",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "text": "potable",
+   "start": 22.0,
+   "end": 22.32
+  },
+  {
+   "text": "de",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "text": "tu",
+   "start": 22.52,
+   "end": 22.56
+  },
+  {
+   "text": "casa",
+   "start": 22.64,
+   "end": 22.96
+  },
+  {
+   "text": "es",
+   "start": 23.12,
+   "end": 23.28
+  },
+  {
+   "text": "segura.",
+   "start": 23.4,
+   "end": 23.92
+  },
+  {
+   "text": "El",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "text": "riesgo",
+   "start": 24.24,
+   "end": 24.72
+  },
+  {
+   "text": "está",
+   "start": 24.84,
+   "end": 25.0
+  },
+  {
+   "text": "en",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "text": "el",
+   "start": 25.16,
+   "end": 25.2
+  },
+  {
+   "text": "río.",
+   "start": 25.28,
+   "end": 25.88
+  },
+  {
+   "text": "Si",
+   "start": 26.16,
+   "end": 26.24
+  },
+  {
+   "text": "tocas",
+   "start": 26.32,
+   "end": 26.56
+  },
+  {
+   "text": "el",
+   "start": 26.64,
+   "end": 26.72
+  },
+  {
+   "text": "agua",
+   "start": 26.8,
+   "end": 27.04
+  },
+  {
+   "text": "o",
+   "start": 27.08,
+   "end": 27.12
+  },
+  {
+   "text": "te",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "text": "bañas",
+   "start": 27.36,
+   "end": 27.6
+  },
+  {
+   "text": "en",
+   "start": 27.64,
+   "end": 27.68
+  },
+  {
+   "text": "ella,",
+   "start": 27.76,
+   "end": 28.16
+  },
+  {
+   "text": "puede",
+   "start": 28.2,
+   "end": 28.4
+  },
+  {
+   "text": "irritarte",
+   "start": 28.48,
+   "end": 28.96
+  },
+  {
+   "text": "la",
+   "start": 29.0,
+   "end": 29.04
+  },
+  {
+   "text": "piel.",
+   "start": 29.12,
+   "end": 29.44
+  },
+  {
+   "text": "Si",
+   "start": 29.76,
+   "end": 29.84
+  },
+  {
+   "text": "la",
+   "start": 29.88,
+   "end": 29.92
+  },
+  {
+   "text": "tragas,",
+   "start": 30.0,
+   "end": 30.64
+  },
+  {
+   "text": "el",
+   "start": 30.68,
+   "end": 30.72
+  },
+  {
+   "text": "cobre",
+   "start": 30.8,
+   "end": 31.12
+  },
+  {
+   "text": "puede",
+   "start": 31.2,
+   "end": 31.36
+  },
+  {
+   "text": "darte",
+   "start": 31.467,
+   "end": 31.68
+  },
+  {
+   "text": "náuseas,",
+   "start": 31.72,
+   "end": 32.4
+  },
+  {
+   "text": "vómitos",
+   "start": 32.453,
+   "end": 32.88
+  },
+  {
+   "text": "y",
+   "start": 32.96,
+   "end": 33.0
+  },
+  {
+   "text": "diarrea.",
+   "start": 33.04,
+   "end": 33.6
+  },
+  {
+   "text": "Y",
+   "start": 33.92,
+   "end": 34.0
+  },
+  {
+   "text": "si",
+   "start": 34.04,
+   "end": 34.08
+  },
+  {
+   "text": "se",
+   "start": 34.16,
+   "end": 34.32
+  },
+  {
+   "text": "toma",
+   "start": 34.427,
+   "end": 34.64
+  },
+  {
+   "text": "o",
+   "start": 34.68,
+   "end": 34.72
+  },
+  {
+   "text": "se",
+   "start": 34.8,
+   "end": 34.88
+  },
+  {
+   "text": "usa",
+   "start": 34.96,
+   "end": 35.12
+  },
+  {
+   "text": "para",
+   "start": 35.2,
+   "end": 35.36
+  },
+  {
+   "text": "cocinar",
+   "start": 35.44,
+   "end": 35.76
+  },
+  {
+   "text": "por",
+   "start": 35.84,
+   "end": 36.0
+  },
+  {
+   "text": "mucho",
+   "start": 36.08,
+   "end": 36.32
+  },
+  {
+   "text": "tiempo,",
+   "start": 36.4,
+   "end": 36.96
+  },
+  {
+   "text": "el",
+   "start": 37.04,
+   "end": 37.12
+  },
+  {
+   "text": "manganeso",
+   "start": 37.16,
+   "end": 37.64
+  },
+  {
+   "text": "puede",
+   "start": 37.68,
+   "end": 37.84
+  },
+  {
+   "text": "afectar",
+   "start": 37.92,
+   "end": 38.24
+  },
+  {
+   "text": "el",
+   "start": 38.32,
+   "end": 38.4
+  },
+  {
+   "text": "sistema",
+   "start": 38.44,
+   "end": 38.72
+  },
+  {
+   "text": "nervioso,",
+   "start": 38.8,
+   "end": 39.52
+  },
+  {
+   "text": "y",
+   "start": 39.56,
+   "end": 39.6
+  },
+  {
+   "text": "el",
+   "start": 39.64,
+   "end": 39.68
+  },
+  {
+   "text": "cadmio,",
+   "start": 39.76,
+   "end": 40.32
+  },
+  {
+   "text": "los",
+   "start": 40.4,
+   "end": 40.48
+  },
+  {
+   "text": "riñones.",
+   "start": 40.56,
+   "end": 41.28
+  },
+  {
+   "text": "Así",
+   "start": 41.52,
+   "end": 41.72
+  },
+  {
+   "text": "que:",
+   "start": 41.76,
+   "end": 42.16
+  },
+  {
+   "text": "no",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "text": "te",
+   "start": 42.4,
+   "end": 42.56
+  },
+  {
+   "text": "bañes",
+   "start": 42.64,
+   "end": 42.88
+  },
+  {
+   "text": "en",
+   "start": 42.92,
+   "end": 42.96
+  },
+  {
+   "text": "el",
+   "start": 43.0,
+   "end": 43.04
+  },
+  {
+   "text": "río,",
+   "start": 43.12,
+   "end": 43.68
+  },
+  {
+   "text": "no",
+   "start": 43.76,
+   "end": 43.84
+  },
+  {
+   "text": "dejes",
+   "start": 43.92,
+   "end": 44.16
+  },
+  {
+   "text": "que",
+   "start": 44.2,
+   "end": 44.24
+  },
+  {
+   "text": "tus",
+   "start": 44.32,
+   "end": 44.4
+  },
+  {
+   "text": "mascotas",
+   "start": 44.48,
+   "end": 44.88
+  },
+  {
+   "text": "beban",
+   "start": 44.96,
+   "end": 45.2
+  },
+  {
+   "text": "de",
+   "start": 45.24,
+   "end": 45.28
+  },
+  {
+   "text": "él,",
+   "start": 45.36,
+   "end": 45.76
+  },
+  {
+   "text": "y",
+   "start": 45.8,
+   "end": 45.84
+  },
+  {
+   "text": "no",
+   "start": 46.0,
+   "end": 46.08
+  },
+  {
+   "text": "lo",
+   "start": 46.16,
+   "end": 46.24
+  },
+  {
+   "text": "uses",
+   "start": 46.32,
+   "end": 46.56
+  },
+  {
+   "text": "para",
+   "start": 46.64,
+   "end": 46.8
+  },
+  {
+   "text": "regar",
+   "start": 47.0,
+   "end": 47.2
+  },
+  {
+   "text": "ni",
+   "start": 47.28,
+   "end": 47.44
+  },
+  {
+   "text": "para",
+   "start": 47.52,
+   "end": 47.6
+  },
+  {
+   "text": "cocinar.",
+   "start": 47.68,
+   "end": 48.48
+  },
+  {
+   "text": "Y",
+   "start": 48.52,
+   "end": 48.56
+  },
+  {
+   "text": "ojo:",
+   "start": 48.64,
+   "end": 49.2
+  },
+  {
+   "text": "hervir",
+   "start": 49.24,
+   "end": 49.52
+  },
+  {
+   "text": "el",
+   "start": 49.6,
+   "end": 49.68
+  },
+  {
+   "text": "agua",
+   "start": 49.76,
+   "end": 50.0
+  },
+  {
+   "text": "no",
+   "start": 50.24,
+   "end": 50.4
+  },
+  {
+   "text": "elimina",
+   "start": 50.56,
+   "end": 50.88
+  },
+  {
+   "text": "los",
+   "start": 50.96,
+   "end": 51.04
+  },
+  {
+   "text": "metales.",
+   "start": 51.12,
+   "end": 52.16
+  },
+  {
+   "text": "Esto",
+   "start": 52.24,
+   "end": 52.4
+  },
+  {
+   "text": "fue",
+   "start": 52.48,
+   "end": 52.64
+  },
+  {
+   "text": "Ke",
+   "start": 52.8,
+   "end": 52.88
+  },
+  {
+   "text": "salud",
+   "start": 52.96,
+   "end": 53.28
+  },
+  {
+   "text": "hable.",
+   "start": 53.32,
+   "end": 53.92
+  },
+  {
+   "text": "¡Síguenos",
+   "start": 53.94,
+   "end": 54.32
+  },
+  {
+   "text": "para",
+   "start": 54.4,
+   "end": 54.56
+  },
+  {
+   "text": "más",
+   "start": 54.64,
+   "end": 54.8
+  },
+  {
+   "text": "datos",
+   "start": 54.96,
+   "end": 55.12
+  },
+  {
+   "text": "saludables!",
+   "start": 55.2,
+   "end": 56.08
+  }
+ ]
+}
