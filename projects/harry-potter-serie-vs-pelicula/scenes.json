@@ -1,9 +1,245 @@
 {
-  "project": "harry-potter-serie-vs-pelicula",
-  "format": {
-    "width": 1080,
-    "height": 1920,
-    "fps": 30
+ "project": "harry-potter-serie-vs-pelicula",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "voice": {
+  "file": "voiceover/narracion_diego_leon_v4.mp3",
+  "voice": "Diego León (JArSt77V5Tbp93A7a5fO)",
+  "model": "eleven_v4",
+  "credits": 522
+ },
+ "credits": {
+  "assets/image/poster-serie.jpg": "póster oficial de HBO",
+  "assets/image/poster-pelicula.jpg": "póster oficial de Warner Bros. Pictures",
+  "assets/brand/logo-kedatazo-cierre.jpg": "logo propio del canal"
+ },
+ "scenes": [
+  {
+   "scene_id": "S01",
+   "start_seconds": 0.0,
+   "duration_seconds": 2.7,
+   "voiceover": "¡La nueva serie de Harry Potter ya se estrenó…",
+   "visual": "Póster de la serie entra con «YA SE ESTRENÓ»",
+   "asset_status": "provided"
   },
-  "scenes": []
+  {
+   "scene_id": "S02",
+   "start_seconds": 2.7,
+   "duration_seconds": 1.9,
+   "voiceover": "y la comparé con la película!",
+   "visual": "Pósters lado a lado con VS",
+   "asset_status": "provided"
+  },
+  {
+   "scene_id": "S03",
+   "start_seconds": 4.6,
+   "duration_seconds": 2.0,
+   "voiceover": "La serie empieza distinto:",
+   "visual": "Texto «EMPIEZA DISTINTO» con subrayado dorado",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S04",
+   "start_seconds": 6.6,
+   "duration_seconds": 2.35,
+   "voiceover": "con Voldemort llegando a la casa de los Potter",
+   "visual": "Casa de noche, destello verde en la ventana",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S05",
+   "start_seconds": 8.95,
+   "duration_seconds": 2.13,
+   "voiceover": "en mil novecientos ochenta y uno.",
+   "visual": "Año que cuenta hasta 1981",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S06",
+   "start_seconds": 11.08,
+   "duration_seconds": 1.52,
+   "voiceover": "Lo que hizo bien:",
+   "visual": "Check verde «LO QUE HIZO BIEN»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S07",
+   "start_seconds": 12.6,
+   "duration_seconds": 1.98,
+   "voiceover": "tiene ocho episodios para el primer libro;",
+   "visual": "8 fichas de episodios",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S08",
+   "start_seconds": 14.58,
+   "duration_seconds": 2.4,
+   "voiceover": "la película duraba dos horas y media.",
+   "visual": "Reloj 2 h 30 + póster de la película",
+   "asset_status": "provided"
+  },
+  {
+   "scene_id": "S09",
+   "start_seconds": 16.98,
+   "duration_seconds": 1.82,
+   "voiceover": "Vuelven escenas que el cine cortó,",
+   "visual": "Cinta de película cortada",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S10",
+   "start_seconds": 18.8,
+   "duration_seconds": 2.68,
+   "voiceover": "como Harry apareciendo arriba del techo del colegio.",
+   "visual": "Techo de colegio con figura",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S11",
+   "start_seconds": 21.48,
+   "duration_seconds": 1.76,
+   "voiceover": "Y por fin aparece Peeves,",
+   "visual": "Fantasma genérico flotando, «PEEVES»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S12",
+   "start_seconds": 23.24,
+   "duration_seconds": 2.46,
+   "voiceover": "el poltergeist que las películas eliminaron.",
+   "visual": "Sello «ELIMINADO EN LAS PELÍCULAS»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S13",
+   "start_seconds": 25.7,
+   "duration_seconds": 2.98,
+   "voiceover": "Snape ahora tiene una edad más cercana a la del libro.",
+   "visual": "Regla de edad: libro, serie, película",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S14",
+   "start_seconds": 28.68,
+   "duration_seconds": 1.77,
+   "voiceover": "Y el nuevo Hagrid, Nick Frost,",
+   "visual": "Tarjeta de nombre HAGRID / NICK FROST",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S15",
+   "start_seconds": 30.45,
+   "duration_seconds": 1.97,
+   "voiceover": "convenció a casi todos.",
+   "visual": "Barra de aprobación",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S16",
+   "start_seconds": 32.42,
+   "duration_seconds": 2.28,
+   "voiceover": "Lo que hizo mal: para varios críticos,",
+   "visual": "Cruz roja «LO QUE HIZO MAL»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S17",
+   "start_seconds": 34.7,
+   "duration_seconds": 2.24,
+   "voiceover": "el ritmo es lento y hay relleno.",
+   "visual": "Barra de progreso lenta + «RELLENO»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S18",
+   "start_seconds": 36.94,
+   "duration_seconds": 1.52,
+   "voiceover": "El robo de Gringotts se alarga",
+   "visual": "Puerta de bóveda girando",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S19",
+   "start_seconds": 38.46,
+   "duration_seconds": 1.9,
+   "voiceover": "demasiado en el segundo episodio.",
+   "visual": "Línea de tiempo que se estira, EPISODIO 2",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S20",
+   "start_seconds": 40.36,
+   "duration_seconds": 2.59,
+   "voiceover": "IndieWire le puso una nota D más:",
+   "visual": "Nota D+ estampada",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S21",
+   "start_seconds": 42.95,
+   "duration_seconds": 2.91,
+   "voiceover": "dice que es «más larga, no más novedosa».",
+   "visual": "Cita en tarjeta",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S22",
+   "start_seconds": 45.86,
+   "duration_seconds": 2.54,
+   "voiceover": "Y agrega escenas que ni siquiera están en el libro,",
+   "visual": "Libro abierto «NO ESTÁ EN EL LIBRO»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S23",
+   "start_seconds": 48.4,
+   "duration_seconds": 2.02,
+   "voiceover": "como Lucius Malfoy en el andén.",
+   "visual": "Letrero de andén + «LUCIUS MALFOY»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S24",
+   "start_seconds": 50.42,
+   "duration_seconds": 1.7,
+   "voiceover": "Aun así, en Rotten Tomatoes",
+   "visual": "Texto «AUN ASÍ…» ROTTEN TOMATOES (sin logo)",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S25",
+   "start_seconds": 52.12,
+   "duration_seconds": 2.62,
+   "voiceover": "la crítica le da más de un ochenta por ciento.",
+   "visual": "Medidor circular +80 %",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S26",
+   "start_seconds": 54.74,
+   "duration_seconds": 2.74,
+   "voiceover": "¿Tú con cuál te quedas: la serie o la película?",
+   "visual": "Pósters + «¿CON CUÁL TE QUEDAS?»",
+   "asset_status": "provided"
+  },
+  {
+   "scene_id": "S27",
+   "start_seconds": 57.48,
+   "duration_seconds": 2.32,
+   "voiceover": "Comenta y sígueme para más datos.",
+   "visual": "Burbuja de comentario + @kedatazo",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "S28",
+   "start_seconds": 59.8,
+   "duration_seconds": 1.2,
+   "voiceover": "¡Ke datazo!",
+   "visual": "Logo del canal a pantalla completa",
+   "asset_status": "provided"
+  }
+ ]
 }
