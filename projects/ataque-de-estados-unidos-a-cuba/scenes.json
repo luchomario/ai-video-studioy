@@ -1,9 +1,283 @@
 {
-  "project": "ataque-de-estados-unidos-a-cuba",
-  "format": {
-    "width": 1080,
-    "height": 1920,
-    "fps": 30
+ "project": "ataque-de-estados-unidos-a-cuba",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "voice": {
+  "file": "voiceover/narracion_diego_leon_v4.mp3",
+  "voice": "Diego León (JArSt77V5Tbp93A7a5fO)",
+  "model": "eleven_v4",
+  "credits": 554
+ },
+ "credits": {
+  "assets/map/region.json": "Natural Earth (dominio público)"
+ },
+ "scenes": [
+  {
+   "scene_id": "C01",
+   "start_seconds": 0.0,
+   "duration_seconds": 2.5,
+   "voiceover": "Estados Unidos atacó Cuba.",
+   "visual": "Mapa Florida–Cuba, «EE. UU. ATACA A CUBA»",
+   "asset_status": "code_generated"
   },
-  "scenes": []
+  {
+   "scene_id": "C02",
+   "start_seconds": 2.5,
+   "duration_seconds": 2.75,
+   "voiceover": "Es el choque militar más directo entre ambos países",
+   "visual": "«EL CHOQUE MÁS DIRECTO»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C03",
+   "start_seconds": 5.25,
+   "duration_seconds": 1.45,
+   "voiceover": "desde Bahía de Cochinos,",
+   "visual": "Bahía de Cochinos 1961 en el mapa",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C04",
+   "start_seconds": 6.7,
+   "duration_seconds": 2.15,
+   "voiceover": "hace más de sesenta años.",
+   "visual": "Línea de tiempo 1961 → 2026",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C05",
+   "start_seconds": 8.85,
+   "duration_seconds": 2.1,
+   "voiceover": "Este lunes, Donald Trump anunció",
+   "visual": "Fecha + «TRUMP ANUNCIA»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C06",
+   "start_seconds": 10.95,
+   "duration_seconds": 1.6,
+   "voiceover": "un «ataque de precisión»",
+   "visual": "Cita en tarjeta",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C07",
+   "start_seconds": 12.55,
+   "duration_seconds": 2.3,
+   "voiceover": "contra objetivos militares en La Habana.",
+   "visual": "Zoom del mapa a La Habana",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C08",
+   "start_seconds": 14.85,
+   "duration_seconds": 2.15,
+   "voiceover": "Según el Pentágono, aviones F-35",
+   "visual": "Fuente PENTÁGONO + siluetas de aviones",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C09",
+   "start_seconds": 17.0,
+   "duration_seconds": 1.7,
+   "voiceover": "bombardearon",
+   "visual": "Mira de objetivo e impacto",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C10",
+   "start_seconds": 18.7,
+   "duration_seconds": 1.45,
+   "voiceover": "un astillero naval en la capital.",
+   "visual": "Etiqueta ASTILLERO NAVAL · LA HABANA",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C11",
+   "start_seconds": 20.15,
+   "duration_seconds": 2.3,
+   "voiceover": "Funcionarios citados por CBS dicen que cayeron",
+   "visual": "Fuente CBS",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C12",
+   "start_seconds": 22.45,
+   "duration_seconds": 1.95,
+   "voiceover": "cuatro almacenes",
+   "visual": "4 almacenes",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C13",
+   "start_seconds": 24.4,
+   "duration_seconds": 1.8,
+   "voiceover": "con drones aéreos y submarinos.",
+   "visual": "Drones aéreos y submarinos",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C14",
+   "start_seconds": 26.2,
+   "duration_seconds": 2.75,
+   "voiceover": "Trump asegura que Cuba fabricaba drones y misiles",
+   "visual": "Versión de Trump",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C15",
+   "start_seconds": 28.95,
+   "duration_seconds": 2.03,
+   "voiceover": "que amenazaban a Estados Unidos.",
+   "visual": "Flecha Cuba → Florida «AMENAZA», según Trump",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C16",
+   "start_seconds": 30.98,
+   "duration_seconds": 2.16,
+   "voiceover": "Pero no ha mostrado pruebas públicas.",
+   "visual": "SIN PRUEBAS PÚBLICAS",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C17",
+   "start_seconds": 33.14,
+   "duration_seconds": 2.8,
+   "voiceover": "Y periodistas de la agencia AP, en el astillero,",
+   "visual": "Fuente AP en el astillero",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C18",
+   "start_seconds": 35.94,
+   "duration_seconds": 2.0,
+   "voiceover": "no vieron daños ni humo.",
+   "visual": "Sin daños ni humo visibles",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C19",
+   "start_seconds": 37.94,
+   "duration_seconds": 2.26,
+   "voiceover": "El presidente cubano, Miguel Díaz-Canel,",
+   "visual": "Tarjeta de nombre",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C20",
+   "start_seconds": 40.2,
+   "duration_seconds": 1.66,
+   "voiceover": "habló de un ataque «limitado,",
+   "visual": "Cita «LIMITADO»",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C21",
+   "start_seconds": 41.86,
+   "duration_seconds": 2.96,
+   "voiceover": "pero totalmente injustificado», con un herido.",
+   "visual": "Cita «TOTALMENTE INJUSTIFICADO» + 1 herido",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C22",
+   "start_seconds": 44.82,
+   "duration_seconds": 2.82,
+   "voiceover": "Y negó tener armas para atacar a Estados Unidos.",
+   "visual": "Niega armas ofensivas",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C23",
+   "start_seconds": 47.64,
+   "duration_seconds": 1.91,
+   "voiceover": "Amnistía Internacional afirmó",
+   "visual": "Fuente Amnistía Internacional",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C24",
+   "start_seconds": 49.55,
+   "duration_seconds": 1.71,
+   "voiceover": "que el ataque probablemente viola",
+   "visual": "PROBABLEMENTE VIOLA",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C25",
+   "start_seconds": 51.26,
+   "duration_seconds": 1.89,
+   "voiceover": "la Carta de las Naciones Unidas.",
+   "visual": "Documento Carta de las Naciones Unidas",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C26",
+   "start_seconds": 53.15,
+   "duration_seconds": 2.63,
+   "voiceover": "Trump dijo que no espera nuevos ataques…",
+   "visual": "No espera nuevos ataques",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C27",
+   "start_seconds": 55.78,
+   "duration_seconds": 1.8,
+   "voiceover": "pero advirtió una ofensiva mayor",
+   "visual": "OFENSIVA MAYOR",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C28",
+   "start_seconds": 57.58,
+   "duration_seconds": 1.5,
+   "voiceover": "si Cuba responde.",
+   "visual": "SI CUBA RESPONDE",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C29",
+   "start_seconds": 59.08,
+   "duration_seconds": 1.62,
+   "voiceover": "Todo esto, tras meses",
+   "visual": "Calendario de meses",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C30",
+   "start_seconds": 60.7,
+   "duration_seconds": 2.05,
+   "voiceover": "de bloqueo petrolero sobre la isla.",
+   "visual": "Petrolero bloqueado frente a Cuba",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C31",
+   "start_seconds": 62.75,
+   "duration_seconds": 1.55,
+   "voiceover": "¿Termina aquí…",
+   "visual": "¿TERMINA AQUÍ…?",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C32",
+   "start_seconds": 64.3,
+   "duration_seconds": 2.12,
+   "voiceover": "o es el comienzo de algo más grande?",
+   "visual": "¿…O ES EL COMIENZO?",
+   "asset_status": "code_generated"
+  },
+  {
+   "scene_id": "C33",
+   "start_seconds": 66.42,
+   "duration_seconds": 1.94,
+   "voiceover": "Sígueme para seguir esta noticia.",
+   "visual": "Placa de fuentes + fecha",
+   "asset_status": "code_generated"
+  }
+ ]
 }
