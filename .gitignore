@@ -5,3 +5,6 @@
 # Python
 __pycache__/
 *.pyc
+
+# Registro y evidencias del equipo de agentes
+.claude/registro/

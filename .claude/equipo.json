@@ -1,0 +1,6 @@
+{
+  "comandos_validacion": [
+    "python3 .claude/hooks/pruebas/validar_proyecto.py"
+  ],
+  "segundos_maximos": 300
+}
