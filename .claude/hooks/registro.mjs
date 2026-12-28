@@ -22,10 +22,13 @@ ejecutar((entrada) => {
     const texto = String(entrada.last_assistant_message ?? '');
     const veredicto = [...texto.matchAll(/VEREDICTO:\W*(APROBADO|RECHAZADO)/gi)].at(-1)?.[1].toUpperCase() ?? 'SIN VEREDICTO';
     linea.veredicto = veredicto;
-    escribirJson(rutaRegistro('veredictos', `${agente}.json`), {
-      tarea: leerEncargo()?.id ?? null, veredicto, huella: huella(inventario()),
-      fecha: new Date().toISOString(), informe: ocultarSecretos(texto),
-    });
+    const fecha = new Date().toISOString();
+    const datosVeredicto = {
+      tarea: leerEncargo()?.id ?? null, veredicto, huella: huella(inventario()), fecha, informe: ocultarSecretos(texto),
+    };
+    // El último sirve para el cierre; la copia con fecha conserva las auditorías anteriores.
+    escribirJson(rutaRegistro('veredictos', `${agente}.json`), datosVeredicto);
+    escribirJson(rutaRegistro('veredictos', `${fecha.replace(/[:.]/g, '-')}-${agente}.json`), datosVeredicto);
   }
   anotar(linea);
 }, 1);

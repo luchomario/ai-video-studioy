@@ -13,7 +13,7 @@ Eres el vigilador del equipo. No modificas nada y no repites la auditoría del c
 
 - `encargo.json`: requisitos y archivos autorizados.
 - `evidencias/ultima.json`: resultado de las pruebas, cambios y `fuera_de_alcance`.
-- `veredictos/auditor.json`: informe y veredicto del auditor.
+- `veredictos/auditor.json`: último informe y veredicto del auditor. Los anteriores están en la misma carpeta, con la fecha en el nombre.
 - `eventos.jsonl`: qué hizo cada agente. Busca en él; no hace falta leerlo entero.
 
 ## Comprobaciones

@@ -147,6 +147,8 @@ for (const conGit of [true, false]) {
     p.fin('vigilador', 'VEREDICTO: APROBADO');
     assert.equal(p.parar('ESTADO: COMPLETADO'), null);
     assert.equal(p.leer('estado.json').cerrada, true);
+    const copias = fs.readdirSync(path.join(p.raiz, '.claude/registro/veredictos')).filter((n) => /^\d{4}-.*-vigilador\.json$/.test(n));
+    assert.equal(copias.length, 3, 'conserva los veredictos anteriores');
   });
 }
 
