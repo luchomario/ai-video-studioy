@@ -1,6 +1,6 @@
-# Paquete: ¿Cuál es la película de Navidad favorita? (v01)
+# Paquete: ¿Cuál es la película de Navidad favorita? (v02)
 
-- Video: renders/v01/master_v01.mp4 (65,7 s, 9:16)
+- Video: renders/v02/master_v02.mp4 (65,7 s, 9:16)
 - Voz: Diego León, eleven_v4, una toma, 548 créditos
 - Subtítulos: subtitles/narracion.srt (36 bloques)
 - QC: reports/qc-report.md

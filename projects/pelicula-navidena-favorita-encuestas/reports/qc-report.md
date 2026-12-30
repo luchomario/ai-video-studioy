@@ -1,4 +1,4 @@
-# QC: master_v01.mp4
+# QC: master_v02.mp4 (estilo ke DATAZO; v01 con estilo limpieza descartada por el usuario)
 
 | Regla | Resultado |
 |---|---|
@@ -10,4 +10,4 @@
 | Audio | −14,1 LUFS integrados, pico −1,2 dBTP |
 | Negro, congelado y silencios | blackdetect, freezedetect (2,5 s) y silencedetect (0,8 s): sin hallazgos |
 | Pósters | Nítidos (LANCZOS, sin desenfoque), con el crédito «póster oficial de …» |
-| Logos | No hay logos dibujados en código. El cierre usa el logo oficial del canal a pantalla completa |
+| Logos | No hay logos dibujados en código. El cierre usa el logo oficial del canal a pantalla completa. Banderas de dominio público (Wikimedia Commons) |

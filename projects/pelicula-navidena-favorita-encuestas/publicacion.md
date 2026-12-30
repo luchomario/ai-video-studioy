@@ -1,6 +1,6 @@
-# Publicación: ¿Cuál es la película de Navidad favorita? (v01)
+# Publicación: ¿Cuál es la película de Navidad favorita? (v02)
 
-Video: `renders/v01/master_v01.mp4` · 9:16 · ~66 s · voz de Diego León (ElevenLabs).
+Video: `renders/v02/master_v02.mp4` · 9:16 · ~66 s · voz de Diego León (ElevenLabs).
 
 ## TikTok
 
@@ -45,4 +45,5 @@ Pósters oficiales: 20th Century Fox, Universal Pictures, Touchstone Pictures.
 
 - Pósters oficiales: *Mi pobre angelito* y *Duro de matar* (20th Century Fox), *El Grinch* y *Love Actually* (Universal Pictures), *El extraño mundo de Jack* (Touchstone Pictures). Los aportó el usuario; no se suben al repositorio público.
 - Personajes, fondos y música: hechos en código para este video.
+- Banderas de México y Chile: Wikimedia Commons (dominio público).
 - Tipografías: Fredoka y Bebas Neue (SIL Open Font License).
