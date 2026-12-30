@@ -46,4 +46,4 @@ Pósters oficiales: 20th Century Fox, Universal Pictures, Touchstone Pictures.
 - Pósters oficiales: *Mi pobre angelito* y *Duro de matar* (20th Century Fox), *El Grinch* y *Love Actually* (Universal Pictures), *El extraño mundo de Jack* (Touchstone Pictures). Los aportó el usuario; no se suben al repositorio público.
 - Personajes, fondos y música: hechos en código para este video.
 - Banderas de México y Chile: Wikimedia Commons (dominio público).
-- Tipografías: Fredoka y Bebas Neue (SIL Open Font License).
+- Tipografía: Inter (SIL Open Font License).
