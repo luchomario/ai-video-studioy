@@ -1,9 +1,262 @@
 {
-  "project": "pelicula-navidena-favorita-encuestas",
-  "format": {
-    "width": 1080,
-    "height": 1920,
-    "fps": 30
+ "project": "pelicula-navidena-favorita-encuestas",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "voice": {
+  "file": "voiceover/narracion_diego_leon_v4.mp3",
+  "voice": "Diego León",
+  "model": "eleven_v4",
+  "credits": 548
+ },
+ "credits": {
+  "poster-angelito.jpg": "póster oficial de 20th Century Fox",
+  "poster-grinch.jpg": "póster oficial de Universal Pictures",
+  "poster-jack.jpg": "póster oficial de Touchstone Pictures",
+  "poster-love-actually.jpg": "póster oficial de Universal Pictures",
+  "poster-duro-de-matar.jpg": "póster oficial de 20th Century Fox",
+  "fonts": "Fredoka y Bebas Neue (SIL Open Font License)"
+ },
+ "scenes": [
+  {
+   "scene_id": "N01",
+   "start_seconds": 0.0,
+   "duration_seconds": 2.25,
+   "voiceover": "¿Cuál es la película de Navidad favorita?",
+   "visual": "Portada estilo limpieza: título + esferas con cara"
   },
-  "scenes": []
+  {
+   "scene_id": "N02",
+   "start_seconds": 2.25,
+   "duration_seconds": 1.63,
+   "voiceover": "Las encuestas responden…",
+   "visual": "Urna de votos con personajes"
+  },
+  {
+   "scene_id": "N03",
+   "start_seconds": 3.88,
+   "duration_seconds": 1.42,
+   "voiceover": "¡y hay sorpresa!",
+   "visual": "Regalo que se abre"
+  },
+  {
+   "scene_id": "N04",
+   "start_seconds": 5.3,
+   "duration_seconds": 2.8,
+   "voiceover": "En México, según Statista,",
+   "visual": "Pastilla MÉXICO + según Statista"
+  },
+  {
+   "scene_id": "N05",
+   "start_seconds": 8.1,
+   "duration_seconds": 1.5,
+   "voiceover": "gana por lejos Mi pobre angelito,",
+   "visual": "Puesto 1: póster Mi pobre angelito"
+  },
+  {
+   "scene_id": "N06",
+   "start_seconds": 9.6,
+   "duration_seconds": 2.1,
+   "voiceover": "con un cincuenta y tres por ciento.",
+   "visual": "53 % con barra"
+  },
+  {
+   "scene_id": "N07",
+   "start_seconds": 11.7,
+   "duration_seconds": 2.1,
+   "voiceover": "Kevin solo en casa, las trampas,",
+   "visual": "Póster + casa y trampas"
+  },
+  {
+   "scene_id": "N08",
+   "start_seconds": 13.8,
+   "duration_seconds": 2.7,
+   "voiceover": "los ladrones… treinta y seis años después,",
+   "visual": "1990 → 2026: 36 años"
+  },
+  {
+   "scene_id": "N09",
+   "start_seconds": 16.5,
+   "duration_seconds": 1.4,
+   "voiceover": "sigue invicta.",
+   "visual": "Trofeo con cara ¡INVICTA!"
+  },
+  {
+   "scene_id": "N10",
+   "start_seconds": 17.9,
+   "duration_seconds": 1.6,
+   "voiceover": "En segundo lugar, El Grinch,",
+   "visual": "Puesto 2: póster El Grinch"
+  },
+  {
+   "scene_id": "N11",
+   "start_seconds": 19.5,
+   "duration_seconds": 1.95,
+   "voiceover": "con un cuarenta y siete por ciento.",
+   "visual": "47 %"
+  },
+  {
+   "scene_id": "N12",
+   "start_seconds": 21.45,
+   "duration_seconds": 2.35,
+   "voiceover": "Y en tercero, El extraño mundo de Jack,",
+   "visual": "Puesto 3: póster El extraño mundo de Jack"
+  },
+  {
+   "scene_id": "N13",
+   "start_seconds": 23.8,
+   "duration_seconds": 2.0,
+   "voiceover": "con un veintiuno por ciento.",
+   "visual": "21 %"
+  },
+  {
+   "scene_id": "N14",
+   "start_seconds": 25.8,
+   "duration_seconds": 1.98,
+   "voiceover": "¿Es de Halloween o de Navidad?",
+   "visual": "Calabaza vs árbol"
+  },
+  {
+   "scene_id": "N15",
+   "start_seconds": 27.78,
+   "duration_seconds": 1.77,
+   "voiceover": "Eso se discute cada año.",
+   "visual": "Globos de diálogo discutiendo"
+  },
+  {
+   "scene_id": "N16",
+   "start_seconds": 29.55,
+   "duration_seconds": 1.51,
+   "voiceover": "En Chile pasa lo mismo:",
+   "visual": "Pastilla CHILE"
+  },
+  {
+   "scene_id": "N17",
+   "start_seconds": 31.06,
+   "duration_seconds": 2.32,
+   "voiceover": "en una encuesta Cadem de dos mil veinticuatro,",
+   "visual": "Planilla Cadem 2024"
+  },
+  {
+   "scene_id": "N18",
+   "start_seconds": 33.38,
+   "duration_seconds": 2.96,
+   "voiceover": "Mi pobre angelito sacó un cuarenta y dos por ciento…",
+   "visual": "42 % + póster"
+  },
+  {
+   "scene_id": "N19",
+   "start_seconds": 36.34,
+   "duration_seconds": 1.64,
+   "voiceover": "y esta Nochebuena",
+   "visual": "Tele con cara, Nochebuena 2026"
+  },
+  {
+   "scene_id": "N20",
+   "start_seconds": 37.98,
+   "duration_seconds": 1.72,
+   "voiceover": "volvió a ser lo más visto de la tele.",
+   "visual": "¡Lo más visto de la tele!"
+  },
+  {
+   "scene_id": "N21",
+   "start_seconds": 39.7,
+   "duration_seconds": 2.18,
+   "voiceover": "Pero en el mundo la historia cambia.",
+   "visual": "Globo terráqueo con cara"
+  },
+  {
+   "scene_id": "N22",
+   "start_seconds": 41.88,
+   "duration_seconds": 1.52,
+   "voiceover": "En una encuesta global",
+   "visual": "Encuesta global"
+  },
+  {
+   "scene_id": "N23",
+   "start_seconds": 43.4,
+   "duration_seconds": 1.8,
+   "voiceover": "del banco Deutsche Bank, la ganadora fue",
+   "visual": "Deutsche Bank · 410 personas"
+  },
+  {
+   "scene_id": "N24",
+   "start_seconds": 45.2,
+   "duration_seconds": 1.6,
+   "voiceover": "Love Actually.",
+   "visual": "Póster Love Actually con corona"
+  },
+  {
+   "scene_id": "N25",
+   "start_seconds": 46.8,
+   "duration_seconds": 2.58,
+   "voiceover": "Mi pobre angelito quedó con un catorce por ciento…",
+   "visual": "14 %"
+  },
+  {
+   "scene_id": "N26",
+   "start_seconds": 49.38,
+   "duration_seconds": 1.84,
+   "voiceover": "empatada con Duro de matar.",
+   "visual": "Dos pósters con «=»"
+  },
+  {
+   "scene_id": "N27",
+   "start_seconds": 51.22,
+   "duration_seconds": 1.38,
+   "voiceover": "¡La de Bruce Willis!",
+   "visual": "Póster Duro de matar"
+  },
+  {
+   "scene_id": "N28",
+   "start_seconds": 52.6,
+   "duration_seconds": 1.92,
+   "voiceover": "Y para la crítica es peor:",
+   "visual": "Crítico con pulgar abajo"
+  },
+  {
+   "scene_id": "N29",
+   "start_seconds": 54.52,
+   "duration_seconds": 2.18,
+   "voiceover": "en un ranking basado en Rotten Tomatoes,",
+   "visual": "Ranking de la crítica (sin logo)"
+  },
+  {
+   "scene_id": "N30",
+   "start_seconds": 56.7,
+   "duration_seconds": 1.7,
+   "voiceover": "Mi pobre angelito queda",
+   "visual": "Póster bajando en la lista"
+  },
+  {
+   "scene_id": "N31",
+   "start_seconds": 58.4,
+   "duration_seconds": 1.6,
+   "voiceover": "en el puesto cincuenta y seis.",
+   "visual": "PUESTO 56"
+  },
+  {
+   "scene_id": "N32",
+   "start_seconds": 60.0,
+   "duration_seconds": 1.54,
+   "voiceover": "¿Y en tu país cuál gana?",
+   "visual": "Personajes preguntando"
+  },
+  {
+   "scene_id": "N33",
+   "start_seconds": 61.54,
+   "duration_seconds": 2.96,
+   "voiceover": "Déjalo en los comentarios y sígueme para más datos.",
+   "visual": "Burbuja de comentario"
+  },
+  {
+   "scene_id": "N34",
+   "start_seconds": 64.5,
+   "duration_seconds": 1.22,
+   "voiceover": "¡Ke datazo!",
+   "visual": "Logo del canal a pantalla completa"
+  }
+ ]
 }
