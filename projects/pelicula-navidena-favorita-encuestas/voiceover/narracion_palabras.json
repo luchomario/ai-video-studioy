@@ -1,0 +1,977 @@
+{
+ "source": "ElevenLabs eleven_scribe_v1 (0 créditos)",
+ "audio": "voiceover/narracion_diego_leon_v4.mp3",
+ "duration_seconds": 65.72,
+ "words": [
+  {
+   "text": "¿Cuál",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "text": "es",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": "la",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "película",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "text": "de",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": "Navidad",
+   "start": 0.96,
+   "end": 1.28
+  },
+  {
+   "text": "favorita?",
+   "start": 1.36,
+   "end": 2.12
+  },
+  {
+   "text": "Las",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "encuestas",
+   "start": 2.48,
+   "end": 2.88
+  },
+  {
+   "text": "responden…",
+   "start": 2.96,
+   "end": 3.76
+  },
+  {
+   "text": "¡y",
+   "start": 3.92,
+   "end": 4.0
+  },
+  {
+   "text": "hay",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "text": "sorpresa!",
+   "start": 4.32,
+   "end": 4.96
+  },
+  {
+   "text": "En",
+   "start": 5.36,
+   "end": 5.52
+  },
+  {
+   "text": "México,",
+   "start": 5.6,
+   "end": 6.16
+  },
+  {
+   "text": "según",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "text": "Statista,",
+   "start": 6.48,
+   "end": 7.2
+  },
+  {
+   "text": "gana",
+   "start": 7.28,
+   "end": 7.44
+  },
+  {
+   "text": "por",
+   "start": 7.52,
+   "end": 7.6
+  },
+  {
+   "text": "lejos",
+   "start": 7.68,
+   "end": 8.0
+  },
+  {
+   "text": "Mi",
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "text": "pobre",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "text": "angelito,",
+   "start": 8.8,
+   "end": 9.28
+  },
+  {
+   "text": "con",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "text": "un",
+   "start": 9.48,
+   "end": 9.52
+  },
+  {
+   "text": "cincuenta",
+   "start": 9.68,
+   "end": 10.16
+  },
+  {
+   "text": "y",
+   "start": 10.2,
+   "end": 10.24
+  },
+  {
+   "text": "tres",
+   "start": 10.32,
+   "end": 10.4
+  },
+  {
+   "text": "por",
+   "start": 10.56,
+   "end": 10.64
+  },
+  {
+   "text": "ciento.",
+   "start": 10.72,
+   "end": 11.6
+  },
+  {
+   "text": "Kevin",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "text": "solo",
+   "start": 12.0,
+   "end": 12.16
+  },
+  {
+   "text": "en",
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "text": "casa,",
+   "start": 12.453,
+   "end": 12.88
+  },
+  {
+   "text": "las",
+   "start": 12.96,
+   "end": 13.04
+  },
+  {
+   "text": "trampas,",
+   "start": 13.12,
+   "end": 13.76
+  },
+  {
+   "text": "los",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "text": "ladrones…",
+   "start": 14.0,
+   "end": 14.88
+  },
+  {
+   "text": "treinta",
+   "start": 14.92,
+   "end": 15.2
+  },
+  {
+   "text": "y",
+   "start": 15.28,
+   "end": 15.36
+  },
+  {
+   "text": "seis",
+   "start": 15.4,
+   "end": 15.52
+  },
+  {
+   "text": "años",
+   "start": 15.6,
+   "end": 15.84
+  },
+  {
+   "text": "después,",
+   "start": 15.96,
+   "end": 16.48
+  },
+  {
+   "text": "sigue",
+   "start": 16.56,
+   "end": 16.8
+  },
+  {
+   "text": "invicta.",
+   "start": 16.88,
+   "end": 17.84
+  },
+  {
+   "text": "En",
+   "start": 17.92,
+   "end": 18.0
+  },
+  {
+   "text": "segundo",
+   "start": 18.08,
+   "end": 18.32
+  },
+  {
+   "text": "lugar,",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "text": "El",
+   "start": 18.88,
+   "end": 18.96
+  },
+  {
+   "text": "Grinch,",
+   "start": 19.04,
+   "end": 19.44
+  },
+  {
+   "text": "con",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "text": "un",
+   "start": 19.64,
+   "end": 19.68
+  },
+  {
+   "text": "cuarenta",
+   "start": 19.76,
+   "end": 20.12
+  },
+  {
+   "text": "y",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "text": "siete",
+   "start": 20.32,
+   "end": 20.48
+  },
+  {
+   "text": "por",
+   "start": 20.56,
+   "end": 20.64
+  },
+  {
+   "text": "ciento.",
+   "start": 20.72,
+   "end": 21.44
+  },
+  {
+   "text": "Y",
+   "start": 21.467,
+   "end": 21.493
+  },
+  {
+   "text": "en",
+   "start": 21.52,
+   "end": 21.6
+  },
+  {
+   "text": "tercero,",
+   "start": 21.68,
+   "end": 22.24
+  },
+  {
+   "text": "El",
+   "start": 22.28,
+   "end": 22.32
+  },
+  {
+   "text": "extraño",
+   "start": 22.4,
+   "end": 22.88
+  },
+  {
+   "text": "mundo",
+   "start": 22.96,
+   "end": 23.2
+  },
+  {
+   "text": "de",
+   "start": 23.24,
+   "end": 23.28
+  },
+  {
+   "text": "Jack,",
+   "start": 23.36,
+   "end": 23.76
+  },
+  {
+   "text": "con",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "text": "un",
+   "start": 23.96,
+   "end": 24.0
+  },
+  {
+   "text": "veintiuno",
+   "start": 24.16,
+   "end": 24.64
+  },
+  {
+   "text": "por",
+   "start": 24.72,
+   "end": 24.88
+  },
+  {
+   "text": "ciento.",
+   "start": 24.92,
+   "end": 25.76
+  },
+  {
+   "text": "¿Es",
+   "start": 25.813,
+   "end": 25.92
+  },
+  {
+   "text": "de",
+   "start": 25.96,
+   "end": 26.0
+  },
+  {
+   "text": "Halloween",
+   "start": 26.08,
+   "end": 26.64
+  },
+  {
+   "text": "o",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "text": "de",
+   "start": 26.88,
+   "end": 26.92
+  },
+  {
+   "text": "Navidad?",
+   "start": 26.96,
+   "end": 27.76
+  },
+  {
+   "text": "Eso",
+   "start": 27.8,
+   "end": 28.0
+  },
+  {
+   "text": "se",
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "text": "discute",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "text": "cada",
+   "start": 28.6,
+   "end": 28.72
+  },
+  {
+   "text": "año.",
+   "start": 28.8,
+   "end": 29.52
+  },
+  {
+   "text": "En",
+   "start": 29.56,
+   "end": 29.6
+  },
+  {
+   "text": "Chile",
+   "start": 29.76,
+   "end": 30.08
+  },
+  {
+   "text": "pasa",
+   "start": 30.12,
+   "end": 30.32
+  },
+  {
+   "text": "lo",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "text": "mismo:",
+   "start": 30.587,
+   "end": 31.04
+  },
+  {
+   "text": "en",
+   "start": 31.08,
+   "end": 31.12
+  },
+  {
+   "text": "una",
+   "start": 31.2,
+   "end": 31.28
+  },
+  {
+   "text": "encuesta",
+   "start": 31.36,
+   "end": 31.68
+  },
+  {
+   "text": "Cadem",
+   "start": 31.76,
+   "end": 32.08
+  },
+  {
+   "text": "de",
+   "start": 32.12,
+   "end": 32.16
+  },
+  {
+   "text": "dos",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "text": "mil",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "text": "veinticuatro,",
+   "start": 32.52,
+   "end": 33.36
+  },
+  {
+   "text": "Mi",
+   "start": 33.4,
+   "end": 33.44
+  },
+  {
+   "text": "pobre",
+   "start": 33.52,
+   "end": 33.76
+  },
+  {
+   "text": "angelito",
+   "start": 33.92,
+   "end": 34.24
+  },
+  {
+   "text": "sacó",
+   "start": 34.28,
+   "end": 34.56
+  },
+  {
+   "text": "un",
+   "start": 34.64,
+   "end": 34.72
+  },
+  {
+   "text": "cuarenta",
+   "start": 34.76,
+   "end": 35.16
+  },
+  {
+   "text": "y",
+   "start": 35.2,
+   "end": 35.24
+  },
+  {
+   "text": "dos",
+   "start": 35.28,
+   "end": 35.36
+  },
+  {
+   "text": "por",
+   "start": 35.44,
+   "end": 35.52
+  },
+  {
+   "text": "ciento…",
+   "start": 35.6,
+   "end": 36.32
+  },
+  {
+   "text": "y",
+   "start": 36.36,
+   "end": 36.4
+  },
+  {
+   "text": "esta",
+   "start": 36.52,
+   "end": 36.64
+  },
+  {
+   "text": "Nochebuena",
+   "start": 36.68,
+   "end": 37.2
+  },
+  {
+   "text": "volvió",
+   "start": 37.28,
+   "end": 37.6
+  },
+  {
+   "text": "a",
+   "start": 37.64,
+   "end": 37.68
+  },
+  {
+   "text": "ser",
+   "start": 37.76,
+   "end": 37.92
+  },
+  {
+   "text": "lo",
+   "start": 38.0,
+   "end": 38.16
+  },
+  {
+   "text": "más",
+   "start": 38.24,
+   "end": 38.4
+  },
+  {
+   "text": "visto",
+   "start": 38.48,
+   "end": 38.72
+  },
+  {
+   "text": "de",
+   "start": 38.76,
+   "end": 38.8
+  },
+  {
+   "text": "la",
+   "start": 38.88,
+   "end": 38.92
+  },
+  {
+   "text": "tele.",
+   "start": 38.96,
+   "end": 39.68
+  },
+  {
+   "text": "Pero",
+   "start": 39.733,
+   "end": 39.84
+  },
+  {
+   "text": "en",
+   "start": 39.88,
+   "end": 39.92
+  },
+  {
+   "text": "el",
+   "start": 39.96,
+   "end": 40.0
+  },
+  {
+   "text": "mundo",
+   "start": 40.08,
+   "end": 40.48
+  },
+  {
+   "text": "la",
+   "start": 40.56,
+   "end": 40.64
+  },
+  {
+   "text": "historia",
+   "start": 40.8,
+   "end": 41.04
+  },
+  {
+   "text": "cambia.",
+   "start": 41.12,
+   "end": 41.84
+  },
+  {
+   "text": "En",
+   "start": 41.92,
+   "end": 42.0
+  },
+  {
+   "text": "una",
+   "start": 42.04,
+   "end": 42.08
+  },
+  {
+   "text": "encuesta",
+   "start": 42.16,
+   "end": 42.48
+  },
+  {
+   "text": "global",
+   "start": 42.56,
+   "end": 42.88
+  },
+  {
+   "text": "del",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "text": "banco",
+   "start": 43.12,
+   "end": 43.36
+  },
+  {
+   "text": "Deutsche",
+   "start": 43.44,
+   "end": 43.76
+  },
+  {
+   "text": "Bank,",
+   "start": 43.92,
+   "end": 44.24
+  },
+  {
+   "text": "la",
+   "start": 44.32,
+   "end": 44.4
+  },
+  {
+   "text": "ganadora",
+   "start": 44.48,
+   "end": 44.8
+  },
+  {
+   "text": "fue",
+   "start": 44.88,
+   "end": 45.04
+  },
+  {
+   "text": "Love",
+   "start": 45.28,
+   "end": 45.52
+  },
+  {
+   "text": "Actually.",
+   "start": 45.76,
+   "end": 46.4
+  },
+  {
+   "text": "Mi",
+   "start": 46.44,
+   "end": 46.48
+  },
+  {
+   "text": "pobre",
+   "start": 46.56,
+   "end": 46.72
+  },
+  {
+   "text": "angelito",
+   "start": 46.88,
+   "end": 47.2
+  },
+  {
+   "text": "quedó",
+   "start": 47.28,
+   "end": 47.52
+  },
+  {
+   "text": "con",
+   "start": 47.6,
+   "end": 47.68
+  },
+  {
+   "text": "un",
+   "start": 47.72,
+   "end": 47.76
+  },
+  {
+   "text": "catorce",
+   "start": 47.92,
+   "end": 48.4
+  },
+  {
+   "text": "por",
+   "start": 48.48,
+   "end": 48.64
+  },
+  {
+   "text": "ciento…",
+   "start": 48.747,
+   "end": 49.28
+  },
+  {
+   "text": "empatada",
+   "start": 49.4,
+   "end": 49.84
+  },
+  {
+   "text": "con",
+   "start": 49.92,
+   "end": 50.08
+  },
+  {
+   "text": "Duro",
+   "start": 50.16,
+   "end": 50.4
+  },
+  {
+   "text": "de",
+   "start": 50.44,
+   "end": 50.48
+  },
+  {
+   "text": "matar.",
+   "start": 50.56,
+   "end": 51.2
+  },
+  {
+   "text": "¡La",
+   "start": 51.227,
+   "end": 51.28
+  },
+  {
+   "text": "de",
+   "start": 51.36,
+   "end": 51.44
+  },
+  {
+   "text": "Bruce",
+   "start": 51.56,
+   "end": 51.68
+  },
+  {
+   "text": "Willis!",
+   "start": 51.76,
+   "end": 52.44
+  },
+  {
+   "text": "Y",
+   "start": 52.64,
+   "end": 52.8
+  },
+  {
+   "text": "para",
+   "start": 52.88,
+   "end": 52.96
+  },
+  {
+   "text": "la",
+   "start": 53.0,
+   "end": 53.04
+  },
+  {
+   "text": "crítica",
+   "start": 53.12,
+   "end": 53.6
+  },
+  {
+   "text": "es",
+   "start": 53.72,
+   "end": 53.84
+  },
+  {
+   "text": "peor:",
+   "start": 53.92,
+   "end": 54.48
+  },
+  {
+   "text": "en",
+   "start": 54.56,
+   "end": 54.64
+  },
+  {
+   "text": "un",
+   "start": 54.68,
+   "end": 54.72
+  },
+  {
+   "text": "ranking",
+   "start": 54.8,
+   "end": 55.12
+  },
+  {
+   "text": "basado",
+   "start": 55.2,
+   "end": 55.44
+  },
+  {
+   "text": "en",
+   "start": 55.52,
+   "end": 55.6
+  },
+  {
+   "text": "Rotten",
+   "start": 55.64,
+   "end": 55.84
+  },
+  {
+   "text": "Tomatoes,",
+   "start": 55.92,
+   "end": 56.64
+  },
+  {
+   "text": "Mi",
+   "start": 56.72,
+   "end": 56.8
+  },
+  {
+   "text": "pobre",
+   "start": 56.88,
+   "end": 57.04
+  },
+  {
+   "text": "angelito",
+   "start": 57.2,
+   "end": 57.52
+  },
+  {
+   "text": "queda",
+   "start": 57.6,
+   "end": 57.76
+  },
+  {
+   "text": "en",
+   "start": 57.8,
+   "end": 57.84
+  },
+  {
+   "text": "el",
+   "start": 57.88,
+   "end": 57.92
+  },
+  {
+   "text": "puesto",
+   "start": 58.0,
+   "end": 58.32
+  },
+  {
+   "text": "cincuenta",
+   "start": 58.48,
+   "end": 58.96
+  },
+  {
+   "text": "y",
+   "start": 59.04,
+   "end": 59.12
+  },
+  {
+   "text": "seis.",
+   "start": 59.2,
+   "end": 60.0
+  },
+  {
+   "text": "¿Y",
+   "start": 60.057,
+   "end": 60.08
+  },
+  {
+   "text": "en",
+   "start": 60.12,
+   "end": 60.16
+  },
+  {
+   "text": "tu",
+   "start": 60.24,
+   "end": 60.28
+  },
+  {
+   "text": "país",
+   "start": 60.32,
+   "end": 60.64
+  },
+  {
+   "text": "cuál",
+   "start": 60.72,
+   "end": 60.88
+  },
+  {
+   "text": "gana?",
+   "start": 60.92,
+   "end": 61.52
+  },
+  {
+   "text": "Déjalo",
+   "start": 61.56,
+   "end": 61.76
+  },
+  {
+   "text": "en",
+   "start": 61.84,
+   "end": 61.88
+  },
+  {
+   "text": "los",
+   "start": 61.92,
+   "end": 62.0
+  },
+  {
+   "text": "comentarios",
+   "start": 62.08,
+   "end": 62.64
+  },
+  {
+   "text": "y",
+   "start": 62.72,
+   "end": 62.8
+  },
+  {
+   "text": "sígueme",
+   "start": 62.88,
+   "end": 63.28
+  },
+  {
+   "text": "para",
+   "start": 63.36,
+   "end": 63.52
+  },
+  {
+   "text": "más",
+   "start": 63.6,
+   "end": 63.76
+  },
+  {
+   "text": "datos.",
+   "start": 64.0,
+   "end": 64.48
+  },
+  {
+   "text": "¡Ke",
+   "start": 64.66,
+   "end": 64.72
+  },
+  {
+   "text": "datazo!",
+   "start": 64.8,
+   "end": 65.76
+  }
+ ]
+}
